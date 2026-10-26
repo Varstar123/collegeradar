@@ -1,0 +1,114 @@
+'use server';
+
+import { headers, cookies } from 'next/headers';
+import { redirect } from 'next/navigation';
+import { revalidatePath } from 'next/cache';
+import { authClient, requireAccount, postLoginDestination } from '@/lib/auth/server';
+import { testingEnabled, startTestAccount } from '@/lib/auth/testing';
+import { isRole } from '@/lib/auth/roles';
+
+export type AuthState = { error?: string; message?: string; success?: boolean; redirectTo?: string };
+export async function authenticate(mode: 'login' | 'signup', _: AuthState, form: FormData): Promise<AuthState> {
+  if(testingEnabled() && form.get('test_login')==='true'){
+    if(!await startTestAccount(form))return {error:'Choose a test role.'};
+    const destination=(!form.get('account_kind') || form.get('account_kind')==='student')?'/survey':'/community';
+    revalidatePath('/', 'layout');
+    if(form.get('overlay')==='true')return {success:true,redirectTo:destination};
+    redirect(destination);
+  }
+  const email = String(form.get('email') || '').trim();
+  const password = String(form.get('password') || '');
+  const name = String(form.get('name') || '').trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) return { error: 'Enter a valid email address.' };
+  if (password.length < (mode === 'signup' ? 12 : 1) || password.length > 128) return { error: 'Use a password between 12 and 128 characters.' };
+  if (mode === 'signup' && (name.length < 2 || name.length > 80)) return { error: 'Enter a name between 2 and 80 characters.' };
+  const kind = String(form.get('account_kind') || '');
+  const yearInput = kind === 'student' ? String(form.get('admission_year') || '').trim() : '';
+  const admissionYear = yearInput ? Number(yearInput) : null;
+  if (mode === 'signup' && admissionYear !== null && (!Number.isInteger(admissionYear) || admissionYear < 1950 || admissionYear > 2027)) return { error: 'Enter an admission year between 1950 and 2027.' };
+  if (mode === 'signup' && kind === 'student' && admissionYear === null) return { error: 'Enter your admission year.' };
+  const requestedCollege = String(form.get('requested_college') || '').trim();
+  if (mode === 'signup' && !['student','alumni','faculty','plus_two','parent'].includes(kind)) return { error: 'Choose the option that describes you.' };
+  if (mode === 'signup' && ['student','alumni','faculty'].includes(kind) && (!requestedCollege || requestedCollege.length > 160)) return { error: 'Enter your college name.' };
+  const client = await authClient();
+  if (!client) return { error: 'Accounts are not available yet. Please try again once account setup is complete.' };
+  if (mode === 'signup') {
+    const { data, error } = await client.auth.signUp({ email, password, options: { data: { display_name: name, account_kind: kind, requested_college: requestedCollege, admission_year: admissionYear } } });
+    if (error) return { error: 'Unable to create your account. Try again later or log in if you already have an account.' };
+    if (!data.session) return { message: 'Check your email to confirm your account, then come back to log in.' };
+  } else {
+    const { error } = await client.auth.signInWithPassword({ email, password });
+    if (error) return { error: 'Unable to log in. Check your email and password, and confirm your email before trying again.' };
+  }
+  const { data: { user } } = await client.auth.getUser();
+  if (user && !user.email_confirmed_at) { await client.auth.signOut(); return { error: 'Confirm your email before joining community conversations.' }; }
+  if (user) { const { error } = await client.rpc('verify_student_membership'); if (error) return { error: 'Account verification is unavailable. Please try again after setup is complete.' }; }
+  revalidatePath('/', 'layout');
+  const destination=await postLoginDestination();
+  if (form.get('overlay') === 'true') return { success: true, redirectTo: destination === '/survey' ? destination : undefined };
+  redirect(destination);
+}
+
+export async function signOut(): Promise<void> {
+  if(testingEnabled()){const store=await cookies();store.delete('cr_test_account');store.delete('cr_test_survey');store.delete('cr_test_messages');store.delete('cr_test_suggestions');}
+  const client = await authClient();
+  if (client) {
+    const { error } = await client.auth.signOut();
+    if (error) throw new Error('Unable to log out. Please try again.');
+  }
+  revalidatePath('/', 'layout');
+  redirect('/login');
+}
+
+export async function assignRole(_: AuthState, form: FormData): Promise<AuthState> {
+  const account = await requireAccount();
+  if (account.role !== 'admin') return { error: 'Administrator access is required.' };
+  const id = String(form.get('id') || '');
+  const role = form.get('role');
+  const college = String(form.get('college_id') || '').trim();
+  if (!isRole(role) || !/^[0-9a-f-]{36}$/i.test(id)) return { error: 'Choose a valid user and role.' };
+  if ((role === 'student' || role === 'faculty') && !college) return { error: 'Choose a college for students and faculty.' };
+  if (id === account.id) return { error: 'Ask another administrator to change your role.' };
+  const client = await authClient();
+  const { error } = await client!.rpc('assign_user_role', { target_id: id, new_role: role, new_college: college || null });
+  if (error) return { error: 'The role could not be updated. Refresh the page and try again.' };
+  revalidatePath('/admin');
+  return { message: 'Role updated.' };
+}
+
+
+export async function authenticateWithGoogle(_: AuthState, form: FormData): Promise<AuthState> {
+  const client = await authClient();
+  if (!client) return { error: 'Google sign-in is unavailable right now. Please try again later.' };
+  const origin = (await headers()).get('origin');
+  if (!origin) return { error: 'Please refresh the page and try again.' };
+  const name = String(form.get('name') || '').trim();
+  const kind = String(form.get('account_kind') || '');
+  if (form.get('mode') === 'signup') {
+    const yearInput = kind === 'student' ? String(form.get('admission_year') || '') : '';
+    const year = yearInput ? Number(yearInput) : null;
+    const college = String(form.get('requested_college') || '').trim();
+    if (!['student','alumni','faculty','plus_two','parent'].includes(kind) || name.length < 2 || name.length > 80) return { error: 'Enter your name and choose what best describes you.' };
+    if (['student','alumni','faculty'].includes(kind) && (!college || college.length > 160)) return { error: 'Enter your college name.' };
+    if (kind === 'student' && year === null) return { error: 'Enter your admission year.' };
+    if (year !== null && (!Number.isInteger(year) || year < 1950 || year > 2027)) return { error: 'Enter a valid admission year.' };
+    (await cookies()).set('community_onboarding', JSON.stringify({ name, kind, college, year }), { httpOnly: true, secure: origin.startsWith('https:'), sameSite: 'lax', path: '/auth', maxAge: 600 });
+  }
+  const { data, error } = await client.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${origin}/auth/callback` } });
+  if (error || !data.url) return { error: 'Google sign-in could not start. Please try again.' };
+  redirect(data.url);
+}
+
+export async function verifyEnrollment(_: AuthState, form: FormData): Promise<AuthState> {
+ const account=await requireAccount();
+ if(account.role!=='admin')return {error:'Administrator access required.'};
+ const id=String(form.get('id')||'');
+ const until=String(form.get('verified_until')||'');
+ if(!/^[0-9a-f-]{36}$/i.test(id))return {error:'Invalid student account.'};
+ if(until && (!/^\d{4}-\d{2}-\d{2}$/.test(until) || !Number.isFinite(Date.parse(until))))return {error:'Choose a valid expiry date.'};
+ const client=await authClient();
+ const {error}=await client!.rpc('verify_current_enrollment',{target_id:id,valid_until:until?`${until}T23:59:59+05:30`:null});
+ if(error)return {error:'Check that this account has a student role and college. Expiry must be in the future and within one year.'};
+ revalidatePath('/admin');revalidatePath('/survey');revalidatePath('/survey/results');revalidatePath('/colleges/geck');
+ return {message:until?'Enrollment verification saved.':'Enrollment verification revoked.'};
+}

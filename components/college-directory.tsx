@@ -1,0 +1,111 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import catalogue from '@/lib/onboarding-catalogue.json';
+import categories from '@/lib/keam-categories.json';
+import cutoffs from '@/lib/onboarding-cutoffs.json';
+import { matchingClosingRanks, parseJourneyRank } from '@/lib/admission-journey';
+import type { College } from '@/lib/colleges';
+
+function Icon({ kind }: { kind: 'search' | 'pin' | 'book' | 'save' | 'external' }) {
+  const paths = {
+    search: <><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4 4" /></>,
+    pin: <><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z" /><circle cx="12" cy="10" r="2" /></>,
+    book: <><path d="M12 5v15M12 5C8 2 3 4 3 4v15s5-2 9 1c4-3 9-1 9-1V4s-5-2-9 1Z" /></>,
+    save: <path d="M6 3h12v18l-6-4-6 4V3Z" />,
+    external: <><path d="M14 3h7v7M21 3l-10 10M10 3H3v18h18v-7" /></>,
+  };
+  return <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[kind]}</svg>;
+}
+
+export default function CollegeDirectory({ colleges, saved, toggle, onView, interest, onClearInterest, admissionFilters }: {
+  admissionFilters?: {course:number;rank:string;category:string}|null;
+  colleges: College[]; saved: string[]; toggle: (id: string) => void; onView: (id: string) => void;
+  interest?: { area: string; courses: string[] } | null; onClearInterest?: () => void;
+}) {
+  const resultsRef = useRef<HTMLDivElement>(null);
+  const [course,setCourse] = useState(admissionFilters ? String(admissionFilters.course) : '');
+  const [rank,setRank] = useState(admissionFilters?.rank ?? '');
+  const [category,setCategory] = useState(admissionFilters?.category ?? 'SM');
+  const parsedRank = rank ? parseJourneyRank(rank) : null;
+  const rankInvalid = rank !== '' && parsedRank === null;
+  const matches = course === '' ? null : matchingClosingRanks(cutoffs,Number(course),category,null);
+  const cutoffsByCollege = new Map(matches?.map(row => [row.college, row]));
+  const closingRank = (college: College) => cutoffsByCollege.get(college.cee_code ?? '')?.ranks[category] ?? Infinity;
+  const isEligible = (college: College) => parsedRank !== null && Number.isFinite(closingRank(college)) && parsedRank <= closingRank(college);
+  const [query, setQuery] = useState('');
+  const [districts, setDistricts] = useState<string[]>([]);
+  const [types, setTypes] = useState<string[]>([]);
+  const [autonomous, setAutonomous] = useState(false);
+  const [sort, setSort] = useState('default');
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  const districtOptions = [...new Set(colleges.map(c => c.district))].sort();
+  const typeOptions = [...new Set(colleges.map(c => c.type))].sort();
+  const flip = (values: string[], value: string) => values.includes(value) ? values.filter(v => v !== value) : [...values, value];
+  const filtered = colleges.filter(c => `${c.name} ${c.short} ${c.district}`.toLowerCase().includes(query.trim().toLowerCase()) && (!districts.length || districts.includes(c.district)) && (!types.length || types.includes(c.type)) && (!autonomous || c.autonomous === true));
+  if (matches) filtered.sort((a, b) => closingRank(a) - closingRank(b) || a.name.localeCompare(b.name));
+  if (!matches && sort === 'name') filtered.sort((a, b) => a.name.localeCompare(b.name));
+  if (!matches && sort === 'courses') filtered.sort((a, b) => (b.btech_course_count ?? -1) - (a.btech_course_count ?? -1));
+  const firstEligibleId = filtered.find(isEligible)?.id;
+  const eligibleCount = filtered.filter(isEligible).length;
+  const visibleCollegeIds = filtered.map(college => college.id).join(',');
+  useEffect(() => {
+    if (!firstEligibleId || !parsedRank || course === '') return;
+    // Wait until the student pauses typing before moving the results into view.
+    const timer = window.setTimeout(() => {
+      const first = resultsRef.current?.querySelector<HTMLElement>('[data-eligible="true"]');
+      first?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    }, 900);
+    return () => window.clearTimeout(timer);
+  }, [course, category, parsedRank, firstEligibleId, visibleCollegeIds]);
+  const activeCount = districts.length + types.length + Number(autonomous) + Number(course !== '') + Number(rank !== '');
+  const reset = () => { setCourse('');setRank('');setCategory('SM'); setQuery(''); setDistricts([]); setTypes([]); setAutonomous(false); setSort('default'); };
+
+  return <section id="colleges" className="college-directory" aria-labelledby="directory-heading">
+    <aside className="directory-sidebar" aria-label="College filters">
+      <button className="directory-filter-toggle" aria-expanded={filtersOpen} aria-controls="directory-filter-fields" onClick={() => setFiltersOpen(!filtersOpen)}>Filters {activeCount > 0 && `(${activeCount})`} <span aria-hidden="true">{filtersOpen ? '−' : '+'}</span></button>
+      <div id="directory-filter-fields" className={filtersOpen ? 'directory-filter-fields is-open' : 'directory-filter-fields'}>
+        <div className="directory-filter-heading"><h3>Filters</h3><button onClick={reset}>Reset all</button></div>
+        <fieldset><legend>Course and KEAM rank</legend><label htmlFor="directory-course">Preferred course</label><select id="directory-course" value={course} onChange={e=>setCourse(e.target.value)}><option value="">All courses</option>{catalogue.courses.map((name,index)=><option key={index} value={index}>{name}</option>)}</select><label htmlFor="directory-rank">Overall engineering rank</label><input id="directory-rank" type="text" inputMode="numeric" value={rank} onChange={e=>setRank(e.target.value)} placeholder="Enter rank" aria-invalid={rankInvalid}/>{rankInvalid&&<p role="alert">Enter a whole-number rank from 1 to 10,00,000.</p>}<label htmlFor="directory-category">Allotment category</label><select id="directory-category" value={category} onChange={e=>setCategory(e.target.value)}>{categories.categories.map(item=><option key={item.code} value={item.code}>{item.code} - {item.name}</option>)}</select></fieldset>
+        <fieldset><legend>District</legend>{districtOptions.map(d => <label key={d}><input type="checkbox" checked={districts.includes(d)} onChange={() => setDistricts(flip(districts, d))} /><span>{d}</span><small>{colleges.filter(c => c.district === d).length}</small></label>)}</fieldset>
+        <fieldset><legend>College ownership</legend>{typeOptions.map(t => <label key={t}><input type="checkbox" checked={types.includes(t)} onChange={() => setTypes(flip(types, t))} /><span>{t}</span><small>{colleges.filter(c => c.type === t).length}</small></label>)}</fieldset>
+        <fieldset><legend>Academic status</legend><label><input type="checkbox" checked={autonomous} onChange={e => setAutonomous(e.target.checked)} /><span>Autonomous</span></label></fieldset>
+      </div>
+    </aside>
+    <div className="directory-main">
+      <h2 id="directory-heading">Explore colleges</h2><p className="directory-intro">Search by college name or location.</p>
+      {course !== '' && <div className="directory-interest" role="status"><strong>{catalogue.courses[Number(course)]}</strong><p>{parsedRank ? `Overall rank ${parsedRank.toLocaleString('en-IN')} - ${category} - Historical cutoff matches` : 'Colleges with this course in the CEE allotment record'}</p><small>2025 Phase 2. Exact course and category; Green cards match your rank. Colleges without a published cutoff appear last. Historical matches do not guarantee current eligibility or admission. Special quotas are not compared.</small><button className="text-button" onClick={()=>{setCourse('');setRank('');}}>Clear course and rank</button></div>}
+      {interest && <div className="directory-interest" role="status"><div><strong>Explore with {interest.area.toLowerCase()} in mind</strong><button className="text-button" onClick={onClearInterest} aria-label="Clear interest guidance">Clear ×</button></div><p>B.Tech courses from your check: {interest.courses.join(', ')}. Compare syllabuses, facilities and costs as you browse.</p>{interest.area !== 'People & communication' && colleges.some(college => college.id === 'geck') && <Link href="/colleges/geck#courses">Explore GEC Kozhikode’s engineering course list ↗</Link>}<small>Showing the full directory. These are exploration prompts, not aptitude matches or confirmed course availability at every college.</small></div>}
+      <label className="directory-search"><Icon kind="search" /><input aria-label="Search colleges by name or location" value={query} onChange={e => setQuery(e.target.value)} placeholder="Search college name or location" type="search" /></label>
+      <div className="directory-toolbar"><p role="status">{filtered.length} {filtered.length === 1 ? 'college' : 'colleges'} found</p><label>Sort by <select value={matches ? 'default' : sort} disabled={matches !== null} onChange={e => setSort(e.target.value)}><option value="default">{matches ? 'Cutoff rank: low to high' : 'Directory order'}</option><option value="name">College name</option><option value="courses">B.Tech courses</option></select></label></div>
+      {matches && parsedRank !== null && <p className="directory-match-summary" role="status">{eligibleCount ? `${eligibleCount} ${eligibleCount === 1 ? 'college matches' : 'colleges match'} your rank; look for the green cards.` : 'No published cutoffs match this rank with your current filters.'} Deeper green means a larger relative margin inside the historical cutoff, not a measured admission probability. Historical cutoff matches do not guarantee admission.</p>}
+      {activeCount > 0 && <div className="directory-chips">{districts.map(d => <button key={d} aria-label={`Remove ${d} filter`} onClick={() => setDistricts(flip(districts, d))}>{d} <span aria-hidden="true">×</span></button>)}{types.map(t => <button key={t} aria-label={`Remove ${t} filter`} onClick={() => setTypes(flip(types, t))}>{t} <span aria-hidden="true">×</span></button>)}{autonomous && <button aria-label="Remove autonomous filter" onClick={() => setAutonomous(false)}>Autonomous <span aria-hidden="true">×</span></button>}</div>}
+      <div className="directory-grid" ref={resultsRef}>{filtered.map(c => {
+        const photo = c.image_url || (c.id === 'geck' ? '/assets/geck-campus.jpeg' : null);
+        const cutoff = cutoffsByCollege.get(c.cee_code ?? '');
+        const eligible = isEligible(c);
+        const rankMargin = eligible ? closingRank(c) - parsedRank! : 0;
+        const greenIntensity = eligible ? Math.min(1, Math.max(0, rankMargin / closingRank(c))) : 0;
+        const eligibleStyle = eligible ? {
+          backgroundColor: `rgb(${Math.round(220 - 86 * greenIntensity)}, ${Math.round(252 - 13 * greenIntensity)}, ${Math.round(231 - 59 * greenIntensity)})`,
+          borderColor: `rgb(${Math.round(37 - 15 * greenIntensity)}, ${Math.round(131 - 30 * greenIntensity)}, ${Math.round(75 - 23 * greenIntensity)})`,
+        } : undefined;
+        return <article className={`directory-card${eligible ? ' directory-card-eligible' : ''}`} style={eligibleStyle} data-eligible={eligible} key={c.id}>
+          {eligible && <span className="directory-eligible-tick" role="img" aria-label="Your rank is within the historical cutoff" title="Your rank is within the historical cutoff"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span>}
+          <div className="directory-card-photo" style={{ backgroundColor: c.color }}>{photo ? <img src={photo} alt={`${c.name} campus`} loading="lazy" /> : <div className="directory-photo-placeholder"><span>{c.short}</span><small>Campus photo coming soon</small></div>}</div>
+          <div className="directory-card-body"><h3>{c.name}</h3><p className="directory-location"><Icon kind="pin" />{c.district}, Kerala</p>
+            {eligible && <p className="directory-rank-margin">{rankMargin === 0 ? 'At the historical closing rank' : `${rankMargin.toLocaleString('en-IN')} ranks inside the historical cutoff`}</p>}
+            <div className="directory-badges"><span>{c.type}</span>{c.autonomous === true && <span>Autonomous</span>}</div>
+            <p className="directory-courses"><Icon kind="book" />{c.btech_course_count != null ? `${c.btech_course_count} B.Tech ${c.btech_course_count === 1 ? 'course' : 'courses'}` : 'B.Tech courses: details coming soon'}</p>
+            {matches && !Number.isFinite(closingRank(c)) && <p className="directory-courses">Cutoff not published for this course and category.</p>}
+            {cutoff && <p className="directory-courses"><span><strong>{catalogue.courses[Number(course)]}</strong><br/>{category} closing rank: {cutoff.ranks[category as keyof typeof cutoff.ranks]?.toLocaleString('en-IN') ?? 'Not published'} - 2025 Phase 2<br/><a href={`${catalogue.source}#page=${cutoff.page}`} target="_blank" rel="noopener noreferrer">Official CEE record</a></span></p>}
+            <div className="directory-card-actions"><button className="directory-save" aria-label={`${saved.includes(c.id) ? 'Unsave' : 'Save'} ${c.name}`} aria-pressed={saved.includes(c.id)} onClick={() => toggle(c.id)}><Icon kind="save" />{saved.includes(c.id) ? 'Saved' : 'Save'}</button>{c.id === 'geck' ? <Link className="directory-view" href="/colleges/geck">View college</Link> : <button className="directory-view" onClick={() => onView(c.id)}>View college</button>}</div>
+            <a className="directory-map" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${c.name}, ${c.district}, Kerala`)}`} target="_blank" rel="noopener noreferrer"><Icon kind="external" />View on maps<span className="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </article>;
+      })}</div>
+      {!filtered.length && <div className="directory-empty"><h3>No colleges match your search</h3><p>Try another name or location, or clear your filters.</p><button className="outline" onClick={reset}>Clear search and filters</button></div>}
+    </div>
+  </section>;
+}

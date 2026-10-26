@@ -1,0 +1,6 @@
+export const roles = ['member', 'student', 'faculty', 'admin'] as const;
+export type Role = typeof roles[number];
+export type Account = { id: string; display_name: string; role: Role; college_id: string | null; account_kind?: string; requested_college?: string; test_mode?: boolean; email_verified?: boolean; student_verified_until?: string | null };
+export function isRole(value: unknown): value is Role {
+  return typeof value === 'string' && roles.includes(value as Role);
+}

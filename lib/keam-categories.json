@@ -1,0 +1,20 @@
+{
+  "source": "https://www.cee.kerala.gov.in/keam2025/pdf/Prospectus.pdf#page=18",
+  "clause": "4.1.5",
+  "year": 2025,
+  "categories": [
+    { "code": "SM", "name": "State Merit" },
+    { "code": "EZ", "name": "Ezhava" },
+    { "code": "MU", "name": "Muslim" },
+    { "code": "LA", "name": "Latin Catholic and Anglo Indian" },
+    { "code": "DV", "name": "Dheevara and related communities" },
+    { "code": "VK", "name": "Viswakarma and related communities" },
+    { "code": "BH", "name": "Other Backward Hindu" },
+    { "code": "BX", "name": "Other Backward Christian" },
+    { "code": "KN", "name": "Kusavan and related communities" },
+    { "code": "KU", "name": "Kudumbi" },
+    { "code": "SC", "name": "Scheduled Castes" },
+    { "code": "ST", "name": "Scheduled Tribes" },
+    { "code": "EW", "name": "Economically Weaker Sections (EWS)" }
+  ]
+}

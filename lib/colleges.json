@@ -1,0 +1,101 @@
+[
+  {
+    "id": "geck",
+    "name": "Government Engineering College Kozhikode",
+    "district": "Kozhikode",
+    "type": "Government",
+    "short": "GECK",
+    "color": "#dce8e0",
+    "url": "https://www.geckkd.ac.in/"
+  },
+  {
+    "id": "cet",
+    "name": "College of Engineering Trivandrum",
+    "district": "Thiruvananthapuram",
+    "type": "Government",
+    "short": "CET",
+    "color": "#dce8e0",
+    "url": "https://www.cet.ac.in/"
+  },
+  {
+    "id": "gect",
+    "name": "Government Engineering College Thrissur",
+    "district": "Thrissur",
+    "type": "Government",
+    "short": "GECT",
+    "color": "#e9e5d8",
+    "url": "https://gectcr.ac.in/"
+  },
+  {
+    "id": "tkm",
+    "name": "TKM College of Engineering",
+    "district": "Kollam",
+    "type": "Aided",
+    "short": "TKM",
+    "color": "#e1e8eb",
+    "url": "https://tkmce.ac.in/"
+  },
+  {
+    "id": "mace",
+    "name": "Mar Athanasius College of Engineering",
+    "district": "Ernakulam",
+    "type": "Aided",
+    "short": "MACE",
+    "color": "#ece3d9",
+    "url": "https://www.mace.ac.in/"
+  },
+  {
+    "id": "rit",
+    "name": "Rajiv Gandhi Institute of Technology",
+    "district": "Kottayam",
+    "type": "Government",
+    "short": "RIT",
+    "color": "#e4e7d8",
+    "url": "https://www.rit.ac.in/"
+  },
+  {
+    "id": "nss",
+    "name": "NSS College of Engineering",
+    "district": "Palakkad",
+    "type": "Aided",
+    "short": "NSS",
+    "color": "#e2e5ef",
+    "url": "https://www.nssce.ac.in/"
+  },
+  {
+    "id": "mec",
+    "name": "Government Model Engineering College",
+    "district": "Ernakulam",
+    "type": "Government",
+    "short": "MEC",
+    "color": "#e4ece4",
+    "url": "https://www.mec.ac.in/"
+  },
+  {
+    "id": "barton",
+    "name": "Government Engineering College Barton Hill",
+    "district": "Thiruvananthapuram",
+    "type": "Government",
+    "short": "GECB",
+    "color": "#e6e2dc",
+    "url": "https://www.gecbh.ac.in/"
+  },
+  {
+    "id": "rajagiri",
+    "name": "Rajagiri School of Engineering & Technology",
+    "district": "Ernakulam",
+    "type": "Private",
+    "short": "RSET",
+    "color": "#dce9e5",
+    "url": "https://www.rajagiritech.ac.in/"
+  },
+  {
+    "id": "fisat",
+    "name": "Federal Institute of Science and Technology",
+    "district": "Ernakulam",
+    "type": "Private",
+    "short": "FISAT",
+    "color": "#ece3d8",
+    "url": "https://fisat.ac.in/"
+  }
+]

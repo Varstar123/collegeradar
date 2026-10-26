@@ -1,0 +1,75 @@
+.assessment{--assessment-green:#176b52;--assessment-ink:#173c36;--assessment-muted:#5e7268;color:var(--assessment-ink);max-width:760px;margin:0 auto;padding:0 2px 8px}
+.assessment h2{font-size:clamp(25px,3vw,34px);line-height:1.22;letter-spacing:-1px;margin:0 0 12px}
+.assessment h2:focus,.question legend:focus{outline:none}
+.assessment .intro{font-size:14px;line-height:1.75;color:var(--assessment-muted);margin:0 0 20px;max-width:650px}
+.progress{display:flex;flex-wrap:wrap;justify-content:space-between;gap:9px;color:var(--assessment-muted);font-size:12px;margin:0 0 24px;font-variant-numeric:tabular-nums}
+.progress>span:first-child{color:var(--assessment-green);font-weight:650}
+.progress progress{width:100%;height:6px;border:0;border-radius:8px;overflow:hidden;appearance:none;background:#e2ebe3;accent-color:var(--assessment-green)}
+.progress progress::-webkit-progress-bar{background:#e2ebe3;border-radius:8px}
+.progress progress::-webkit-progress-value{background:var(--assessment-green);border-radius:8px;transition:width 180ms ease}
+.progress progress::-moz-progress-bar{background:var(--assessment-green);border-radius:8px}
+.questionPanel{animation:question-enter 200ms cubic-bezier(.2,.75,.3,1)}
+@keyframes question-enter{from{transform:translateX(10px)}to{transform:translateX(0)}}
+.questionType{display:flex;align-items:center;gap:11px;margin-bottom:17px;color:var(--assessment-muted);font-size:12px;line-height:1.5}
+.areaIcon{display:grid;place-items:center;width:43px;height:43px;flex:0 0 43px;border-radius:14px;color:#3b6f9d;background:#eaf1f8}
+.areaIcon[data-area=electronics]{color:#7360a0;background:#f0edf8}.areaIcon[data-area=mechanical]{color:#9b663e;background:#f8efe5}.areaIcon[data-area=civil]{color:#337b65;background:#e9f3ed}.areaIcon[data-area=process]{color:#a25b73;background:#f8edf1}
+.question{border:0;padding:0;margin:0;min-width:0}
+.question legend{font-family:var(--font-heading,inherit);font-weight:650;font-size:21px;line-height:1.55;letter-spacing:-.3px;color:var(--assessment-ink);padding:0;max-width:100%}
+.assessment .question>p{font-size:12px;line-height:1.7;color:var(--assessment-muted);margin:10px 0 18px}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.option{display:flex;align-items:center;gap:10px;position:relative;min-height:62px;border:1px solid #d4e1d7;border-radius:12px;background:#fff;padding:14px;color:var(--assessment-ink);font-size:14px;line-height:1.6;cursor:pointer;transition:border-color 160ms,background 160ms,transform 160ms}
+.option input{appearance:none;width:18px;height:18px;flex:0 0 18px;border:1px solid #a8bdae;border-radius:50%;background:#fff;margin:0;outline-offset:3px}
+.option input:checked{border:5px solid var(--assessment-green)}
+.option>span:not(.selectedMark){flex:1;min-width:0;overflow-wrap:anywhere}
+.selectedMark{font-size:15px;font-weight:700;color:var(--assessment-green);visibility:hidden;flex-shrink:0}
+.option[data-selected=true]{background:#edf6ee;border-color:var(--assessment-green)}
+.option[data-selected=true] .selectedMark{visibility:visible}
+.option[data-unsure=true]{grid-column:1/-1;min-height:48px;font-size:12px;background:#f5f8f3}
+.option[data-unsure=true][data-selected=true]{background:#edf6ee}
+.option:focus-within{outline:2px solid #b49a4e;outline-offset:3px}
+.navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px}
+.primary,.secondary,.explore{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:46px;border-radius:10px;font:inherit;font-size:13px;font-weight:600;line-height:1.5;padding:12px 18px;cursor:pointer;transition:background 160ms,transform 160ms,border-color 160ms}
+.primary,.explore{text-transform:uppercase;border:1px solid var(--assessment-green);background:var(--assessment-green);color:#fff}
+.secondary{border:1px solid #cadbce;background:transparent;color:var(--assessment-ink)}
+.primary:disabled,.secondary:disabled{opacity:.5;cursor:default}
+.assessment .note,.assessment .source{font-size:11px;line-height:1.85;color:var(--assessment-muted);margin:20px 0 0}
+.source a{color:var(--assessment-green);text-decoration:underline;text-underline-offset:3px}
+.summary{display:flex;flex-wrap:wrap;gap:8px 22px;padding:16px 0 20px;margin-bottom:22px;border-bottom:1px solid #dce7de;font-size:12px;color:var(--assessment-muted)}
+.summary strong{font-size:19px;color:var(--assessment-green);margin-right:4px;font-variant-numeric:tabular-nums}
+.recommendations{display:grid;gap:20px}
+.branch{border:1px solid #d8e4da;border-radius:16px;background:#fff;padding:23px}
+.branchHeading{display:flex;gap:12px;align-items:flex-start}
+.branchHeading>div{min-width:0}
+.assessment .branch h3{font-size:20px;line-height:1.45;letter-spacing:-.4px;margin:0}
+.assessment .branchHeading p{font-size:12px;line-height:1.7;margin:5px 0 0;color:var(--assessment-muted)}
+.signals{display:flex;gap:8px 18px;flex-wrap:wrap;margin:18px 0 12px;font-size:12px;color:var(--assessment-muted)}
+.signals strong{color:var(--assessment-green);margin-left:3px}
+.assessment .branchReason{font-size:12px;line-height:1.8;margin:0 0 18px;color:var(--assessment-muted)}
+.branch h4{font-size:13px;line-height:1.6;margin:0 0 10px;color:var(--assessment-ink)}
+.courses{display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:0;list-style:none}
+.assessment .courses li{font-size:12px;line-height:1.6;padding:6px 10px;border-radius:7px;background:#edf4ee;color:#275a42;overflow-wrap:anywhere;max-width:100%}
+.related summary,.method summary,.review summary{cursor:pointer;font-size:13px;line-height:1.6;font-weight:600;min-height:44px;padding:12px 0;color:var(--assessment-ink)}
+.related{margin-top:4px}
+.assessment .activity{font-size:12px;line-height:1.85;color:var(--assessment-muted);padding-top:16px;border-top:1px solid #e2eae3;margin:18px 0 14px}
+.activity strong{color:var(--assessment-ink)}
+.explore{font-size:12px;text-align:left;justify-content:space-between;gap:12px;max-width:100%}
+.method,.review{border-top:1px solid #d5e2d8;margin-top:24px;padding-top:8px}
+.method p{font-size:12px;line-height:1.85;color:var(--assessment-muted);margin:6px 0 13px}
+.tableWrap{overflow-x:auto;margin:16px 0}
+.tableWrap table{font-size:12px}
+.tableWrap caption{text-align:left;font-weight:600;margin-bottom:8px}
+.tableWrap th,.tableWrap td{font-weight:400;line-height:1.6;padding:11px 8px;color:var(--assessment-ink)}
+.tableWrap thead th{font-weight:650;background:#edf4ee}
+.tableWrap small{font-size:11px;color:var(--assessment-muted)}
+.review ol{padding-left:23px}
+.review li{padding:12px 0;border-bottom:1px solid #e1eae3}
+.assessment .review h3{font-size:14px;line-height:1.7;letter-spacing:0;margin:0}
+.assessment .review p{font-size:12px;line-height:1.8;margin:7px 0;color:var(--assessment-muted)}
+.review li::marker{color:#99673f;font-weight:650}
+.review li[data-correct=true]::marker{color:var(--assessment-green)}
+.source+.secondary{margin-top:18px}
+.assessment button:focus-visible,.assessment summary:focus-visible,.assessment a:focus-visible{outline:3px solid #b49a4e;outline-offset:3px}
+@media(hover:hover){.option:hover{background:#f3f8f2;border-color:#7da68a;transform:translateY(-1px)}.primary:enabled:hover,.explore:hover{background:#105c44;transform:translateY(-1px)}.secondary:enabled:hover{background:#eaf2eb}}
+@media(max-width:600px){.assessment h2{font-size:25px}.assessment .intro{font-size:12px;margin-bottom:16px}.progress{margin-bottom:18px}.question legend{font-size:18px;line-height:1.5}.questionType{margin-bottom:14px;font-size:11px}.areaIcon{width:36px;height:36px;flex-basis:36px;border-radius:12px}.areaIcon svg{width:21px;height:21px}.options{gap:9px}.option{font-size:13px;padding:12px 10px;gap:8px;min-height:61px}.option input{width:16px;height:16px;flex-basis:16px}.option[data-unsure=true]{font-size:11px}.navigation{margin-top:20px}.primary,.secondary{font-size:12px;padding:11px 14px;gap:9px}.primary{max-width:75%}.branch{padding:18px}.assessment .branch h3{font-size:18px}.signals{gap:6px 13px}.summary{gap:7px 16px}.summary strong{font-size:17px}.tableWrap th,.tableWrap td{font-size:11px;padding:9px 5px}.assessment .note{font-size:10px}.explore{width:100%}}
+@media(max-width:360px){.options{grid-template-columns:1fr}.option{min-height:48px}.assessment h2{font-size:23px}}
+@media(prefers-reduced-motion:reduce){.questionPanel{animation:none}.option,.primary,.secondary,.explore,.progress progress::-webkit-progress-value{transition:none}.option:hover,.primary:enabled:hover,.explore:hover{transform:none}}

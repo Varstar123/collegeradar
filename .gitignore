@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+
+# Local previews and working artifacts; retain reproducible research inputs.
+.openai/*
+!.openai/geck-research/
+!.openai/ktu-affiliated-colleges-2026-27.json

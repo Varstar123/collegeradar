@@ -1,0 +1,234 @@
+{
+  "p1": [
+    {
+      "course": "Applied Electronics and Instrumentation Engineering",
+      "page": 1,
+      "ranks": {
+        "SM": 11530,
+        "EZ": 17344,
+        "MU": 14099,
+        "LA": 46014,
+        "DV": 48210,
+        "VK": 15918,
+        "BH": 15676,
+        "BX": 41092,
+        "KN": 47064,
+        "KU": null,
+        "SC": 62150,
+        "ST": null,
+        "EW": 36579
+      }
+    },
+    {
+      "course": "Civil Engineering",
+      "page": 2,
+      "ranks": {
+        "SM": 12998,
+        "EZ": 19951,
+        "MU": 16470,
+        "LA": 38628,
+        "DV": 32701,
+        "VK": 20191,
+        "BH": 18040,
+        "BX": 18336,
+        "KN": 30513,
+        "KU": null,
+        "SC": 47867,
+        "ST": 29061,
+        "EW": 35251
+      }
+    },
+    {
+      "course": "Computer Science and Design",
+      "page": 8,
+      "ranks": {
+        "SM": 8401,
+        "EZ": 9283,
+        "MU": 9483,
+        "LA": 27482,
+        "DV": 32850,
+        "VK": 10026,
+        "BH": 9757,
+        "BX": null,
+        "KN": null,
+        "KU": 34281,
+        "SC": 34033,
+        "ST": 60199,
+        "EW": 18379
+      }
+    },
+    {
+      "course": "Chemical Engineering",
+      "page": 8,
+      "ranks": {
+        "SM": 8328,
+        "EZ": 14121,
+        "MU": 12350,
+        "LA": 24460,
+        "DV": 29621,
+        "VK": 11858,
+        "BH": 16836,
+        "BX": 28193,
+        "KN": 48612,
+        "KU": null,
+        "SC": 47823,
+        "ST": 65515,
+        "EW": 23149
+      }
+    },
+    {
+      "course": "Electronics and Communication Engineering",
+      "page": 19,
+      "ranks": {
+        "SM": 4847,
+        "EZ": 9093,
+        "MU": 7427,
+        "LA": 16363,
+        "DV": 17074,
+        "VK": 8768,
+        "BH": 9131,
+        "BX": 16652,
+        "KN": 22152,
+        "KU": 46717,
+        "SC": 32017,
+        "ST": 66839,
+        "EW": 11365
+      }
+    },
+    {
+      "course": "Mechanical Engineering",
+      "page": 32,
+      "ranks": {
+        "SM": 9575,
+        "EZ": 16560,
+        "MU": 15599,
+        "LA": 28335,
+        "DV": 40741,
+        "VK": 16067,
+        "BH": 15672,
+        "BX": 45820,
+        "KN": 33150,
+        "KU": 58817,
+        "SC": 46087,
+        "ST": null,
+        "EW": 24628
+      }
+    }
+  ],
+  "p2": [
+    {
+      "course": "Applied Electronics and Instrumentation Engineering",
+      "page": 1,
+      "ranks": {
+        "SM": 12426,
+        "EZ": 19074,
+        "MU": 15332,
+        "LA": 61615,
+        "DV": 63837,
+        "VK": 18681,
+        "BH": 26305,
+        "BX": 50040,
+        "KN": 47064,
+        "KU": null,
+        "SC": 62776,
+        "ST": null,
+        "EW": 44531
+      }
+    },
+    {
+      "course": "Civil Engineering",
+      "page": 2,
+      "ranks": {
+        "SM": 15103,
+        "EZ": 22661,
+        "MU": 19126,
+        "LA": 38628,
+        "DV": 32701,
+        "VK": 20781,
+        "BH": 22009,
+        "BX": 28193,
+        "KN": 30513,
+        "KU": null,
+        "SC": 49687,
+        "ST": 29061,
+        "EW": 35816
+      }
+    },
+    {
+      "course": "Computer Science and Design",
+      "page": 7,
+      "ranks": {
+        "SM": 9520,
+        "EZ": 12463,
+        "MU": 10352,
+        "LA": 36312,
+        "DV": 32850,
+        "VK": 10026,
+        "BH": 13859,
+        "BX": null,
+        "KN": null,
+        "KU": null,
+        "SC": 40338,
+        "ST": 60199,
+        "EW": 23344
+      }
+    },
+    {
+      "course": "Chemical Engineering",
+      "page": 8,
+      "ranks": {
+        "SM": 8885,
+        "EZ": 16917,
+        "MU": 14196,
+        "LA": 28290,
+        "DV": 29621,
+        "VK": 18045,
+        "BH": 16836,
+        "BX": 24173,
+        "KN": 48612,
+        "KU": null,
+        "SC": 58142,
+        "ST": 65515,
+        "EW": 23516
+      }
+    },
+    {
+      "course": "Electronics and Communication Engineering",
+      "page": 18,
+      "ranks": {
+        "SM": 5654,
+        "EZ": 10420,
+        "MU": 9042,
+        "LA": 20125,
+        "DV": 17074,
+        "VK": 10304,
+        "BH": 10326,
+        "BX": 16652,
+        "KN": 22152,
+        "KU": 46717,
+        "SC": 37917,
+        "ST": 66839,
+        "EW": 12076
+      }
+    },
+    {
+      "course": "Mechanical Engineering",
+      "page": 31,
+      "ranks": {
+        "SM": 13015,
+        "EZ": 19315,
+        "MU": 18198,
+        "LA": 44603,
+        "DV": 40741,
+        "VK": 16945,
+        "BH": 19448,
+        "BX": 45820,
+        "KN": 33150,
+        "KU": 58817,
+        "SC": 46087,
+        "ST": null,
+        "EW": 24628
+      }
+    }
+  ]
+}
