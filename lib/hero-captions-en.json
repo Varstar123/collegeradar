@@ -1,0 +1,22 @@
+{
+  "01-after-plus-two": { "lead": "Plus Two is over.", "accent": "What’s next for you?" },
+  "02-too-many-opinions": { "lead": "Everyone has an opinion.", "accent": "Find your own direction." },
+  "03-interest-and-fit": { "lead": "Start with what you love.", "accent": "Find a course to match." },
+  "04-option-entry": { "lead": "Got your KEAM rank?", "accent": "Let’s explore your options." },
+  "05-know-your-campus": { "lead": "Your next four years.", "accent": "Get to know the campus." },
+  "06-course-or-college": { "lead": "Course or college?", "accent": "What matters most to you?" },
+  "07-beyond-the-name": { "lead": "A college is more", "accent": "than a famous name." },
+  "08-everyone-chooses-cse": { "lead": "CSE is popular.", "accent": "Is it right for you?" },
+  "09-near-home-or-away": { "lead": "Stay close to home?", "accent": "Or explore somewhere new?" },
+  "10-other-pathways": { "lead": "Is engineering your thing?", "accent": "Explore the possibilities." },
+  "11-total-cost": { "lead": "Tuition is only", "accent": "part of the picture." },
+  "12-hostel-and-food": { "lead": "The rooms. The food.", "accent": "The life between classes." },
+  "13-talk-to-students": { "lead": "Get the campus story.", "accent": "Straight from students." },
+  "14-branch-placements": { "lead": "Let’s talk placements.", "accent": "What about your branch?" },
+  "15-beyond-brochure": { "lead": "Look beyond the brochure.", "accent": "Meet the real campus." },
+  "16-scholarships": { "lead": "Big plans for college?", "accent": "Explore scholarship options." },
+  "17-after-keam": { "lead": "KEAM is done.", "accent": "Stay ready for what’s next." },
+  "18-rank-and-colleges": { "lead": "Your rank is a start.", "accent": "Explore where it could lead." },
+  "19-option-order": { "lead": "Your future. Your priorities.", "accent": "Build your option list." },
+  "20-historical-cutoffs": { "lead": "Learn from past cutoffs.", "accent": "Plan your next move." }
+}

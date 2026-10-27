@@ -13,7 +13,7 @@ export async function authenticate(mode: 'login' | 'signup', _: AuthState, form:
     if(!await startTestAccount(form))return {error:'Choose a test role.'};
     const destination=(!form.get('account_kind') || form.get('account_kind')==='student')?'/survey':'/community';
     revalidatePath('/', 'layout');
-    if(form.get('overlay')==='true')return {success:true,redirectTo:destination};
+    if(form.get('overlay')==='true')return {success:true,redirectTo:form.get('return_intent')==='assessment-results'?undefined:destination};
     redirect(destination);
   }
   const email = String(form.get('email') || '').trim();
@@ -45,7 +45,7 @@ export async function authenticate(mode: 'login' | 'signup', _: AuthState, form:
   if (user) { const { error } = await client.rpc('verify_student_membership'); if (error) return { error: 'Account verification is unavailable. Please try again after setup is complete.' }; }
   revalidatePath('/', 'layout');
   const destination=await postLoginDestination();
-  if (form.get('overlay') === 'true') return { success: true, redirectTo: destination === '/survey' ? destination : undefined };
+  if (form.get('overlay') === 'true') return { success: true, redirectTo: form.get('return_intent') !== 'assessment-results' && destination === '/survey' ? destination : undefined };
   redirect(destination);
 }
 
@@ -82,6 +82,12 @@ export async function authenticateWithGoogle(_: AuthState, form: FormData): Prom
   if (!client) return { error: 'Google sign-in is unavailable right now. Please try again later.' };
   const origin = (await headers()).get('origin');
   if (!origin) return { error: 'Please refresh the page and try again.' };
+  const store = await cookies();
+  if (form.get('return_intent') === 'assessment-results') {
+    store.set('auth_return_intent', 'assessment-results', { httpOnly: true, secure: origin.startsWith('https:'), sameSite: 'lax', path: '/auth', maxAge: 600 });
+  } else {
+    store.delete({ name: 'auth_return_intent', path: '/auth' });
+  }
   const name = String(form.get('name') || '').trim();
   const kind = String(form.get('account_kind') || '');
   if (form.get('mode') === 'signup') {

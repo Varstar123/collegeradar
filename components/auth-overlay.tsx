@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import AuthForm, { type SignupPreset } from './auth-form';
 
 type Mode = 'login' | 'signup';
-type OpenAuth = (mode: Mode, initialKind?: SignupPreset) => void;
+type OpenAuth = (mode: Mode, initialKind?: SignupPreset, intent?: 'assessment-results') => void;
 const AuthContext = createContext<OpenAuth>(() => {});
 
 export function useAuthOverlay() {
@@ -35,7 +35,9 @@ export function AuthTrigger({ className, children }: { className?: string; child
 export default function AuthOverlay({ children, configured, testMode = false }: { children: React.ReactNode; configured: boolean; testMode?: boolean }) {
   const [mode, setMode] = useState<Mode | null>(null);
   const [initialKind, setInitialKind] = useState<SignupPreset>();
-  const open = useCallback<OpenAuth>((nextMode, kind) => {
+  const [intent, setIntent] = useState<'assessment-results'>();
+  const open = useCallback<OpenAuth>((nextMode, kind, nextIntent) => {
+    setIntent(nextIntent);
     setInitialKind(nextMode === 'signup' ? kind : undefined);
     setMode(nextMode);
   }, []);
@@ -74,5 +76,5 @@ export default function AuthOverlay({ children, configured, testMode = false }: 
     if (event.target !== event.currentTarget) return;
     const bounds = event.currentTarget.getBoundingClientRect();
     if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) setMode(null);
-  }}><div className="auth-overlay-top"><span className="brand">◉ CollegeRadar</span><button type="button" className="auth-overlay-close" aria-label="Close login" onClick={() => setMode(null)}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button></div>{mode && <AuthForm key={`${mode}-${initialKind ?? 'default'}`} mode={mode} configured={configured} testMode={testMode} initialKind={initialKind} overlay onModeChange={setMode} onSuccess={() => { setMode(null); router.refresh(); }} />}</dialog></AuthContext.Provider>;
+  }}><div className="auth-overlay-top"><span className="brand">◉ CollegeRadar</span><button type="button" className="auth-overlay-close" aria-label="Close login" onClick={() => setMode(null)}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button></div>{mode && intent === 'assessment-results' && <p className="auth-results-note">Sign in to see your branch suggestions. Your answers are ready and waiting.</p>}{mode && <AuthForm key={`${mode}-${initialKind ?? 'default'}`} mode={mode} configured={configured} testMode={testMode} initialKind={initialKind} intent={intent} overlay onModeChange={setMode} onSuccess={() => { setMode(null); router.refresh(); }} />}</dialog></AuthContext.Provider>;
 }

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react';
 import slides from '@/lib/hero-slides.json';
 
 export default function HeroCarousel({ onKeam }: { onKeam: () => void }) {
+  const [language, setLanguage] = useState<'en' | 'ml'>('en');
   const [{ active, previous }, setSlide] = useState({ active: 0, previous: null as number | null });
   const [focused, setFocused] = useState(false);
   const [visible, setVisible] = useState(true);
@@ -25,7 +26,7 @@ export default function HeroCarousel({ onKeam }: { onKeam: () => void }) {
       setSlide(state => ({ previous: state.active, active: (state.active + 1) % slides.length }));
     }, 6000);
     return () => window.clearTimeout(timer);
-  }, [active, focused, visible]);
+  }, [active, focused, visible, language]);
 
   function move(direction: number) {
     setSlide(state => ({ previous: state.active, active: (state.active + direction + slides.length) % slides.length }));
@@ -44,7 +45,7 @@ export default function HeroCarousel({ onKeam }: { onKeam: () => void }) {
       if (event.key === 'ArrowRight') { event.preventDefault(); move(1); }
     }}>
     <h1 className="sr-only">CollegeRadar: find your next step after Plus Two</h1>
-    <div className="question-hero__art" role="group" aria-roledescription="slide" aria-label={`${active + 1} of ${slides.length}`}
+    <div className="question-hero__art" data-theme={current.theme}
       onPointerDown={event => { if (event.pointerType === 'touch') touchStart.current = event.clientX; }}
       onPointerUp={event => {
         if (event.pointerType === 'touch' && touchStart.current !== null) {
@@ -53,18 +54,24 @@ export default function HeroCarousel({ onKeam }: { onKeam: () => void }) {
         }
         touchStart.current = null;
       }} onPointerCancel={() => { touchStart.current = null; }}>
-      {displayed.map(index => <div key={slides[index].src}
+      <span className="question-hero__wordmark" lang="en">College<span>Radar</span></span>
+      <div className="question-hero__languages" role="group" aria-label="Carousel language" onKeyDown={event => event.stopPropagation()} onPointerDown={event => event.stopPropagation()}>
+        <button type="button" lang="en" aria-pressed={language === 'en'} onClick={() => setLanguage('en')}>English</button>
+        <button type="button" lang="ml" aria-pressed={language === 'ml'} onClick={() => setLanguage('ml')}>മലയാളം</button>
+      </div>
+      {displayed.map(index => <div key={slides[index].id} lang={language} data-theme={slides[index].theme} role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${slides.length}`}
         className={`question-hero__slide ${index === active ? 'is-active' : index === previous ? 'is-previous' : 'is-next'}`}
         aria-hidden={index !== active} inert={index !== active}>
-        <Image src={slides[index].src} alt={index === active ? current.alt : ''}
-          fill sizes="(max-width: 1360px) 90vw, 1224px" quality={75}
+        <Image src={slides[index].srcArtwork} alt=""
+          fill sizes="100vw" quality={75}
           preload={index === 0 && active === 0} loading={index === 0 && active === 0 ? undefined : 'eager'}
-          onError={() => { if (index === active) setFailed(current.src); }}
+          onError={() => { if (index === active) setFailed(current.srcArtwork); }}
           className="question-hero__image" />
-        {index === active && failed === current.src && <div className="question-hero__fallback" lang="ml"><p>{current.alt}</p></div>}
+        {index === active && failed === current.srcArtwork && <div className="question-hero__fallback" aria-hidden="true" />}
+        <h2 className="question-hero__headline">{language === 'en' ? <>{slides[index].headlineEn}<span>{slides[index].accentEn}</span></> : slides[index].alt}</h2>
         <div className="question-hero__actions">
-          <a className="button" href="#colleges">Explore colleges <span aria-hidden="true">&#8599;</span></a>
-          <button className="outline" onClick={onKeam}>KEAM guide</button>
+          <a className="button" href="#colleges">{language === 'en' ? 'Explore colleges' : 'കോളേജുകൾ കാണാം'} <span aria-hidden="true">&#8599;</span></a>
+          <button className="outline" onClick={onKeam}>{language === 'en' ? 'KEAM guide' : 'KEAM ഗൈഡ്'}</button>
         </div>
       </div>)}
       {slides.length > 1 && <div className="question-hero__arrows" aria-label="Banner controls">

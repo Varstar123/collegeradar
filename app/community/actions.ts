@@ -5,9 +5,35 @@ import { authClient, getAccount } from '@/lib/auth/server';
 import { testAccount } from '@/lib/auth/testing';
 import { communityPermissions, type CommunitySpace } from '@/lib/community-permissions';
 import { reactionTypes, type ChatMessage, type ReactionType } from '@/lib/chat';
+import type { CommunityActivity } from '@/lib/community-activity';
 const validSpace=(space:string)=>['global','intercollege','events'].includes(space);
 const uuid=(id:string)=>/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
 const fields='id,author_id,author_name,author_role,author_college_name,body,created_at,space,reply_to,is_reply,poll,reply:community_messages!community_messages_reply_to_fkey(id,author_name,body)';
+export async function readCommunityActivity(): Promise<CommunityActivity> {
+ const account = await getAccount();
+ if (!account) return { accountId: null, latest: {} };
+ const module = account.role === 'admin' ? 'admin' : account.college_id && ['student', 'faculty'].includes(account.role) ? 'college' : 'normal';
+ const spaces = (['global', 'intercollege', 'events', 'suggestions'] as const).filter(space => communityPermissions(module, space).canRead);
+ if (account.test_mode) {
+  const latest: CommunityActivity['latest'] = {};
+  for (const message of await testMessages()) {
+   const space = message.space as CommunitySpace;
+   if (message.author_id !== account.id && spaces.includes(space) && (!latest[space] || Date.parse(message.created_at) > Date.parse(latest[space]!))) latest[space] = message.created_at;
+  }
+  return { accountId: account.id, latest };
+ }
+ const client = await authClient();
+ if (!client) return { accountId: account.id, latest: {}, error: 'Community updates are unavailable.' };
+ const results = await Promise.all(spaces.map(async space => {
+  const table = space === 'suggestions' ? 'community_suggestions' : 'community_messages';
+  let query = client.from(table).select('created_at').neq('author_id', account.id);
+  if (space !== 'suggestions') query = query.eq('space', space);
+  const { data, error } = await query.order('created_at', { ascending: false }).limit(1);
+  return { space, timestamp: data?.[0]?.created_at as string | undefined, error };
+ }));
+ if (results.some(result => result.error)) return { accountId: account.id, latest: {}, error: 'Community updates could not be checked.' };
+ return { accountId: account.id, latest: Object.fromEntries(results.filter(result => result.timestamp).map(result => [result.space, result.timestamp])) };
+}
 export async function readMessages(space:string):Promise<{messages:ChatMessage[];error?:string}>{
  if(!validSpace(space))return {messages:[],error:'Choose a community space.'};
  const test=await testAccount();

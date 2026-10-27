@@ -8,6 +8,9 @@ import {
   type AssessmentAnswers, type EngineeringAreaId, type ReasoningQuestion,
 } from '@/lib/keam-assessment';
 import styles from './interest-assessment.module.css';
+import { useAuthOverlay } from './auth-overlay';
+
+const resultDraftKey = 'cr-assessment-results-v1';
 
 function AreaIcon({ area }: { area: EngineeringAreaId }) {
   const shapes: Record<EngineeringAreaId, ReactNode> = {
@@ -25,25 +28,72 @@ function courseLabel(course: string) {
   return course.includes('including Block Chain') && !course.endsWith(')') ? `${course})` : course;
 }
 
-export default function InterestAssessment({ onExplore }: { onExplore: (area: string, courses: string[]) => void }) {
+export default function InterestAssessment({ onExplore, signedIn, onResumeResults }: { onExplore: (area: string, courses: string[]) => void; signedIn: boolean; onResumeResults: () => void }) {
+  const openAuth = useAuthOverlay();
   const [answers, setAnswers] = useState<AssessmentAnswers>({});
   const [page, setPage] = useState(0);
   const [showResults, setShowResults] = useState(false);
+  const [preparing, setPreparing] = useState(false);
+  const [awaitingLogin, setAwaitingLogin] = useState(false);
+  const loadingHeading = useRef<HTMLHeadingElement>(null);
   const questionHeading = useRef<HTMLLegendElement>(null);
   const resultsHeading = useRef<HTMLHeadingElement>(null);
   const question = assessmentQuestions[page];
   const area = engineeringAreas.find(item => item.id === question.area)!;
   const answered = answeredQuestionCount(answers);
   const complete = isAssessmentAnswer(question, answers[question.id]);
-  const result = showResults ? buildAssessmentResult(answers) : null;
+  const result = showResults && signedIn ? buildAssessmentResult(answers) : null;
 
   useEffect(() => {
-    const target = showResults ? resultsHeading.current : questionHeading.current;
+    // A completed check can survive the trip to Google or an email confirmation.
+    try {
+      const draft = JSON.parse(sessionStorage.getItem(resultDraftKey) || 'null');
+      if (!draft || draft.version !== 1 || !draft.answers || typeof draft.savedAt !== 'number' || Date.now() - draft.savedAt > 86400000) return;
+      const restored: AssessmentAnswers = {};
+      for (const item of assessmentQuestions) {
+        if (!isAssessmentAnswer(item, draft.answers[item.id])) return;
+        restored[item.id] = draft.answers[item.id];
+      }
+      setAnswers(restored);
+      setPage(assessmentQuestions.length - 1);
+      setAwaitingLogin(true);
+    } catch { /* The in-page check still works when browser storage is unavailable. */ }
+  }, []);
+
+  useEffect(() => {
+    if (!awaitingLogin || !signedIn) return;
+    setAwaitingLogin(false);
+    setPreparing(true);
+    onResumeResults();
+  }, [awaitingLogin, signedIn, onResumeResults]);
+
+  useEffect(() => {
+    if (!preparing || !signedIn) return;
+    const timer = window.setTimeout(() => {
+      setPreparing(false);
+      setShowResults(true);
+      try { sessionStorage.removeItem(resultDraftKey); } catch { /* Optional resume storage. */ }
+    }, 2400);
+    return () => window.clearTimeout(timer);
+  }, [preparing, signedIn]);
+
+  useEffect(() => {
+    const target = preparing ? loadingHeading.current : showResults ? resultsHeading.current : questionHeading.current;
     const dialog = target?.closest('dialog');
     if (!dialog?.open) return;
     dialog.scrollTop = 0;
     target?.focus({ preventScroll: true });
-  }, [page, showResults]);
+  }, [page, showResults, preparing]);
+
+  if (preparing && signedIn) return <div className={`${styles.assessment} ${styles.preparing}`} data-assessment-loading>
+    <div className={styles.radar} aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><circle cx="40" cy="40" r="32"/><circle cx="40" cy="40" r="21"/><circle cx="40" cy="40" r="10"/><path d="M40 8v64M8 40h64"/><g className={styles.radarSweep}><path d="M40 40 62 18"/><circle cx="62" cy="18" r="3"/></g><circle cx="40" cy="40" r="3"/></svg></div>
+    <span className={styles.preparingEyebrow}>25 answers. Your next direction.</span>
+    <h2 ref={loadingHeading} tabIndex={-1}>Bringing your answers together</h2>
+    <p className={styles.intro} role="status">Preparing your branch suggestions from your project interests and topic answers.</p>
+    <div className={styles.preparingAreas} aria-hidden="true">{engineeringAreas.map(item => <span className={styles.areaIcon} data-area={item.id} key={item.id}><AreaIcon area={item.id}/></span>)}</div>
+    <div className={styles.loadingTrack} aria-hidden="true"><span/></div>
+    <p className={styles.preparingNote}>A starting point for exploring what you could study next.</p>
+  </div>;
 
   if (result) return <div className={styles.assessment} data-assessment-results>
     <h2 ref={resultsHeading} tabIndex={-1}>Your B.Tech branches to explore</h2>
@@ -92,7 +142,7 @@ export default function InterestAssessment({ onExplore }: { onExplore: (area: st
   const options = question.kind === 'reasoning' ? [...question.options, unsureOption] : interestOptions;
   return <div className={styles.assessment} data-keam-assessment>
     <h2>KEAM B.Tech branch finder</h2>
-    <p className={styles.intro}>25 questions: 15 on maths, physics and chemistry, then 10 on engineering projects. Untimed, free and no sign-in needed.</p>
+    <p className={styles.intro}>25 questions: 15 on maths, physics and chemistry, then 10 on engineering projects. Start without an account; sign in when you’re ready to see your free results.</p>
     <div className={styles.progress}>
       <span>Question {page + 1} of {assessmentQuestions.length}</span><span>{answered} answered</span>
       <progress max={assessmentQuestions.length} value={answered} aria-label={`${answered} of ${assessmentQuestions.length} questions answered`}/>
@@ -104,7 +154,12 @@ export default function InterestAssessment({ onExplore }: { onExplore: (area: st
       else {
         const missing = assessmentQuestions.findIndex(item => !isAssessmentAnswer(item, answers[item.id]));
         if (missing >= 0) setPage(missing);
-        else setShowResults(true);
+        else if (signedIn) setPreparing(true);
+        else {
+          try { sessionStorage.setItem(resultDraftKey, JSON.stringify({ version: 1, answers, savedAt: Date.now() })); } catch { /* Keep answers in component state if storage is blocked. */ }
+          setAwaitingLogin(true);
+          openAuth('login', undefined, 'assessment-results');
+        }
       }
     }}>
       <div key={question.id} className={styles.questionPanel} data-question-id={question.id} data-kind={question.kind} data-area={question.area}>
@@ -122,6 +177,7 @@ export default function InterestAssessment({ onExplore }: { onExplore: (area: st
       </div>
       <div className={styles.navigation}><button type="button" className={styles.secondary} disabled={page === 0} onClick={() => setPage(page - 1)}>Back</button><button className={styles.primary} disabled={!complete}>{page === assessmentQuestions.length - 1 ? 'See my B.Tech suggestions' : 'Continue'}<span aria-hidden="true">→</span></button></div>
     </form>
-    <p className={styles.note}>A course-exploration starter, not a validated aptitude test or KEAM rank prediction. Answers stay in this page session; you can close and reopen to continue.</p>
+    {awaitingLogin && !signedIn && <p className={styles.note} role="status">Your answers are ready. Sign in using the results button to view your suggestions.</p>}
+    <p className={styles.note}>A course-exploration starter, not a validated aptitude test or KEAM rank prediction. You can close and reopen to continue. Completed answers stay in this tab while you sign in; they are not saved to your account.</p>
   </div>;
 }

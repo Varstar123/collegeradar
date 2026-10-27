@@ -4,6 +4,7 @@ import type { Account } from '@/lib/auth/roles';
 import type { Suggestion } from '@/lib/suggestions';
 import { createSuggestion, listSuggestions, voteSuggestion } from '@/app/community/suggestions';
 import { AuthTrigger } from './auth-overlay';
+import { markCommunityRead } from './use-community-activity';
 function Thumb({down=false}:{down?:boolean}) {
  return <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={down?{transform:'rotate(180deg)'}:undefined}><path d="M7 10v11H3V10h4Zm0 0 5-8c2 0 3 2 2 5l-1 3h6c2 0 2 2 2 3l-2 6c0 1-1 2-3 2H7"/></svg>;
 }
@@ -12,6 +13,11 @@ function IdeaIllustration(){return <svg className="suggestion-illustration" view
 const ideaPrompts=[{label:'Compare colleges',text:'Add a side-by-side college comparison with fees, courses and student ratings.'},{label:'Campus photos',text:'Let verified students share recent campus photos and facility updates.'},{label:'Admission reminders',text:'Add reminders for important admission dates and application deadlines.'}];
 export default function SuggestionBox({account,query}:{account:Account|null;query:string}) {
  const [ideas,setIdeas]=useState<Suggestion[]>([]);
+ useEffect(()=>{
+  const markRead=()=>{if(!account||document.hidden||query)return;const newest=ideas.reduce((latest,idea)=>Date.parse(idea.created_at)>Date.parse(latest||'1970-01-01')?idea.created_at:latest,'');if(newest)markCommunityRead(account.id,'suggestions',newest);};
+  markRead();document.addEventListener('visibilitychange',markRead);
+  return()=>document.removeEventListener('visibilitychange',markRead);
+ },[account,ideas,query]);
  const [body,setBody]=useState('');
  const [loading,setLoading]=useState(true);
  const [pending,setPending]=useState(false);

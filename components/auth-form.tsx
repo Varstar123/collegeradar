@@ -30,7 +30,7 @@ const identities = [
  {id:'parent',label:'Parent',icon:'parent'},
 ];
 export type SignupPreset = 'student' | 'alumni';
-export default function AuthForm({ mode, configured, testMode = false, overlay = false, initialKind, onModeChange, onSuccess }: { mode: 'login' | 'signup'; configured: boolean; testMode?: boolean; overlay?: boolean; initialKind?: SignupPreset; onModeChange?: (mode: 'login' | 'signup') => void; onSuccess?: () => void }) {
+export default function AuthForm({ mode, configured, testMode = false, overlay = false, initialKind, intent, onModeChange, onSuccess }: { mode: 'login' | 'signup'; configured: boolean; testMode?: boolean; overlay?: boolean; initialKind?: SignupPreset; intent?: 'assessment-results'; onModeChange?: (mode: 'login' | 'signup') => void; onSuccess?: () => void }) {
  const [state, action, pending] = useActionState(authenticate.bind(null, mode), {});
  const [googleState, googleAction, googlePending] = useActionState(authenticateWithGoogle, {});
  const [kind, setKind] = useState<string>(initialKind ?? (testMode ? 'student' : ''));
@@ -43,6 +43,7 @@ export default function AuthForm({ mode, configured, testMode = false, overlay =
  return <form action={action} className={`auth-form auth-refined ${signup ? 'auth-signup' : 'auth-login'}`}>
   <input type="hidden" name="mode" value={mode} />
   {overlay && <input type="hidden" name="overlay" value="true" />}
+  {intent && <input type="hidden" name="return_intent" value={intent} />}
   {testMode && <p className="auth-test-label">Testing mode: no verification needed</p>}
   <div className="auth-heading"><h1>{signup ? 'Create an account' : 'Sign in'}</h1></div>
   {signup && <div className="auth-details-row"><label>Full name<span className="auth-input-wrap"><Icon name="person"/><input name="name" autoComplete="name" required minLength={2} maxLength={80} placeholder="Your full name" /></span></label>{student && <label>Admission year <span className="auth-optional">Required</span><span className="auth-input-wrap"><Icon name="calendar"/><input name="admission_year" required type="number" inputMode="numeric" min={1950} max={2027} placeholder="e.g. 2026" /></span></label>}</div>}

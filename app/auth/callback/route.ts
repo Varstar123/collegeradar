@@ -8,6 +8,8 @@ export async function GET(request: NextRequest) {
   const { error } = await client.auth.exchangeCodeForSession(code);
   if (!error) {
    const store = await cookies();
+   const returnIntent = store.get('auth_return_intent')?.value;
+   store.delete({name:'auth_return_intent',path:'/auth'});
    const intent = store.get('community_onboarding');
    store.delete({name:'community_onboarding',path:'/auth'});
    if (intent) {
@@ -18,7 +20,7 @@ export async function GET(request: NextRequest) {
     } catch { return NextResponse.redirect(new URL('/login?profile=failed',request.url)); }
    }
    await client.rpc('verify_student_membership');
-   return NextResponse.redirect(new URL(await postLoginDestination(),request.url));
+   return NextResponse.redirect(new URL(returnIntent === 'assessment-results' ? '/#tools' : await postLoginDestination(),request.url));
   }
  }
  return NextResponse.redirect(new URL('/login?google=failed',request.url));
