@@ -1,10 +1,11 @@
 'use client';
-import { useActionState, useEffect, useState } from 'react';
+import { useActionState, useEffect, useId, useState } from 'react';
 import Link from 'next/link';
 import CollegeAutocomplete from './college-autocomplete';
 import { authenticate, authenticateWithGoogle } from '@/app/auth/actions';
 import VerifyEmailForm from './verify-email-form';
 import EmailRecognition from './email-recognition';
+import styles from './auth-form.module.css';
 
 function Icon({ name }: { name: string }) {
  const paths: Record<string, React.ReactNode> = {
@@ -20,6 +21,7 @@ function Icon({ name }: { name: string }) {
   shield: <><path d="m12 2 8 4v6c0 5-8 10-8 10S4 17 4 12V6l8-4Z"/><path d="m8 12 3 3 5-6"/></>,
   arrow: <path d="M5 12h14m-6-6 6 6-6 6"/>,
   eye: <><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></>,
+  error: <><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 4h.01"/></>,
  };
  return <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name] || paths.person}</svg>;
 }
@@ -37,9 +39,11 @@ export default function AuthForm({ mode, configured, testMode = false, overlay =
  const [kind, setKind] = useState<string>(initialKind ?? (testMode ? 'student' : ''));
  const [show, setShow] = useState(false);
  const [email,setEmail]=useState('');
+ const errorId=useId();
  const signup = mode === 'signup';
  const collegeMember = ['student','alumni','faculty'].includes(kind);
  const student = signup && kind === 'student';
+ const loginError=!signup && Boolean(state.error);
  useEffect(() => { if (state.success) { window.location.assign(state.redirectTo || window.location.href); } }, [state.success, state.redirectTo]);
  if(state.verificationRequired)return <div className="auth-refined"><div className="auth-heading"><h1>Check your inbox</h1><p>Enter the six-digit code sent to your email. Keep this window open—you're almost in.</p></div><VerifyEmailForm initialEmail={state.email} initiallySent intent={intent}/></div>;
  return <form action={action} className={`auth-form auth-refined ${signup ? 'auth-signup' : 'auth-login'}`}>
@@ -51,11 +55,11 @@ export default function AuthForm({ mode, configured, testMode = false, overlay =
   {signup && <div className="auth-details-row"><label>Full name<span className="auth-input-wrap"><Icon name="person"/><input name="name" autoComplete="name" required minLength={2} maxLength={80} placeholder="Your full name" /></span></label>{student && <label>Admission year <span className="auth-optional">Required</span><span className="auth-input-wrap"><Icon name="calendar"/><input name="admission_year" required type="number" inputMode="numeric" min={1950} max={2027} placeholder="e.g. 2026" /></span></label>}</div>}
   {(signup || testMode) && <fieldset className="auth-identity"><legend>What best describes you?</legend><div className="auth-identity-grid">{identities.map(item=><label className={`auth-identity-option ${kind===item.id?'is-selected':''}`} key={item.id} data-role={item.id}><input type="radio" name="account_kind" value={item.id} checked={kind===item.id} onChange={()=>setKind(item.id)} required={signup}/><Icon name={item.icon}/><span>{item.label}</span><span className="auth-selection-dot" aria-hidden="true"/></label>)}</div></fieldset>}
   {signup && collegeMember && <div className="auth-college-reveal" key={kind}><CollegeAutocomplete />{student && <p className="auth-verification-hint" id="college-email-hint"><Icon name="shield"/><span>Use your college-issued email. We'll send a one-time code. College email ownership and student status are checked separately.</span></p>}</div>}
-  <div className="auth-credentials"><label>{student ? 'College email address' : 'Email address'}<span className="auth-input-wrap"><Icon name="mail"/><input type="email" name="email" autoComplete="email" required maxLength={254} value={email} onChange={event=>setEmail(event.target.value)} placeholder={student?'you@yourcollege.ac.in':'you@example.com'} aria-describedby={student?'college-email-hint':undefined}/></span></label>
+  <div className="auth-credentials"><label>{student ? 'College email address' : 'Email address'}<span className="auth-input-wrap"><Icon name="mail"/><input type="email" name="email" autoComplete="email" required maxLength={254} value={email} onChange={event=>setEmail(event.target.value)} placeholder={student?'you@yourcollege.ac.in':'you@example.com'} aria-invalid={loginError || undefined} aria-describedby={[student?'college-email-hint':null,loginError?errorId:null].filter(Boolean).join(' ')||undefined}/></span></label>
   {signup && <EmailRecognition email={email}/>}
-  <label>Password<span className="auth-input-wrap auth-password"><Icon name="lock"/><input type={show?'text':'password'} name="password" autoComplete={signup?'new-password':'current-password'} required minLength={signup?12:1} maxLength={128} placeholder={signup?'Create a strong password':'Enter your password'} aria-describedby={signup?'password-hint':undefined}/><button type="button" aria-label={show?'Hide password':'Show password'} aria-pressed={show} onClick={()=>setShow(!show)}><Icon name="eye"/></button></span></label>
+  <label>Password<span className="auth-input-wrap auth-password"><Icon name="lock"/><input type={show?'text':'password'} name="password" autoComplete={signup?'new-password':'current-password'} required minLength={signup?12:1} maxLength={128} placeholder={signup?'Create a strong password':'Enter your password'} aria-invalid={loginError || undefined} aria-describedby={[signup?'password-hint':null,loginError?errorId:null].filter(Boolean).join(' ')||undefined}/><button type="button" aria-label={show?'Hide password':'Show password'} aria-pressed={show} onClick={()=>setShow(!show)}><Icon name="eye"/></button></span></label>
   {signup && <small id="password-hint">At least 12 characters. Make it something only you know.</small>}</div>
-  {(state.error || googleState.error) && <p className="auth-error" role="alert">{state.error || googleState.error}</p>}
+  {(state.error || googleState.error) && <p id={errorId} className={styles.error} role="alert"><Icon name="error"/><span>{state.error || googleState.error}</span></p>}
   {state.message && <p className="auth-notice auth-confirmation" role="status"><Icon name="mail"/>{state.message} <Link href="/verify-email">Enter verification code</Link></p>}
   <button className="button auth-submit" name="test_login" value={testMode?'true':'false'} formNoValidate={testMode} disabled={pending || googlePending}>{pending?'Please wait...':testMode?`Continue as ${identities.find(item=>item.id===kind)?.label || 'KTU student'}`:signup?student?'Create account & verify email':'Create account':'Sign in'}<Icon name="arrow"/></button>
 

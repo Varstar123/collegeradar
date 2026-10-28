@@ -44,7 +44,7 @@ export async function authenticate(mode: 'login' | 'signup', _: AuthState, form:
     const { error } = await client.auth.signInWithPassword({ email, password });
     if (error) {
       if(error.code==='EMAIL_NOT_VERIFIED')return pendingVerification(email,form.get('return_intent'));
-      return { error: 'Unable to log in. Check your email and password, and confirm your email before trying again.' };
+      return { error: 'Incorrect email or password. Please try again.' };
     }
   }
   const { data: { user } } = await client.auth.getUser();
