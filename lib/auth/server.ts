@@ -7,6 +7,7 @@ import { redirect } from 'next/navigation';
 import { connection } from 'next/server';
 import { testAccount } from './testing';
 import type { Account } from './roles';
+import {classifyEmail} from '@/lib/email-identity';
 
 export async function authClient() {
   if (!process.env.NEON_AUTH_BASE_URL || !process.env.DATABASE_URL) return null;
@@ -46,9 +47,11 @@ export const getAccount = cache(async (): Promise<Account | null> => {
   if (!client) return null;
   const { data: { user } } = await client.auth.getUser();
   if (!user) return null;
+  if(user.email_confirmed_at){const result=await client.rpc('verify_student_membership');if(result.error)throw new Error('College membership could not be checked. Please try again.');}
   const { data, error } = await client.from('profiles').select('id, display_name, role, college_id, account_kind, requested_college, student_verified_until').eq('id', user.id).single();
   if (error) throw new Error('Your account profile could not be loaded. Please try again or contact support.');
-  return { ...data, email_verified: Boolean(user.email_confirmed_at) } as Account;
+  const identity=classifyEmail(user.email);
+  return { ...data, email_verified: Boolean(user.email_confirmed_at),email_identity:identity,college_email_verified:identity.kind==='college' && Boolean(user.email_confirmed_at) } as Account;
 });
 
 export async function requireAccount() {

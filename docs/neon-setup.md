@@ -57,6 +57,10 @@ onboarding. Real mailbox delivery and a complete Google account login need
 separate verification. Shared SMTP uses verification codes; production mail
 should use the SMTP configuration described in Neon's production checklist.
 
+Email OTP is now required and automatically sent on signup/unverified sign-in.
+See [email verification and researched college domains](email-verification.md)
+for the 15-domain registry, authorization boundaries, and delivery validation.
+
 The SDK currently pins older transitive packages. `package.json` overrides
 Better Auth to patch release 1.7.14 and Zod to 4.6.6; the integration checks run
 against those versions. `npm audit` reported zero vulnerabilities after these

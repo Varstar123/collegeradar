@@ -7,7 +7,11 @@ import { authClient, requireAccount, postLoginDestination } from '@/lib/auth/ser
 import { testingEnabled, startTestAccount } from '@/lib/auth/testing';
 import { isRole } from '@/lib/auth/roles';
 
-export type AuthState = { error?: string; message?: string; success?: boolean; redirectTo?: string };
+export type AuthState = { error?: string; message?: string; success?: boolean; redirectTo?: string; verificationRequired?:boolean; email?:string };
+async function pendingVerification(email:string,intent:FormDataEntryValue|null){
+ (await cookies()).set('cr_pending_verification',JSON.stringify({email,intent:intent==='assessment-results'?'assessment-results':undefined}),{httpOnly:true,secure:process.env.NODE_ENV==='production',sameSite:'lax',path:'/',maxAge:1800});
+ return {verificationRequired:true,email,message:'A six-digit code has been sent to your inbox. Enter it to finish creating your account.'};
+}
 export async function authenticate(mode: 'login' | 'signup', _: AuthState, form: FormData): Promise<AuthState> {
   if(testingEnabled() && form.get('test_login')==='true'){
     if(!await startTestAccount(form))return {error:'Choose a test role.'};
@@ -16,7 +20,7 @@ export async function authenticate(mode: 'login' | 'signup', _: AuthState, form:
     if(form.get('overlay')==='true')return {success:true,redirectTo:form.get('return_intent')==='assessment-results'?undefined:destination};
     redirect(destination);
   }
-  const email = String(form.get('email') || '').trim();
+  const email = String(form.get('email') || '').trim().toLowerCase();
   const password = String(form.get('password') || '');
   const name = String(form.get('name') || '').trim();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) return { error: 'Enter a valid email address.' };
@@ -35,10 +39,13 @@ export async function authenticate(mode: 'login' | 'signup', _: AuthState, form:
   if (mode === 'signup') {
     const { data, error } = await client.auth.signUp({ email, password, options: { data: { display_name: name, account_kind: kind, requested_college: requestedCollege, admission_year: admissionYear } } });
     if (error) return { error: 'Unable to create your account. Try again later or log in if you already have an account.' };
-    if (!data.session) return { message: 'Check your email to confirm your account, then come back to log in.' };
+    if (!data.session) return pendingVerification(email,form.get('return_intent'));
   } else {
     const { error } = await client.auth.signInWithPassword({ email, password });
-    if (error) return { error: 'Unable to log in. Check your email and password, and confirm your email before trying again.' };
+    if (error) {
+      if(error.code==='EMAIL_NOT_VERIFIED')return pendingVerification(email,form.get('return_intent'));
+      return { error: 'Unable to log in. Check your email and password, and confirm your email before trying again.' };
+    }
   }
   const { data: { user } } = await client.auth.getUser();
   if (user && !user.email_confirmed_at) { await client.auth.signOut(); return { error: 'Confirm your email before joining community conversations.' }; }
@@ -47,6 +54,19 @@ export async function authenticate(mode: 'login' | 'signup', _: AuthState, form:
   const destination=await postLoginDestination();
   if (form.get('overlay') === 'true') return { success: true, redirectTo: form.get('return_intent') !== 'assessment-results' && destination === '/survey' ? destination : undefined };
   redirect(destination);
+}
+
+export async function finishEmailVerification(intent?:string):Promise<AuthState>{
+ const client=await authClient();
+ if(!client)return {error:'Account verification is unavailable. Please try again.'};
+ const {data:{user}}=await client.auth.getUser();
+ if(!user)return {success:true,redirectTo:'/?auth=login'};
+ if(!user.email_confirmed_at)return {error:'Your email has not been verified yet. Enter the latest code from your inbox.'};
+ const {error}=await client.rpc('verify_student_membership');
+ if(error)return {error:'Your email is verified, but your college status could not be checked. Please try again.'};
+ (await cookies()).delete('cr_pending_verification');
+ revalidatePath('/','layout');
+ return {success:true,redirectTo:intent==='assessment-results'?'/#tools':await postLoginDestination()};
 }
 
 export async function signOut(): Promise<void> {

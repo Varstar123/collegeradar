@@ -1,0 +1,17 @@
+[
+  {"domain":"geckkd.ac.in","college_id":"geck","college_name":"Government Engineering College Kozhikode","audience":"shared","source":"https://geckkd.ac.in/upload/mandatory%20discosure%202024_25.pdf","checked":"2026-10-28"},
+  {"domain":"cet.ac.in","college_id":"cet","college_name":"College of Engineering Trivandrum","audience":"shared","source":"https://www.cet.ac.in/contact-us/","checked":"2026-10-28"},
+  {"domain":"gectcr.ac.in","college_id":"gect","college_name":"Government Engineering College Thrissur","audience":"shared","source":"https://placement.gectcr.ac.in/contact/","checked":"2026-10-28"},
+  {"domain":"tkmce.ac.in","college_id":"tkm","college_name":"TKM College of Engineering","audience":"shared","source":"https://tkmce.ac.in/contact.php","checked":"2026-10-28"},
+  {"domain":"gcek.ac.in","college_id":"cee-knr","college_name":"Government College of Engineering, Kannur","audience":"shared","source":"https://www.gcek.ac.in/index.php","checked":"2026-10-28"},
+  {"domain":"rit.ac.in","college_id":"rit","college_name":"Rajiv Gandhi Institute of Technology","audience":"shared","source":"https://rit.ac.in/","checked":"2026-10-28"},
+  {"domain":"gecbh.ac.in","college_id":"barton","college_name":"Government Engineering College Barton Hill","audience":"shared","source":"https://gecbh.ac.in/adminstaff.php","checked":"2026-10-28"},
+  {"domain":"mec.ac.in","college_id":"mec","college_name":"Government Model Engineering College","audience":"shared","source":"https://www.mec.ac.in/","checked":"2026-10-28"},
+  {"domain":"gecidukki.ac.in","college_id":"cee-idk","college_name":"Government Engineering College, Idukki","audience":"shared","source":"https://www.gecidukki.ac.in/Mandatory-disclosure","checked":"2026-10-28"},
+  {"domain":"gecskp.ac.in","college_id":"cee-pkd","college_name":"Government Engineering College, Palakkad","audience":"shared","source":"https://admissions.dtekerala.gov.in/downloads/nodalCentreList.pdf","checked":"2026-10-28"},
+  {"domain":"gecwyd.ac.in","college_id":"cee-wyd","college_name":"Government Engineering College, Wayanad","audience":"shared","source":"https://admissions.dtekerala.gov.in/downloads/nodalCentreList.pdf","checked":"2026-10-28"},
+  {"domain":"mace.ac.in","college_id":"mace","college_name":"Mar Athanasius College of Engineering","audience":"shared","source":"https://admissions.dtekerala.gov.in/downloads/nodalCentreList.pdf","checked":"2026-10-28"},
+  {"domain":"nssce.ac.in","college_id":"nss","college_name":"NSS College of Engineering","audience":"shared","source":"https://admissions.dtekerala.gov.in/downloads/nodalCentreList.pdf","checked":"2026-10-28"},
+  {"domain":"rajagiritech.ac.in","college_id":"rajagiri","college_name":"Rajagiri School of Engineering & Technology","audience":"shared","source":"https://www.rajagiritech.ac.in/Home/Newsevents/employment.asp","checked":"2026-10-28"},
+  {"domain":"mgits.ac.in","college_id":"cee-mut","college_name":"Muthoot Institute of Technology and Science","audience":"shared","source":"https://c2s.gov.in/EDA_Tool_Support.jsp","checked":"2026-10-28"}
+]

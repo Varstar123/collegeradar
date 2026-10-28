@@ -1,0 +1,28 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const swc=require('next/dist/build/swc');await swc.loadBindings();
+const data=JSON.parse(fs.readFileSync('lib/college-email-domains.json','utf8'));
+const colleges=JSON.parse(fs.readFileSync('lib/cee-directory.json','utf8'));
+const module={exports:{}};
+const code=swc.transformSync(fs.readFileSync('lib/email-identity.ts','utf8'),{filename:'email-identity.ts',jsc:{parser:{syntax:'typescript'},target:'es2022'},module:{type:'commonjs'}}).code;
+vm.runInNewContext(code,{module,exports:module.exports,require:()=>data});
+const {classifyEmail}=module.exports;
+assert.equal(classifyEmail('student@geckkd.ac.in').kind,'college');
+assert.equal(classifyEmail(' STAFF@GECKKD.AC.IN ').collegeId,'geck');
+assert.equal(classifyEmail('student@geckkd.ac.in.attacker.example').kind,'unrecognized');
+assert.equal(classifyEmail('student@fakegeckkd.ac.in').kind,'unrecognized');
+assert.equal(classifyEmail('student@students.geckkd.ac.in').kind,'unrecognized');
+assert.equal(classifyEmail('student@unresearched.ac.in').kind,'unrecognized');
+assert.equal(classifyEmail('student@gmail.com').kind,'personal');
+assert.equal(classifyEmail('a@b@geckkd.ac.in').kind,'invalid');
+assert.equal(classifyEmail('student@geckkd.ac.in/evil').kind,'invalid');
+assert.equal(classifyEmail('').kind,'invalid');
+assert.equal(classifyEmail('.student@geckkd.ac.in').kind,'invalid');
+assert.equal(classifyEmail('student@geckkd..ac.in').kind,'invalid');
+assert.equal(classifyEmail('student@gmail.com@geckkd.ac.in').kind,'invalid');
+assert.equal(new Set(data.map(row=>row.domain)).size,data.length);
+for(const row of data){assert.ok(colleges.some(c=>c.id===row.college_id));assert.equal(row.audience,'shared');assert.match(row.source,/^https:\/\//);assert.equal(classifyEmail(`student@${row.domain}`).collegeId,row.college_id);}
+console.log(`PASS email identity: ${data.length} sourced college domains; personal/unknown classification; case normalization; suffix, subdomain, malformed-address attacks; no student-only claims.`);

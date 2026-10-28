@@ -54,23 +54,23 @@ try{
  assert.equal((await request('/api/community/live')).status,401);
  assert.equal((await request('/account')).status,307);
  console.log('PASS Anonymous access: protected account redirects; live-query endpoint rejects (401).');
- const signupForm=new FormData();for(const [key,value] of Object.entries({email,password,name:'Temporary Neon check',account_kind:'parent',overlay:'true'}))signupForm.set(key,value);
- await action('authenticate',['signup',{},signupForm]);
+ const signupForm=new FormData();for(const [key,value] of Object.entries({email,password,name:'Temporary Neon check',account_kind:'student',requested_college:'Government Engineering College Kozhikode',admission_year:'2023',overlay:'true'}))signupForm.set(key,value);
+ const signup=await action('authenticate',['signup',{},signupForm]);assert.equal(signup.verificationRequired,true);
  userId=(await pool.query('SELECT id FROM neon_auth."user" WHERE email=$1',[email])).rows[0]?.id;assert.ok(userId);
  console.log('PASS Auth: app signup form/action reached managed Neon Auth.');
  const verified=(await pool.query('SELECT "emailVerified" FROM neon_auth."user" WHERE id=$1',[userId])).rows[0]?.emailVerified;
  if(!verified){
+  const unverified=await auth('sign-in/email',{email,password});assert.ok(unverified.r.status>=400,'Unverified password login must be rejected by Neon');
+  const invalid=await auth('email-otp/verify-email',{email,otp:'not-a-code'});assert.ok(invalid.r.status>=400,'Invalid verification code must be rejected');
   const sent=await auth('email-otp/send-verification-otp',{email,type:'email-verification'});
   assert.equal(sent.r.status,200,'Verification-code endpoint');
-  const entries=await pool.query('SELECT value FROM neon_auth.verification WHERE identifier LIKE $1 ORDER BY "createdAt" DESC',[`%${email}%`]);
-  const code=entries.rows.map(r=>r.value.match(/(?:^|[^0-9])([0-9]{6})(?:[^0-9]|$)/)?.[1]).find(Boolean);
-  if(code){const checked=await auth('email-otp/verify-email',{email,otp:code});assert.equal(checked.r.status,200);console.log('PASS Auth: verification-code endpoint accepted the temporary account code (read from test-owned record; inbox delivery not tested).');}
-  else if(process.argv.includes('--verified-fixture')){
+  console.log('PASS OTP: signup enters code verification; unverified login and invalid code denied; resend accepted by managed provider. Inbox delivery still requires a real inbox.');
+  if(process.argv.includes('--verified-fixture')){
    // Reserved example.com account created by THIS run only. Never disables
    // branch verification or changes an existing person's identity.
    await pool.query('UPDATE neon_auth."user" SET "emailVerified"=true WHERE id=$1 AND email=$2',[userId,email]);
    console.log('TEST FIXTURE: marked only this temporary example.com account verified. Email delivery/OTP completion are NOT proven by this run.');
-  } else throw new Error('Email code is hashed. Run with --verified-fixture to test sessions using a temporary verified account; inbox delivery needs a real inbox.');
+  } else throw new Error('Run with --verified-fixture to test sessions using a temporary verified account; OTP completion needs a real inbox.');
  }
  await auth('sign-out',{});
  const loginForm=new FormData();for(const [key,value] of Object.entries({email,password,overlay:'true',return_intent:'assessment-results'}))loginForm.set(key,value);
@@ -78,6 +78,7 @@ try{
  const session=await auth('get-session');assert.equal(session.data?.user?.id,userId);
  const account=await request('/account');assert.equal(account.status,200);assert.match(await account.text(),/Temporary Neon check/);
  accountId=(await pool.query('SELECT id FROM auth.users WHERE external_id=$1',[userId])).rows[0]?.id;assert.ok(accountId);
+ assert.equal((await pool.query('SELECT role FROM public.profiles WHERE id=$1',[accountId])).rows[0]?.role,'member','Self-described student must not acquire a student role');
  console.log('PASS Auth: password sign-in, session reload, verified server profile and account HTTP 200.');
  const bad=await auth('sign-in/email',{email,password:'deliberately-incorrect'});assert.ok(bad.r.status>=400);console.log('PASS Auth: incorrect password rejected.');
  const live=await request('/api/community/live');assert.equal(live.status,200);const config=await live.json();
