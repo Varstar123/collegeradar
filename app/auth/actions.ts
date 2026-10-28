@@ -119,6 +119,8 @@ export async function authenticateWithGoogle(_: AuthState, form: FormData): Prom
     if (kind === 'student' && year === null) return { error: 'Enter your admission year.' };
     if (year !== null && (!Number.isInteger(year) || year < 1950 || year > 2027)) return { error: 'Enter a valid admission year.' };
     (await cookies()).set('community_onboarding', JSON.stringify({ name, kind, college, year }), { httpOnly: true, secure: origin.startsWith('https:'), sameSite: 'lax', path: '/auth', maxAge: 600 });
+  } else {
+    store.delete({name:'community_onboarding',path:'/auth'});
   }
   const { data, error } = await client.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${origin}/auth/callback` } });
   if (error || !data.url) return { error: 'Google sign-in could not start. Please try again.' };
