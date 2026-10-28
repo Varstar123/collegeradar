@@ -1,7 +1,6 @@
 'use client';
 import { useActionState, useEffect, useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import CollegeAutocomplete from './college-autocomplete';
 import { authenticate, authenticateWithGoogle } from '@/app/auth/actions';
 
@@ -35,11 +34,10 @@ export default function AuthForm({ mode, configured, testMode = false, overlay =
  const [googleState, googleAction, googlePending] = useActionState(authenticateWithGoogle, {});
  const [kind, setKind] = useState<string>(initialKind ?? (testMode ? 'student' : ''));
  const [show, setShow] = useState(false);
- const router = useRouter();
  const signup = mode === 'signup';
  const collegeMember = ['student','alumni','faculty'].includes(kind);
  const student = signup && kind === 'student';
- useEffect(() => { if (state.success) { onSuccess?.(); if (state.redirectTo) router.push(state.redirectTo); } }, [state.success, state.redirectTo, onSuccess, router]);
+ useEffect(() => { if (state.success) { window.location.assign(state.redirectTo || window.location.href); } }, [state.success, state.redirectTo]);
  return <form action={action} className={`auth-form auth-refined ${signup ? 'auth-signup' : 'auth-login'}`}>
   <input type="hidden" name="mode" value={mode} />
   {overlay && <input type="hidden" name="overlay" value="true" />}
@@ -53,7 +51,7 @@ export default function AuthForm({ mode, configured, testMode = false, overlay =
   <label>Password<span className="auth-input-wrap auth-password"><Icon name="lock"/><input type={show?'text':'password'} name="password" autoComplete={signup?'new-password':'current-password'} required minLength={signup?12:1} maxLength={128} placeholder={signup?'Create a strong password':'Enter your password'} aria-describedby={signup?'password-hint':undefined}/><button type="button" aria-label={show?'Hide password':'Show password'} aria-pressed={show} onClick={()=>setShow(!show)}><Icon name="eye"/></button></span></label>
   {signup && <small id="password-hint">At least 12 characters. Make it something only you know.</small>}</div>
   {(state.error || googleState.error) && <p className="auth-error" role="alert">{state.error || googleState.error}</p>}
-  {state.message && <p className="auth-notice auth-confirmation" role="status"><Icon name="mail"/>{state.message}</p>}
+  {state.message && <p className="auth-notice auth-confirmation" role="status"><Icon name="mail"/>{state.message} <Link href="/verify-email">Enter verification code</Link></p>}
   <button className="button auth-submit" name="test_login" value={testMode?'true':'false'} formNoValidate={testMode} disabled={pending || googlePending}>{pending?'Please wait...':testMode?`Continue as ${identities.find(item=>item.id===kind)?.label || 'KTU student'}`:signup?student?'Create account & verify email':'Create account':'Sign in'}<Icon name="arrow"/></button>
 
   <div className="auth-divider"><span>or continue with</span></div>

@@ -29,7 +29,7 @@ export default function CommunityChat({account,space,canPost,query,clearSearch}:
    latest.current=newest;first.current=false;scrollBottom.current=pinned.current;setMessages(result.messages);setError(result.error||'');setLoading(false);
   }catch{if(alive.current&&current===sequence.current){setLoading(false);setError('Could not refresh messages. Please try again.');}}
  },[space]);
- useEffect(()=>{alive.current=true;void refresh();const timer=setInterval(()=>{void refresh();},10000);return()=>{alive.current=false;sequence.current++;clearInterval(timer);};},[refresh]);
+ useEffect(()=>{alive.current=true;void refresh();const update=()=>{void refresh();};window.addEventListener('cr-community-live',update);const timer=setInterval(update,10000);return()=>{alive.current=false;sequence.current++;clearInterval(timer);window.removeEventListener('cr-community-live',update);};},[refresh]);
  useLayoutEffect(()=>{if(scrollBottom.current&&!query){const element=feed.current;if(element)element.scrollTop=element.scrollHeight;scrollBottom.current=false;setUnread(false);}},[messages,query]);
  useEffect(()=>{
   const markRead=()=>{const newest=messages.at(-1)?.created_at;if(account&&!document.hidden&&!query&&!error&&pinned.current&&newest)markCommunityRead(account.id,space as CommunitySpace,newest);};

@@ -1,20 +1,42 @@
 import 'server-only';
-import { createServerClient } from '@supabase/ssr';
-import { cookies } from 'next/headers';
+import { neonAuth } from '@/lib/neon/auth';
+import { synchronizeIdentity } from '@/lib/neon/identity';
+import { databaseClient } from '@/lib/neon/database';
 import { cache } from 'react';
 import { redirect } from 'next/navigation';
+import { connection } from 'next/server';
 import { testAccount } from './testing';
 import type { Account } from './roles';
 
 export async function authClient() {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
-  if (!url || !key) return null;
-  const store = await cookies();
-  return createServerClient(url, key, { cookies: {
-    getAll: () => store.getAll(),
-    setAll(values) { try { values.forEach(({ name, value, options }) => store.set(name, value, options)); } catch { /* Proxy refreshes cookies for server components. */ } },
-  } });
+  if (!process.env.NEON_AUTH_BASE_URL || !process.env.DATABASE_URL) return null;
+  await connection();
+  const {data: session, error} = await neonAuth.getSession();
+  if (error) throw new Error('Your account session could not be verified. Please try again.');
+  let user = session?.user ? await synchronizeIdentity(session.user) : null;
+  const database = () => databaseClient(user?.id ?? null);
+  return {
+    from: (table: string) => database().from(table),
+    rpc: (name: string, args?: Record<string, unknown>) => database().rpc(name,args),
+    auth: {
+      getUser: async () => ({data:{user}}),
+      async signUp(input: {email: string; password: string; options: {data: Record<string, unknown>}}) {
+        const result = await neonAuth.signUp.email({email: input.email,password: input.password,name: String(input.options.data.display_name), callbackURL:'/auth/callback'});
+        if(result.data?.user) user = await synchronizeIdentity(result.data.user,input.options.data);
+        if(result.data?.user && !result.data.user.emailVerified)await neonAuth.signOut();
+        return {data:{session:result.data?.token && result.data.user.emailVerified ? result.data : null},error:result.error};
+      },
+      async signInWithPassword(input: {email: string;password: string}) {
+        const result=await neonAuth.signIn.email(input);
+        if(result.data?.user)user=await synchronizeIdentity(result.data.user);
+        return result;
+      },
+      signOut: () => neonAuth.signOut(),
+      async signInWithOAuth(input: {provider: 'google';options: {redirectTo:string}}) {
+        return neonAuth.signIn.social({provider:input.provider,callbackURL:input.options.redirectTo,disableRedirect:true});
+      },
+    },
+  };
 }
 
 export const getAccount = cache(async (): Promise<Account | null> => {

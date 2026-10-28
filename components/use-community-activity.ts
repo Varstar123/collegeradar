@@ -54,6 +54,7 @@ export function useCommunityActivity(signedIn: boolean): CommunityUnread {
     window.addEventListener('focus', check);
     window.addEventListener('storage', update);
     window.addEventListener(readEvent, update);
+    window.addEventListener('cr-community-live', check);
     return () => {
       disposed = true;
       window.clearInterval(timer);
@@ -61,6 +62,7 @@ export function useCommunityActivity(signedIn: boolean): CommunityUnread {
       window.removeEventListener('focus', check);
       window.removeEventListener('storage', update);
       window.removeEventListener(readEvent, update);
+      window.removeEventListener('cr-community-live', check);
     };
   }, [signedIn]);
   return signedIn ? unread : emptyCommunityUnread;

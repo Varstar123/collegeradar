@@ -1,8 +1,8 @@
 # CollegeRadar
 
-A Next.js App Router application built with React and TypeScript, with a Supabase PostgreSQL college directory. The original static prototype remains in `dist/` as a reference.
+A Next.js App Router application built with React and TypeScript, with Neon Postgres, managed authentication, Functions and Realtime. The original static prototype remains in `dist/` as a reference.
 
-Includes searchable/filterable research candidates, browser-local shortlist and comparison, detailed profile shells, a six-question interest reflection, and a KEAM input flow that explicitly withholds predictions until verified cutoff data exists. The directory reads from Supabase when configured. Authentication, a validated aptitude assessment and a production predictor are not implemented. External fonts have system fallbacks. College names and website links are initial research leads, not completed or verified profiles.
+Includes searchable/filterable research candidates, browser-local shortlist and comparison, detailed profile shells, a six-question interest reflection, and a KEAM input flow that explicitly withholds predictions until verified cutoff data exists. The directory loads published records through a Neon Function. Neon Auth powers accounts; the interest assessment is guidance rather than a clinically validated instrument. External fonts have system fallbacks. College names and website links are initial research leads, not completed or verified profiles.
 
 See VISION-AND-RESEARCH.md for the launch plan, data standards and team workflow.
 
@@ -30,25 +30,22 @@ npm run dev
 
 Open http://localhost:3000. Use `npm run build` and `npm start` for production, and `npm run typecheck` for TypeScript checks.
 
-## Connect Supabase
+## Connect Neon
 
-1. Create a Supabase project, then copy `.env.example` to `.env.local`.
-2. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` from the project's Connect dialog. Never use a service-role or secret key here.
-3. Run `supabase/migrations/202610160001_colleges.sql` in the Supabase SQL Editor, then run `supabase/seed.sql`. The seed inserts the existing eleven research candidates, not verified college reviews.
-4. Restart Next.js. The home page now loads published colleges from Supabase. Without both environment values, it explicitly shows the bundled sample directory. A configured database error shows the retry screen instead of silently substituting sample data.
+The active backend is Neon project `solitary-rain-78079814`, branch `production`, in organization `org-polished-water-29466499`. See [Neon setup and verification](docs/neon-setup.md) for architecture, environment variables, migrations, service checks, and remaining provider configuration.
 
-The migration enables row-level security and grants anonymous and authenticated visitors SELECT access only to published rows. Editorial changes currently happen through the Supabase dashboard. Student shortlists remain browser-local; interests and KEAM inputs are not submitted. No live database has been provisioned by this repository.
+`neon deploy -y` provisions the services in `neon.ts` and refreshes local environment values. `npm run db:migrate` applies checksum-tracked SQL and inserts the 139 factual CEE directory records without replacing existing rows. No reviews, votes, or social activity are seeded.
 
 ## Project structure
 
 - `app/`: Next.js pages, layout, loading and error states; old HTML URLs redirect to the new routes.
 - `components/`: React search, filters, shortlist, dialogs, interest reflection and course filter.
 - `content/`: trusted, repository-owned editorial HTML reused from the prototype; parsed into React elements. Never put user-supplied HTML here.
-- `lib/`: sample directory and server-only Supabase query layer.
-- `supabase/`: database migration and seed data.
+- `lib/`: directory data and server-only Neon query/authentication layer.
+- `supabase/migrations/`: preserved historical business schema, applied by the Neon migration runner; `neon/`: Neon-specific migrations.
 - `public/`: campus image and research template.
 
-Implementation follows the [Next.js App Router installation guide](https://nextjs.org/docs/app/getting-started/installation) and [Supabase client initialization guide](https://supabase.com/docs/reference/javascript/initializing).
+Implementation follows the [Next.js App Router installation guide](https://nextjs.org/docs/app/getting-started/installation) and [Neon Auth Next.js guide](https://neon.com/docs/auth/quick-start/nextjs-api-only).
 
 ## Homepage hero images
 
@@ -61,13 +58,13 @@ The hero shows the complete artwork at 2:1, with previous/next arrows over the a
 
 ## Community accounts and verification
 
-Browsing and public community feeds are available to guests. Sending messages requires an account with a confirmed email. Signup records a self-described KTU student, alumni, faculty, student after Plus Two, or parent identity. Self-description never grants college permissions. Global messages persist in Supabase, and feeds refresh every ten seconds. Campus messages are restricted by database policies; updates require an administrator, and events require verified college membership or an administrator.
+Browsing and public community feeds are available to guests. Sending messages requires an account with a confirmed email. Signup records a self-described KTU student, alumni, faculty, student after Plus Two, or parent identity. Self-description never grants college permissions. Global messages persist in Neon Postgres; Realtime triggers immediate refresh, with periodic refresh retained for recovery. Campus messages are restricted by database policies; updates require an administrator, and events require verified college membership or an administrator.
 
 Setup:
 
 1. Apply all migrations in filename order, including `202610170001_accounts.sql` and `202610250001_community.sql`.
-2. Configure the two Supabase environment variables from `.env.example`.
-3. Enable **Confirm email** in Supabase Authentication. Configure Site URL for your deployment and the signup confirmation template link as `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=signup`.
+2. Configure the Neon environment variables from `.env.example` (see `docs/neon-setup.md`).
+3. Keep email verification enabled in Neon Auth. `/verify-email` accepts verification codes; add the frontend origin to Neon Auth trusted domains.
 4. Add independently verified **student-only** email domains to `public.student_email_domains` with their exact domain and existing college ID using the SQL editor. The list intentionally starts empty. Do not add generic providers or college domains shared by faculty and students. Confirmed email ownership plus an exact allowlisted domain match grants student membership at that college. Students with other email addresses remain members until an administrator verifies and assigns their role. Alumni and faculty claims require manual review; they can still use global chat with their existing email.
 5. Provision the initial admin through trusted database administration; users cannot promote themselves. Use `/admin` for reviewed membership assignments.
 
@@ -76,7 +73,7 @@ Live validation after setup: create and confirm each account kind; verify guests
 
 ### Refined signup and Google sign-in
 
-Apply `202610250002_signup_details.sql` after the community migration to persist admission years and OAuth onboarding details. Enable Google in Supabase Authentication with your Google OAuth client credentials. Add your deployment's `/auth/callback` URL (and `http://localhost:3000/auth/callback` for local use) to Supabase's allowed redirect URLs; use the Supabase provider callback URL in Google Cloud. The Google button uses the PKCE callback, carries the self-described signup details, and does not grant student privileges. Google confirms ownership of its returned email; automatic student access still requires a student-only allowlisted domain. Alumni and faculty remain subject to administrator review.
+Apply `202610250002_signup_details.sql` after the community migration to persist admission years and OAuth onboarding details. Enable Google in Neon Auth with your Google OAuth credentials. Allow the frontend origin in Neon Auth and use the managed Neon Auth provider callback URL in Google Cloud. The Google button uses Neon?s OAuth callback, carries the self-described signup details, and does not grant student privileges. Google confirms ownership of its returned email; automatic student access still requires a student-only allowlisted domain. Alumni and faculty remain subject to administrator review.
 
 ## Verified current-student surveys
 

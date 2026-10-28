@@ -8,3 +8,7 @@ node_modules/
 .openai/*
 !.openai/geck-research/
 !.openai/ktu-affiliated-colleges-2026-27.json
+# Reproducible research downloads contain applicant-level allotment rows;
+# only their aggregate cutoff data belongs in the repository.
+.openai/geck-research/allotments-2025-p*.pdf
+.neon

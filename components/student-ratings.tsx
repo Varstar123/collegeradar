@@ -1,7 +1,7 @@
 import { cookies } from 'next/headers';
 import { testAccount } from '@/lib/auth/testing';
 import Link from 'next/link';
-import { createSupabaseClient } from '@/lib/supabase/server';
+import { createPublicDatabaseClient } from '@/lib/neon/public';
 import { surveyCategories, type SurveySummary } from '@/lib/survey';
 export default async function StudentRatings({collegeId}:{collegeId:string}) {
  const test=await testAccount();
@@ -10,7 +10,7 @@ export default async function StudentRatings({collegeId}:{collegeId:string}) {
   try{sample=JSON.parse((await cookies()).get('cr_test_survey')?.value || '{}');}catch{}
   return <div className="student-ratings"><p>Testing mode ? Browser-only sample ratings. These are not verified student results.</p>{sample.college===collegeId && sample.ratings?<div className="student-rating-grid">{surveyCategories.map(c=><article key={c.id}><h3>{c.label}</h3><strong>{sample.ratings?.[c.id] ? `${sample.ratings[c.id]} / 10` : 'Not rated'}</strong></article>)}</div>:<p>No test ratings for this college yet.</p>}<Link href="/survey">Try the college survey</Link></div>;
  }
- const client=createSupabaseClient();
+ const client=createPublicDatabaseClient();
  const result=client?await client.rpc('college_survey_summary',{target_college:collegeId}):null;
  const summary=(result?.data || []) as SurveySummary;
  return <div className="student-ratings"><p>Ratings from verified current students, on a 1–10 scale. Only responses from the last 12 months with active enrollment verification are included. Each category has its own response count; unanswered categories are excluded. These are student opinions, not an institutional audit.</p>

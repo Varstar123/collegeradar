@@ -1,0 +1,133 @@
+import nextEnv from '@next/env';
+import assert from 'node:assert/strict';
+import {randomBytes} from 'node:crypto';
+import {readFile} from 'node:fs/promises';
+import {Pool} from 'pg';
+import {createRealtimeClient} from '@neon/realtime/client';
+import {createRequire} from 'node:module';
+const {encodeReply}=createRequire(import.meta.url)('next/dist/compiled/react-server-dom-turbopack/client.node');
+nextEnv.loadEnvConfig(process.cwd());
+const origin=process.env.NEON_TEST_APP_URL || 'http://localhost:3001';
+const pool=new Pool({connectionString:process.env.DATABASE_URL_UNPOOLED.replace('sslmode=require','sslmode=verify-full'),max:2});
+const email=`collegeradar-e2e-${Date.now()}@example.com`;
+const password=randomBytes(24).toString('base64url');
+const jar=new Map();
+let userId,accountId,realtime;
+const manifest=JSON.parse(await readFile('.next/server/server-reference-manifest.json','utf8'));
+async function request(path,options={}){
+ const response=await fetch(origin+path,{...options,redirect:'manual',headers:{origin,cookie:[...jar].map(([k,v])=>`${k}=${v}`).join('; '),...options.headers}});
+ for(const cookie of response.headers.getSetCookie()){const pair=cookie.split(';')[0];const index=pair.indexOf('=');jar.set(pair.slice(0,index),pair.slice(index+1));}
+ return response;
+}
+async function auth(path,body){const r=await request('/api/auth/'+path,{method:body?'POST':'GET',headers:{'content-type':'application/json'},body:body?JSON.stringify(body):undefined});const data=await r.json();return {r,data};}
+async function action(name,args,allowError=false){
+ const entry=Object.entries(manifest.node).find(([,v])=>v.exportedName===name);
+ assert.ok(entry,`Built action ${name}`);
+ const body=await encodeReply(args);
+ const worker=Object.keys(entry[1].workers).find(path=>path==='app/community/page') || Object.keys(entry[1].workers)[0];
+ const route=worker==='app/page'?'/':worker.replace(/^app/,'').replace(/\/page$/,'');
+ const r=await request(route,{method:'POST',headers:{...(typeof body==='string'?{'content-type':'text/plain;charset=UTF-8'}:{}),'next-action':entry[0]},body});
+ const text=await r.text();
+ const line=text.split('\n').find(line=>/^1:/.test(line));
+ assert.ok(line,`${name} returned an action result (HTTP ${r.status})`);
+ const result=JSON.parse(line.slice(2),(_,value)=>value==='$undefined'?undefined:value);
+ if(result?.error&&!allowError)throw new Error(`${name}: ${result.error}`);
+ return result;
+}
+function waitFor(subscription,predicate){
+ return new Promise((resolve,reject)=>{
+  const timeout=setTimeout(()=>{off();reject(new Error('Realtime update timed out'));},25000);
+  const check=snapshot=>{if(snapshot.status==='error'){clearTimeout(timeout);off();reject(new Error(snapshot.error?.message||'Realtime error'));}else if(snapshot.data&&predicate(snapshot.data)){clearTimeout(timeout);off();resolve(snapshot.data);}};
+  const off=subscription.onChange(check);
+  queueMicrotask(()=>check(subscription.getSnapshot()));
+ });
+}
+async function asAccount(sql,values=[]){
+ const db=await pool.connect();try{await db.query('BEGIN');await db.query("SELECT set_config('cr.account_id',$1,true)",[accountId]);await db.query('SET LOCAL ROLE authenticated');const result=await db.query(sql,values);await db.query('COMMIT');return result;}catch(error){await db.query('ROLLBACK');throw error;}finally{db.release();}
+}
+try{
+ const home=await request('/');assert.equal(home.status,200);assert.match(await home.text(),/CollegeRadar/);
+ const directory=await fetch(process.env.NEON_FUNCTION_HELLO_BASE_URL,{headers:{'x-secret':process.env.NEON_FUNCTION_SECRET}});
+ assert.equal(directory.status,200);assert.equal((await directory.json()).colleges.length,139);
+ assert.equal((await fetch(process.env.NEON_FUNCTION_HELLO_BASE_URL)).status,401);
+ console.log('PASS Functions: deployed directory returns 139 colleges; missing credential rejected (401); home HTTP 200.');
+ assert.equal((await request('/api/community/live')).status,401);
+ assert.equal((await request('/account')).status,307);
+ console.log('PASS Anonymous access: protected account redirects; live-query endpoint rejects (401).');
+ const signupForm=new FormData();for(const [key,value] of Object.entries({email,password,name:'Temporary Neon check',account_kind:'parent',overlay:'true'}))signupForm.set(key,value);
+ await action('authenticate',['signup',{},signupForm]);
+ userId=(await pool.query('SELECT id FROM neon_auth."user" WHERE email=$1',[email])).rows[0]?.id;assert.ok(userId);
+ console.log('PASS Auth: app signup form/action reached managed Neon Auth.');
+ const verified=(await pool.query('SELECT "emailVerified" FROM neon_auth."user" WHERE id=$1',[userId])).rows[0]?.emailVerified;
+ if(!verified){
+  const sent=await auth('email-otp/send-verification-otp',{email,type:'email-verification'});
+  assert.equal(sent.r.status,200,'Verification-code endpoint');
+  const entries=await pool.query('SELECT value FROM neon_auth.verification WHERE identifier LIKE $1 ORDER BY "createdAt" DESC',[`%${email}%`]);
+  const code=entries.rows.map(r=>r.value.match(/(?:^|[^0-9])([0-9]{6})(?:[^0-9]|$)/)?.[1]).find(Boolean);
+  if(code){const checked=await auth('email-otp/verify-email',{email,otp:code});assert.equal(checked.r.status,200);console.log('PASS Auth: verification-code endpoint accepted the temporary account code (read from test-owned record; inbox delivery not tested).');}
+  else if(process.argv.includes('--verified-fixture')){
+   // Reserved example.com account created by THIS run only. Never disables
+   // branch verification or changes an existing person's identity.
+   await pool.query('UPDATE neon_auth."user" SET "emailVerified"=true WHERE id=$1 AND email=$2',[userId,email]);
+   console.log('TEST FIXTURE: marked only this temporary example.com account verified. Email delivery/OTP completion are NOT proven by this run.');
+  } else throw new Error('Email code is hashed. Run with --verified-fixture to test sessions using a temporary verified account; inbox delivery needs a real inbox.');
+ }
+ await auth('sign-out',{});
+ const loginForm=new FormData();for(const [key,value] of Object.entries({email,password,overlay:'true',return_intent:'assessment-results'}))loginForm.set(key,value);
+ const login=await action('authenticate',['login',{},loginForm]);assert.equal(login.success,true);
+ const session=await auth('get-session');assert.equal(session.data?.user?.id,userId);
+ const account=await request('/account');assert.equal(account.status,200);assert.match(await account.text(),/Temporary Neon check/);
+ accountId=(await pool.query('SELECT id FROM auth.users WHERE external_id=$1',[userId])).rows[0]?.id;assert.ok(accountId);
+ console.log('PASS Auth: password sign-in, session reload, verified server profile and account HTTP 200.');
+ const bad=await auth('sign-in/email',{email,password:'deliberately-incorrect'});assert.ok(bad.r.status>=400);console.log('PASS Auth: incorrect password rejected.');
+ const live=await request('/api/community/live');assert.equal(live.status,200);const config=await live.json();
+ realtime=createRealtimeClient({url:config.url});const subscription=realtime.subscribe(config.messages);
+ await waitFor(subscription,()=>true);
+ const marker=`Temporary service verification ${Date.now()}`;
+ await action('sendMessage',['global',marker,null,['Engineering','Design']]);
+ const messages=await action('readMessages',['global']);
+ const message=messages.messages.find(message=>message.body===marker);assert.ok(message);const messageId=message.id;
+ await waitFor(subscription,rows=>rows.some(row=>row.id===messageId));
+ assert.equal((await pool.query('SELECT author_id FROM public.community_messages WHERE id=$1',[messageId])).rows[0]?.author_id,accountId);
+ console.log('PASS Postgres + Realtime: app action inserted a real message; read action returned it; live WebSocket received its ID.');
+ await action('reactToMessage',[messageId,'thumbsup',true]);
+ await action('voteInPoll',[messageId,0]);
+ const interactions=await action('readMessages',['global']);const polled=interactions.messages.find(m=>m.id===messageId);
+ assert.ok(polled.reactions.some(r=>r.mine&&r.count===1));assert.ok(polled.votes.some(v=>v.mine&&v.count===1));
+ console.log('PASS Community: reactions and poll votes survive the Neon database round trip.');
+ const denied=await action('sendMessage',['intercollege','Should never be stored',null,null],true);assert.ok(denied.error);
+ await pool.query("UPDATE public.profiles SET role='student',college_id='geck' WHERE id=$1",[accountId]);
+ await pool.query("UPDATE public.profiles SET student_verified_until=now()+interval '1 day' WHERE id=$1",[accountId]);
+ const survey=new FormData();for(const [k,v]of Object.entries({faculty:'7',classrooms:'8',campus_life:'9',attestation:'yes'}))survey.set(k,v);
+ assert.equal((await action('saveSurvey',[{},survey])).success,true);
+ assert.equal((await pool.query('SELECT ratings FROM public.college_surveys WHERE student_id=$1',[accountId])).rows[0]?.ratings.faculty,7);
+ assert.equal((await action('withdrawSurvey',[])).success,true);
+ assert.equal((await pool.query('SELECT student_id FROM public.college_surveys WHERE student_id=$1',[accountId])).rowCount,0);
+ console.log('PASS Permissions + surveys: ordinary member denied intercollege posting; temporary verified-student fixture can submit and withdraw its own survey.');
+ assert.equal((await asAccount('SELECT id FROM public.profiles WHERE id<>$1',[accountId])).rowCount,0);
+ const privateMessage=(await asAccount("INSERT INTO public.community_messages(space,college_id,body) VALUES('college','geck','Temporary private service verification') RETURNING id")).rows[0].id;
+ await waitFor(subscription,rows=>rows.some(row=>row.id===privateMessage));
+ await pool.query("UPDATE public.profiles SET role='member',college_id=null WHERE id=$1",[accountId]);
+ await waitFor(subscription,rows=>!rows.some(row=>row.id===privateMessage));
+ assert.equal((await asAccount('SELECT id FROM public.community_messages WHERE id=$1',[privateMessage])).rowCount,0);
+ console.log('PASS Row security + live authorization: other profiles hidden; revoking college membership removes private change markers and denies private content.');
+ await action('deleteCommunityMessage',[messageId]);
+ assert.equal((await pool.query('SELECT id FROM public.community_messages WHERE id=$1',[messageId])).rowCount,0);
+ await auth('sign-out',{});assert.equal((await auth('get-session')).data,null);assert.equal((await request('/api/community/live')).status,401);
+ console.log('PASS Auth: sign-out clears the session and denies live-query access.');
+ console.log('ALL NEON SERVICE CHECKS PASSED');
+} finally {
+ realtime?.close();
+ userId??=(await pool.query('SELECT id FROM neon_auth."user" WHERE email=$1',[email])).rows[0]?.id;
+ if(userId){
+  accountId??=(await pool.query('SELECT id FROM auth.users WHERE external_id=$1',[userId])).rows[0]?.id;
+  if(accountId){await pool.query('DELETE FROM public.community_messages WHERE author_id=$1',[accountId]);await pool.query('DELETE FROM public.community_suggestions WHERE author_id=$1',[accountId]);await pool.query('DELETE FROM auth.users WHERE id=$1',[accountId]);}
+  await pool.query('DELETE FROM neon_auth.verification WHERE identifier LIKE $1',[`%${email}%`]);
+  await pool.query('DELETE FROM neon_auth."user" WHERE id=$1 AND email=$2',[userId,email]);
+  console.log('Cleaned up temporary verification account and content.');
+ }
+ await pool.end();
+}
+// React's Flight test encoder keeps a MessagePort alive; all database/socket
+// cleanup above has finished before the verification process exits.
+process.exit(0);

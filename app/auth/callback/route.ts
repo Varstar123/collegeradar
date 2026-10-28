@@ -2,11 +2,10 @@ import { NextResponse, type NextRequest } from 'next/server';
 import { cookies } from 'next/headers';
 import { authClient, postLoginDestination } from '@/lib/auth/server';
 export async function GET(request: NextRequest) {
- const code = request.nextUrl.searchParams.get('code');
  const client = await authClient();
- if (code && client) {
-  const { error } = await client.auth.exchangeCodeForSession(code);
-  if (!error) {
+ if (client) {
+  const {data:{user}}=await client.auth.getUser();
+  if (user) {
    const store = await cookies();
    const returnIntent = store.get('auth_return_intent')?.value;
    store.delete({name:'auth_return_intent',path:'/auth'});
