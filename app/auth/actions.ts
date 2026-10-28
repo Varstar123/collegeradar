@@ -6,6 +6,7 @@ import { revalidatePath } from 'next/cache';
 import { authClient, requireAccount, postLoginDestination } from '@/lib/auth/server';
 import { testingEnabled, startTestAccount } from '@/lib/auth/testing';
 import { isRole } from '@/lib/auth/roles';
+import { neonAuth } from '@/lib/neon/auth';
 
 export type AuthState = { error?: string; message?: string; success?: boolean; redirectTo?: string; verificationRequired?:boolean; email?:string };
 async function pendingVerification(email:string,intent:FormDataEntryValue|null){
@@ -69,15 +70,20 @@ export async function finishEmailVerification(intent?:string):Promise<AuthState>
  return {success:true,redirectTo:intent==='assessment-results'?'/#tools':await postLoginDestination()};
 }
 
-export async function signOut(): Promise<void> {
-  if(testingEnabled()){const store=await cookies();store.delete('cr_test_account');store.delete('cr_test_survey');store.delete('cr_test_messages');store.delete('cr_test_suggestions');}
-  const client = await authClient();
-  if (client) {
-    const { error } = await client.auth.signOut();
-    if (error) throw new Error('Unable to log out. Please try again.');
+export async function signOut(): Promise<{error?:string}> {
+  const store=await cookies();
+  // Sign-out must not load the account, wake Postgres, or synchronize a profile.
+  // Neon revokes the session and clears its cookies in the same request.
+  if(store.getAll().some(cookie=>cookie.name.startsWith('__Secure-neon-auth.')||cookie.name.startsWith('neon-auth.'))){
+    const { error } = await neonAuth.signOut();
+    if (error) return {error:'Unable to log out. Please try again.'};
   }
-  revalidatePath('/', 'layout');
-  redirect('/login');
+  for(const name of ['cr_test_account','cr_test_survey','cr_test_messages','cr_test_suggestions','cr_pending_verification'])store.delete(name);
+  store.delete({name:'auth_return_intent',path:'/auth'});
+  store.delete({name:'community_onboarding',path:'/auth'});
+  // The button performs a full navigation, dropping client caches and live
+  // subscriptions. Avoid rebuilding the authenticated layout during logout.
+  return {};
 }
 
 export async function assignRole(_: AuthState, form: FormData): Promise<AuthState> {

@@ -114,8 +114,12 @@ try{
  console.log('PASS Row security + live authorization: other profiles hidden; revoking college membership removes private change markers and denies private content.');
  await action('deleteCommunityMessage',[messageId]);
  assert.equal((await pool.query('SELECT id FROM public.community_messages WHERE id=$1',[messageId])).rowCount,0);
- await auth('sign-out',{});assert.equal((await auth('get-session')).data,null);assert.equal((await request('/api/community/live')).status,401);
- console.log('PASS Auth: sign-out clears the session and denies live-query access.');
+ const logoutStart=performance.now();
+ await action('signOut',[]);
+ console.log(`Logout action completed in ${Math.round(performance.now()-logoutStart)} ms.`);
+ assert.equal((await auth('get-session')).data,null);assert.equal((await request('/api/community/live')).status,401);
+ assert.equal((await request('/account')).status,307);
+ console.log('PASS Auth: actual logout action clears the session, denies live queries, and protects the account page.');
  console.log('ALL NEON SERVICE CHECKS PASSED');
 } finally {
  realtime?.close();
