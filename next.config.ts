@@ -1,5 +1,6 @@
 import type { NextConfig } from 'next';
 const config: NextConfig = {
+  experimental: { agentUpgrade: 'security' },
   allowedDevOrigins: ['127.0.0.1'],
   outputFileTracingExcludes: {'/*':['./testcredentials.txt','./.local/**/*']},
   async redirects() {
