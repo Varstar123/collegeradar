@@ -5,7 +5,7 @@ export const geckSources = {
   hostel: 'https://www.geckkd.ac.in/hostel.php',
   canteen: 'https://www.geckkd.ac.in/canteen.php',
 };
-export type CollegePhoto = { src: string; title: string; caption: string; source?: string; description?: string };
+export type CollegePhoto = { src: string; title: string; caption: string; source?: string; description?: string; credit?:string; license?:string; licenseUrl?:string; capturedOn?:string };
 export const campusPhotos: CollegePhoto[] = [
   { src:'/assets/geck/campus-wide.jpg',title:'A first look at your next campus.',caption:'Main academic building · Official college photograph',source:geckSources.home },
   { src:'/assets/geck/campus-about.jpeg',title:'The everyday spaces of GECK.',caption:'Campus entrance · Official college photograph',source:'https://www.geckkd.ac.in/about.php' },
@@ -13,7 +13,7 @@ export const campusPhotos: CollegePhoto[] = [
 ];
 export const geckCourses = [
   'Applied Electronics and Instrumentation Engineering', 'Civil Engineering', 'Chemical Engineering',
-  'Computer Science and Design', 'Electronics and Communication Engineering', 'Mechanical Engineering',
+  'Computer Science and Design', 'Electronics and Communication Engineering', 'Mechanical Engineering', 'Electrical and Computer Engineering',
 ];
 export const geckLabs: CollegePhoto[] = [
   {src:'/assets/geck/brochure-p18-0.jpeg',title:'Chemical Engineering Lab',caption:'Chemical engineering',source:geckSources.brochure},

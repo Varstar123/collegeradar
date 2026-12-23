@@ -1,0 +1,7 @@
+.purpose{position:relative;padding:20px 56px 20px 20px;margin:20px 0 24px;border:1px solid #c9dfcb;border-left:4px solid #2b7a56;border-radius:14px;background:#edf6e8;color:#234b36}
+.purpose h3{margin:0 0 8px;font-size:21px;line-height:1.25}.purpose p{margin:0;font-size:13px;line-height:1.7}
+.purpose button{position:absolute;right:6px;top:6px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:#28583c;font-size:24px;cursor:pointer}.purpose button:hover{background:#dcebd6}.purpose button:focus-visible{outline:3px solid #de9b45;outline-offset:2px}
+
+:global(html[data-theme=dark]) .purpose{background:#253f2d;color:#dcf0d4;border-color:#4b6d49}
+:global(html[data-theme=dark]) .purpose button{color:#d7edcb}
+:global(html[data-theme=dark]) .purpose button:hover{background:#36553a}

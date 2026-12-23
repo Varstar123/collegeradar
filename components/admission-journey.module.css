@@ -34,7 +34,7 @@
 .sheet[data-step=admission] .choice:nth-child(2){--role-art:url('/assets/onboarding/admission-explore.svg')}
 .sheet[data-step=branch] .choice:first-child{--role-art:url('/assets/onboarding/branch-discover.svg')}
 .sheet[data-step=branch] .choice:nth-child(2){--role-art:url('/assets/onboarding/branch-direction.svg')}
-.audience::before,.choice::before{content:"";position:absolute;inset:35px 0 90px;z-index:0;background-image:var(--role-art);background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.24;pointer-events:none;mask-image:linear-gradient(transparent,#000 20%,#000 65%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 65%,transparent)}
+.audience::before,.choice::before{content:"";position:absolute;inset:6% 4% 20%;z-index:0;background-image:var(--role-art);background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.24;pointer-events:none;mask-image:linear-gradient(transparent,#000 20%,#000 65%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 20%,#000 65%,transparent)}
 .audience>*,.choice>*{z-index:1}
 .choice::before{inset:4px 2% 4px 48%;opacity:.08;mask-image:linear-gradient(90deg,transparent,#000 40%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%,transparent)}
 .roleIcon{display:grid;place-items:center;flex:0 0 auto;width:56px;height:56px;border:0;border-radius:16px;background:#fff;color:var(--role-accent);margin-bottom:auto;box-shadow:none}
@@ -212,3 +212,12 @@
 .overlay[open] .shell{animation:survey-enter 420ms cubic-bezier(.22,1,.36,1) both}
 .overlay[open]::backdrop{animation:survey-backdrop-enter 300ms ease-out both}
 @media(prefers-reduced-motion:reduce){.overlay[open] .shell,.overlay[open]::backdrop{animation:none}}
+
+:global(html[data-theme=dark]) .overlay{color:var(--ink)}
+:global(html[data-theme=dark]) .card,:global(html[data-theme=dark]) .cardBack,:global(html[data-theme=dark]) .resultCard{background:var(--surface);color:var(--ink);border-color:var(--border)}
+:global(html[data-theme=dark]) .card h2,:global(html[data-theme=dark]) .rankForm>label,:global(html[data-theme=dark]) .resultCard h3{color:var(--ink)}
+:global(html[data-theme=dark]) .description,:global(html[data-theme=dark]) .description strong,:global(html[data-theme=dark]) .footnote,:global(html[data-theme=dark]) .resultNote,:global(html[data-theme=dark]) .resultMeta,:global(html[data-theme=dark]) .resultCard .resultCourse,:global(html[data-theme=dark]) .resultCard .resultSource{color:var(--muted)}
+:global(html[data-theme=dark]) .search,:global(html[data-theme=dark]) .rankForm,:global(html[data-theme=dark]) .resultMeta>span,:global(html[data-theme=dark]) .empty{background:var(--surface-raised);border-color:var(--border);color:var(--ink)}
+:global(html[data-theme=dark]) .rankForm input,:global(html[data-theme=dark]) .rankForm select{background:var(--surface);color:var(--ink);border-color:var(--border)}
+:global(html[data-theme=dark]) .back,:global(html[data-theme=dark]) .textButton,:global(html[data-theme=dark]) .rankHelp,:global(html[data-theme=dark]) .rankHelp a{color:var(--green)}
+:global(html[data-theme=dark]) .error{color:#ffb4a9}

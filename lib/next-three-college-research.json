@@ -1,0 +1,420 @@
+[
+  {
+    "id": "cee-pjr",
+    "website": "https://cep.ac.in/",
+    "address": "Poonjar Thekkekara P.O., Kottayam, Kerala 686582",
+    "overview": "Founded in 2000 under IHRD, Government of Kerala. The college publishes KTU affiliation and AICTE approval for its B.Tech programmes.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 90
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The official admission page lists two four-year B.Tech programmes. Published intake is not a current vacancy count.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Institution overview",
+        "url": "https://cep.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech programmes and intake",
+        "url": "https://cep.ac.in/admission",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "B.Tech admission fees 2026-27",
+        "url": "https://cep.ac.in/academics/programs/btech-computer-science-engineering",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": "B.Tech Admission Fee Structure and Second Installment",
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Career guidance and placement unit",
+        "url": "https://cep.ac.in/placements",
+        "period": "2025 highlights; undated statistics",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "KTU affiliation and AICTE approval are published on the official programme pages.",
+      "note": "A current programme-specific NBA award or NAAC grade and validity were not verified. Approval and affiliation do not establish accreditation.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 schedule separates admission-time payment from second-semester tuition.",
+      "note": "The high-fee tuition differs by Rs. 3 between installments in the source; confirm with the office. Admission totals include deposits and one-time funds and are not full-year tuition or the full cost of attendance.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "2026-27 merit category",
+        "Admission-time total",
+        "Second-semester tuition"
+      ],
+      "rows": [
+        [
+          "Low fee",
+          "Rs. 45,570",
+          "Rs. 22,050"
+        ],
+        [
+          "High fee",
+          "Rs. 59,353",
+          "Rs. 35,830"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The CGPU describes training and recruitment support across B.Tech, PG and diploma programmes.",
+      "note": "The page displays inconsistent 0% and 95% placement-rate figures without cohort counts. Neither is used as a verified B.Tech placement rate; no comparable median salary was verified.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "The placement page lists industry sectors rather than a named, dated employer roster.",
+      "note": "Specific recruiters and their hiring year remain unverified. Sector headings, testimonials and higher-study guidance are not evidence of a named campus recruiter.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-prp",
+    "website": "https://www.cempunnapra.org/",
+    "address": "Vadackal P.O., Alappuzha, Kerala 688003",
+    "overview": "The official website now names this institution CAPE College of Engineering Alappuzha; its 2026 fee sheet explicitly says formerly College of Engineering and Management Punnapra. Founded in 2008 under CAPE, Government of Kerala, it publishes KTU affiliation and AICTE approval.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Business Systems",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "Six B.Tech branches and CAY intakes are listed in the disclosure containing 2025 approval information. These are published historical capacities, not confirmed 2026 vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college identity and overview",
+        "url": "https://www.cempunnapra.org/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure",
+        "url": "https://ik.imagekit.io/rao5a7fcx/CEMP/mandatorydisclosure_merged_oVuwKhh1k.pdf?updatedAt=1761675198968",
+        "period": "Contains 2025 approval information",
+        "publisher": "College published",
+        "locator": "Pages 3-4; six B.Tech branches",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "B.Tech regular admission fee structure",
+        "url": "https://ik.imagekit.io/rao5a7fcx/CEMP/FEE%20STRUCTURE%20_B%20TECH_%20REGULAR_202620260611_05033071_jSiMxU9_q.pdf",
+        "period": "Admission 2026",
+        "publisher": "College published",
+        "locator": "Single-page signed fee schedule; linked from official fee-structure page",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement records and training",
+        "url": "https://cempunnapra.org/about/placement",
+        "period": "Links for 2026, 2025 and 2024",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "records",
+        "title": "Published 2026 placement list",
+        "url": "https://ik.imagekit.io/rao5a7fcx/CEMP/Placements/Placed%20Students%202026%20Batch_cR0j7Uqw3.pdf",
+        "period": "2026 batch / 2022 admissions",
+        "publisher": "College published",
+        "locator": "Pages 1-4; serial numbers 1-106",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure labels all six B.Tech branches Not Accredited.",
+      "note": "This is the disclosure containing 2025 approval data, not an independently verified current award-register search. A later NBA award or NAAC grade was not verified.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026 sheet distinguishes total merit tuition from the balance payable after the CEE/LBS payment.",
+      "note": "Merit tuition is Rs. 45,000, with Rs. 10,000 already paid to CEE/LBS deducted. The MG / reserved-seat CB labels follow the source; confirm category eligibility. Totals include special fees and deposits; hostel and transport are not included.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Admission 2026 category",
+        "Tuition balance shown",
+        "Special fees",
+        "Payable total shown"
+      ],
+      "rows": [
+        [
+          "Merit",
+          "Rs. 35,000",
+          "Rs. 22,430",
+          "Rs. 57,430"
+        ],
+        [
+          "MG / reserved seat CB",
+          "Rs. 55,000",
+          "Rs. 22,430",
+          "Rs. 77,430"
+        ],
+        [
+          "SC / ST / OEC",
+          "Rs. 0",
+          "Rs. 19,430",
+          "Rs. 19,430"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The 2026 document lists 106 numbered student records from 2022 admissions; several records name multiple organizations.",
+      "note": "This list also includes QSpiders entries and does not establish 106 confirmed employed graduates. No verified cohort denominator or median salary is supplied, so no employment percentage is calculated.",
+      "sources": [
+        "placement",
+        "records"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations explicitly appear in the 2026-batch records.",
+      "note": "These are college-published historical records, not guarantees of future visits or independently confirmed employment. Training and placement-service entries are not treated as equivalent to employer appointments.",
+      "sources": [
+        "records"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "ZF Commercial Vehicle Control Systems",
+          "2026-batch placement list"
+        ],
+        [
+          "Wheels India",
+          "2026-batch placement list"
+        ],
+        [
+          "Sutherland Global",
+          "2026-batch placement list"
+        ],
+        [
+          "Infosys",
+          "2026-batch placement list"
+        ],
+        [
+          "Trenser",
+          "2026-batch placement list"
+        ],
+        [
+          "Techgentsia",
+          "2026-batch placement list"
+        ],
+        [
+          "ULCCS",
+          "2026-batch placement list"
+        ],
+        [
+          "Heather Constructions",
+          "2026-batch placement list"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cen",
+    "website": "https://www.cetp.edu.in/",
+    "address": "Near Thrikkuttery Temple, Kaithapram, Mathamangalam P.O., Kannur, Kerala 670306",
+    "overview": "Established in 2011, CET Payyanur is a private self-financing institution run by the National Educational and Charitable Foundation, Payyanur. Its 2025-26 disclosure publishes KTU affiliation.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 15
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2025-26 sanctioned-intake table lists these six B.Tech branches. The newer homepage also advertises general CSE, whose approved intake was not verified; confirm the latest approval and available branches before applying. B.Arch is a separate programme.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College overview and advertised programmes",
+        "url": "https://www.cetp.edu.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025-26",
+        "url": "https://cetp.edu.in/uploads/NEW%20AND%20UPDATED%20B.%20Tech.%202025-26.pdf",
+        "period": "2025-26",
+        "publisher": "College published",
+        "locator": "Pages 11, 22-25; accreditation, intake, fees and placement",
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "NBA preparation committee",
+        "url": "https://www.cetp.edu.in/nba.php",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Career development and placement cell",
+        "url": "https://www.cetp.edu.in/dept-placement.php",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2025-26 disclosure states Not Accredited under NBA; the NBA page describes preparation for external review.",
+      "note": "An NBA committee is not an accreditation award. A current NBA award or NAAC grade and validity were not verified.",
+      "sources": [
+        "disclosure",
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025-26 disclosure gives Rs. 75,000 under B.Tech NRI quota.",
+      "note": "The payment frequency and full component breakdown are not specified there; this is not presented as annual tuition or total course cost. A current 2026-27 merit/management fee schedule was not verified. Obtain a written category-specific quotation.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "placements": {
+      "summary": "The disclosure reports 30 candidates shortlisted in 2024-25 with selection procedures still ongoing.",
+      "note": "Shortlisting is not confirmed placement. The package figures omit an explicit currency scale, so they are not converted into salary claims. No comparable verified placement rate or median salary was established.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "recruiters": {
+      "summary": "The disclosure lists six visiting organizations for 2024.",
+      "note": "Historical college-reported visits do not establish completed hires or future recruitment. Organization spellings are normalized where clear; the list includes an architecture practice.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Costford Builders and Developers",
+          "2024 visiting-company list"
+        ],
+        [
+          "Diya Systems",
+          "2024 visiting-company list"
+        ],
+        [
+          "Sarada Motors",
+          "2024 visiting-company list"
+        ],
+        [
+          "Capgemini",
+          "2024 visiting-company list"
+        ],
+        [
+          "Maize Architect - ALG International",
+          "2024 visiting-company list"
+        ],
+        [
+          "Concentrix",
+          "2024 visiting-company list"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  }
+]

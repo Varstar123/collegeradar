@@ -1,2 +1,14 @@
 .error{display:flex;align-items:flex-start;gap:8px;margin:0;color:#b42318;font-size:13px;font-weight:400;line-height:1.5;overflow-wrap:anywhere}
 .error svg{flex:0 0 17px;width:17px;height:17px;margin-top:1px}
+.visibilityToggle{isolation:isolate;transition:color 180ms ease,background-color 180ms ease,box-shadow 180ms ease}
+:global(.auth-refined) button.visibilityToggle[data-visible="true"]{color:#205947;background-color:#e5f3eb;box-shadow:0 0 0 3px #e5f3eb66}
+.visibilityToggle>span{display:grid;place-items:center;transform-origin:center}
+.visibilityToggle .eyeSlash{position:absolute;inset:0;margin:auto;pointer-events:none}
+.eyeSlash path{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset 240ms ease,opacity 180ms ease}
+.visibilityToggle[data-visible="true"] .eyeSlash path{stroke-dashoffset:1;opacity:0}
+.eyeBlink{animation:eye-blink 320ms cubic-bezier(.2,.8,.2,1)}
+@keyframes eye-blink{0%{transform:scale(1)}35%{transform:scale(1.08,.16)}70%{transform:scale(1.08,1.08)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.visibilityToggle,.eyeSlash path{transition:none}.eyeBlink{animation:none}}
+
+:global(html[data-theme=dark]) .error{color:#ffb4a9}
+:global(html[data-theme=dark]) button.visibilityToggle[data-visible=true]{background:#345740;color:#d8efce;box-shadow:0 0 0 3px #8cdbb222}

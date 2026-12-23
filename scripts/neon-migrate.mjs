@@ -22,13 +22,15 @@ try {
  else {
  await db.query('SELECT pg_advisory_lock(87301822)');
  await db.query('CREATE TABLE IF NOT EXISTS public.cr_schema_migrations (name text primary key, sha256 text not null, applied_at timestamptz not null default now())');
- const files = ['neon/migrations/000_identity.sql', ...(await readdir('supabase/migrations')).filter(name=>name.endsWith('.sql')).sort().map(name=>`supabase/migrations/${name}`), 'neon/migrations/999_directory.sql','neon/migrations/1000_directory_types.sql','neon/migrations/1001_directory_types.sql','neon/migrations/1002_live_projections.sql'];
+ const files = ['neon/migrations/000_identity.sql', ...(await readdir('neon/migrations/application')).filter(name=>name.endsWith('.sql')).sort().map(name=>`neon/migrations/application/${name}`), 'neon/migrations/999_directory.sql','neon/migrations/1000_directory_types.sql','neon/migrations/1001_directory_types.sql','neon/migrations/1002_live_projections.sql'];
  for (const file of files) {
   const sql=await readFile(file,'utf8');const hash=createHash('sha256').update(sql).digest('hex');
-  const applied=await db.query('SELECT sha256 FROM public.cr_schema_migrations WHERE name=$1',[file]);
+  // Keep historical ledger keys so existing Neon databases do not replay moved migrations.
+  const migrationName=file.replace('neon/migrations/application/', 'supabase/migrations/');
+  const applied=await db.query('SELECT sha256 FROM public.cr_schema_migrations WHERE name=$1',[migrationName]);
   if(applied.rowCount){if(applied.rows[0].sha256!==hash)throw new Error(`Applied migration changed: ${file}`);continue;}
   await db.query('BEGIN');
-  try { await db.query(sql.replace(/^\uFEFF/,'')); await db.query('INSERT INTO public.cr_schema_migrations(name,sha256) VALUES($1,$2)',[file,hash]); await db.query('COMMIT');console.log(`Applied ${file}`); }
+  try { await db.query(sql.replace(/^\uFEFF/,'')); await db.query('INSERT INTO public.cr_schema_migrations(name,sha256) VALUES($1,$2)',[migrationName,hash]); await db.query('COMMIT');console.log(`Applied ${file}`); }
   catch(error){await db.query('ROLLBACK');throw error;}
  }
  const colleges=JSON.parse(await readFile('lib/cee-directory.json','utf8'));

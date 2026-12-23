@@ -3,6 +3,7 @@ import nextEnv from '@next/env';
 nextEnv.loadEnvConfig(process.cwd());
 
 export default defineConfig({
+  buckets: { 'community-posters': { access: 'private' } },
   // Declare your Neon services here
   preview: {
     realtime: {allowedOrigins:['http://localhost:3000','http://localhost:3001',...(process.env.APP_URL ? [process.env.APP_URL] : [])]},
@@ -10,6 +11,10 @@ export default defineConfig({
   auth: true,
   functions: {
     hello: { name: "College directory", source: "./hello.ts", env: {ORIGIN_SECRET:process.env.NEON_FUNCTION_SECRET!} },
+    eventcleanup: { name: 'Expired event cleanup', source: './event-cleanup.ts' },
+  },
+  triggers: {
+    'community-event-expiry': { type: 'schedule', function: 'eventcleanup', cron: '*/5 * * * *' },
   },
   // Branch policy: per-branch tuning
   branch: (branch) => {

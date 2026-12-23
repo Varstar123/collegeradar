@@ -1,0 +1,26 @@
+[
+  {
+    "collegeId": "gect",
+    "src": "/assets/sixth-batch/gect.jpg",
+    "title": "Campus archive",
+    "caption": "Archival campus photograph, 13 February 2019.",
+    "description": "A dated campus view; current buildings and surroundings may differ.",
+    "source": "https://commons.wikimedia.org/wiki/File:Government_Engineering_College_Thrissur_Main_Block.jpg",
+    "credit": "KannanVM",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "capturedOn": "13 February 2019"
+  },
+  {
+    "collegeId": "rit",
+    "src": "/assets/sixth-batch/rit.jpg",
+    "title": "Campus archive",
+    "caption": "Archival campus photograph, 27 March 2013.",
+    "description": "A dated campus view; current buildings and surroundings may differ.",
+    "source": "https://commons.wikimedia.org/wiki/File:RIT_Kottayam.JPG",
+    "credit": "Sivahari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "capturedOn": "27 March 2013"
+  }
+]

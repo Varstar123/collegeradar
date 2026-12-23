@@ -1,0 +1,6 @@
+export const eventStates=['draft','submitted','changes-requested','approved','published','cancelled'] as const;
+export type EventImage={id:string;alt:string};
+export type EventTiming={show_time?:boolean;saved?:boolean;deleted_at?:string|null};
+export type CommunityEvent=EventTiming&{id:string;author_id:string;author_name:string;college_id:string|null;college_name?:string;title:string;description:string;organizer:string;venue:string;starts_at:string;ends_at:string;registration_url:string;registration_deadline:string|null;price:string;audience:'public'|'students'|'college';poster_id:string|null;images?:EventImage[];reactions?:import('./chat').ChatMessage['reactions'];status:typeof eventStates[number];review_note:string;created_at:string;updated_at:string;moderation_hidden?:boolean;published_at?:string|null;can_publish?:boolean;poster_alt?:string};
+export type EventInput=Pick<CommunityEvent,'title'|'description'|'organizer'|'venue'|'starts_at'|'ends_at'|'registration_url'|'registration_deadline'|'price'|'audience'|'poster_id'>&{id?:string;college_id?:string|null;image_ids?:string[];show_time?:boolean};
+export type PosterAsset={id:string;author_id:string;object_key:string;alt:string;width:number;height:number;byte_size:number;ready:boolean;created_at:string};

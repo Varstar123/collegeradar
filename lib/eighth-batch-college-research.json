@@ -1,0 +1,1527 @@
+[
+  {
+    "id": "cee-kmw",
+    "website": "https://www.kmctcew.ac.in/",
+    "address": "Kallanthode, NITC P.O., Kozhikode, Kerala 673601",
+    "overview": "KMCT College of Engineering for Women was established in 2009 and publishes three undergraduate engineering programmes plus postgraduate Environmental Engineering.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Biomedical Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The current college website lists three B.Tech programmes. The linked disclosure contains historical 2015-2017 tables, including ECE; it is not used as a current intake matrix.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college and course list",
+        "url": "https://www.kmctcew.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "College admissions",
+        "url": "https://www.kmctcew.ac.in/admissions",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Historical mandatory disclosure",
+        "url": "https://www.kmctcew.ac.in/imgserver/uploads/attachments/mandatory-disclosure_fc_979.pdf",
+        "period": "Contains intake years 2015-2017",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Published student placement examples",
+        "url": "https://www.kmctcew.ac.in/placement",
+        "period": "Undated student cards; page also labels recent placements 2022-2023",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The historical disclosure marks its listed courses Not Accredited.",
+      "note": "That historical field does not establish current NBA or NAAC status. A current programme-specific award and validity were not verified.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "A current quota-specific B.Tech tuition and complete payable schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The placement page publishes individual student examples and a recent placements 2022-2023 heading.",
+      "note": "Repeated carousel cards are not additional students. No current whole-cohort denominator, employment rate or median annual salary was verified.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the college-published evidence.",
+      "note": "Historical student outcomes, employer visits and alumni destinations do not guarantee future recruitment. Training partners are not automatically hiring employers.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "Capgemini",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Wipro",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Infosys",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "IBM",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Allegion India",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "ChoiceMMed Technology India",
+          "Undated college-published student outcome cards"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kmc",
+    "website": "https://kmctcoe.ac.in/",
+    "address": "KMCT Technical Campus, Kallanthode, NIT Calicut P.O., Kozhikode, Kerala 673601",
+    "overview": "KMCT College of Engineering was established in 2001. Its official site publishes AICTE approval and KTU affiliation since 2015.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Automobile Engineering"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Information Technology"
+      },
+      {
+        "name": "Mechanical Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "Seven current UG programmes are listed. Older Applied Electronics and Instrumentation curriculum and placement records are not treated as a currently advertised eighth branch. Current sanctioned intakes were not verified.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college and programme list",
+        "url": "https://kmctcoe.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure",
+        "url": "https://kmctcoe.ac.in/imgserver/uploads/attachments/kmct_1748699157149_40_0.pdf",
+        "period": "Academic year 2024-25; updated 15 February 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "admission",
+        "title": "Admission information",
+        "url": "https://kmctcoe.ac.in/admissions",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Published placement examples",
+        "url": "https://kmctcoe.ac.in/placement",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current NBA or NAAC award with verified scope and validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "A current current admission-year and quota-specific fee quotation was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The official placement page lists individual outcomes across engineering branches.",
+      "note": "The carousel repeats the same cards. These are not a deduplicated graduating-cohort result, and no current employment rate or median salary is inferred.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the college-published evidence.",
+      "note": "Historical student outcomes, employer visits and alumni destinations do not guarantee future recruitment. Training partners are not automatically hiring employers.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "Larsen & Toubro",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Tata Elxsi",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Dell",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Dexlock Technologies",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Zoondia",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Indus Motors",
+          "Undated college-published student outcome cards"
+        ],
+        [
+          "Genworks",
+          "Undated college-published student outcome cards"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kmt",
+    "website": "https://www.kmctemergingtechnology.org/",
+    "address": "Manassery P.O., Mukkam, Kozhikode, Kerala 673602",
+    "overview": "KMCT Institute of Emerging Technology and Management is the Manassery engineering institution identified by CEE code KMT, distinct from the KMCT colleges at Kallanthode and Kuttippuram.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)"
+      },
+      {
+        "name": "Artificial Intelligence and Data Science"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The current website advertises four B.Tech programmes. The 2024 disclosure gives historical intakes of CSE 120, Cyber Security 60, AI and Data Science 60 and ECE 30; current sanctioned capacity was not established.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://www.kmctemergingtechnology.org/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2024",
+        "url": "https://www.kmctemergingtechnology.org/images/mandatory-disclosure/document57df04ae7d179a90c8393f731805e5e3769ebb95.pdf",
+        "period": "2024; fee payment section references November 2023",
+        "publisher": "College published",
+        "locator": "Pages 5-7; courses and fees",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "Published fee and scholarship page",
+        "url": "https://www.kmctemergingtechnology.org/admission/fee-structure",
+        "period": "Page labelled 2026; repeated conditional scholarship rows",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Training and placement cell",
+        "url": "https://www.kmctemergingtechnology.org/training-placement",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2024 disclosure describes the B.Tech programmes as waiting to meet accreditation eligibility.",
+      "note": "This is not an NBA award. A newer programme award or current NAAC grade and validity were not verified.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The historical disclosure quotes tuition Rs. 70,000 and an entry total of Rs. 1,02,330; its payment section refers to 2023.",
+      "note": "The 2026 fee page repeats conditional Nil-tuition scholarship rows with 100% marks and ranks 1-5000, and its other-fee heading does not reconcile with the displayed amount. These are not unconditional free tuition or a complete current quotation; obtain a written branch/quota schedule.",
+      "sources": [
+        "disclosure",
+        "fees"
+      ]
+    },
+    "placements": {
+      "summary": "The placement cell publishes training, career counselling and industry-interaction activities.",
+      "note": "Workshops and placement preparation do not establish completed B.Tech employment. A dated cohort count, rate and median salary were not verified.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster with confirmed B.Tech hiring scope was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kmi",
+    "website": "https://www.kmctitm.org/",
+    "address": "Mampara, Pazhur P.O., Kuttippuram, Malappuram, Kerala 679571",
+    "overview": "KMCT Institute of Technology and Management at Kuttippuram publishes engineering degrees and diploma courses. Their approvals and outcomes require separate interpretation.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2026 disclosure lists four B.Tech programmes and these seats, while the homepage says five and the about page says three. The named four-programme matrix is retained; diploma, BCA, MBA and MCA courses are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Kuttippuram institution website",
+        "url": "https://www.kmctitm.org/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026",
+        "url": "https://www.kmctitm.org/images/mandatory-disclosure/document6d4cd08529182ad57283e58056110a3cb0087dcb.pdf",
+        "period": "2026; includes fee and eligibility inconsistencies",
+        "publisher": "College published",
+        "locator": "Pages 5-8; scope, intake and fee fields",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "B.Tech fee page",
+        "url": "https://www.kmctitm.org/fee-structure/btech-admission-2026-27",
+        "period": "2026-27 heading; incorrectly displays college code KMT",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2026 disclosure marks B.Tech programmes Waiting to meet Eligibility and separately labels Mechanical and Civil diplomas NBA Accredited.",
+      "note": "Diploma accreditation is not transferred to the B.Tech degrees. Current diploma award periods and a B.Tech-specific NBA award were not verified.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The disclosure contains conflicting fee figures, so a single current tuition quote is not asserted.",
+      "note": "Its branch table gives CSE/AI and Data Science Rs. 55,000, ECE Rs. 30,000 and Cyber Security Rs. 50,000, but the general section gives tuition Rs. 45,000 and total Rs. 62,000. Payment frequency and quota are unclear. The fee webpage also shows KMT instead of KMI and no readable numeric schedule.",
+      "sources": [
+        "disclosure",
+        "fees"
+      ]
+    },
+    "placements": {
+      "summary": "The homepage includes placement announcements for diploma branches and a general placement event.",
+      "note": "Diploma successes are not presented as B.Tech graduate outcomes. A current B.Tech cohort count and median salary were not verified.",
+      "sources": [
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated employer roster specific to B.Tech graduates was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cou",
+    "website": "https://kufos.ac.in/",
+    "address": "Panangad P.O., Kochi, Ernakulam, Kerala 682506",
+    "overview": "This directory entry represents KUFOS. The reviewed undergraduate engineering programme is Food Technology; the directory school name does not imply an undergraduate Ocean Engineering course.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Food Technology",
+        "intake": 40
+      }
+    ],
+    "programmeSource": "brochure",
+    "programmeNote": "The university brochure uploaded March 2026 lists a four-year B.Tech Food Technology with intake 40. Fisheries Science and postgraduate ocean/coastal engineering programmes are separate; confirm the latest seat matrix and supernumerary categories.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official university website",
+        "url": "https://kufos.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "brochure",
+        "title": "University programme brochure",
+        "url": "https://kufos.ac.in/wp-content/uploads/2026/03/KUFOS-Brochure_V5.pdf",
+        "period": "Uploaded March 2026",
+        "publisher": "University published",
+        "locator": "Undergraduate programmes",
+        "access": "document"
+      },
+      {
+        "id": "naac",
+        "title": "University NAAC certificate",
+        "url": "https://kufos.ac.in/wp-content/uploads/2025/07/NAAC.pdf",
+        "period": "9 May 2025; valid through 8 May 2030",
+        "publisher": "University published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "University prospectus 2025-26",
+        "url": "https://kufos.ac.in/wp-content/uploads/2025/08/PG-PhD-Final-Prospectus-2025-26.pdf",
+        "period": "2025-26 admission batch",
+        "publisher": "University published",
+        "locator": "Printed page 78; B.Tech Food Technology fees",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "University NIRF overall submission 2026",
+        "url": "https://kufos.ac.in/wp-content/uploads/2026/05/NIRF-2026-OVERALL-Submitted.pdf",
+        "period": "University-wide 2026 submission",
+        "publisher": "University published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "University placement cell",
+        "url": "https://kufos.ac.in/placement-cell/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The university NAAC certificate awards A grade with CGPA 3.01, valid through 8 May 2030.",
+      "note": "This is university-level institutional accreditation, not an NBA award for Food Technology. Fisheries ICAR recognition and postgraduate engineering approvals are not automatically B.Tech programme accreditation.",
+      "sources": [
+        "naac",
+        "brochure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025-26 Food Technology fee table quotes tuition Rs. 35,000 per semester.",
+      "note": "Historical batch-specific fees are not a verified 2026-27 quotation. The schedule includes examination and special fees, admission Rs. 5,000 and refundable caution deposit Rs. 3,000; hostel costs remain separate.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "2025-26 admission schedule",
+        "Published total"
+      ],
+      "rows": [
+        [
+          "First semester",
+          "Rs. 48,160"
+        ],
+        [
+          "Even semesters 2, 4, 6, 8",
+          "Rs. 39,850 each"
+        ],
+        [
+          "Odd semesters 3, 5, 7",
+          "Rs. 40,160 each"
+        ],
+        [
+          "Eight-semester schedule including deposit",
+          "Rs. 3,28,040"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF overall submission aggregates university UG four-year programmes.",
+      "note": "Its placements and median salary are not isolated to Food Technology, so they are not presented as this B.Tech programme result. Programme-specific outcomes remain unverified.",
+      "sources": [
+        "nirf"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated Food Technology-specific employer roster was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kve",
+    "website": "https://kvmce.in/",
+    "address": "KVM College Road, Kokkothamangalam P.O., Cherthala, Alappuzha, Kerala 688527",
+    "overview": "KVM College of Engineering and Information Technology publishes 2026 engineering admissions from its Cherthala campus.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Cybersecurity"
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The current admission form advertises CSE, AI and ML, and Cybersecurity. Formal approval nomenclature and sanctioned intakes were not verified; diploma Mechatronics, Civil Planning and Computer Engineering are not extra B.Tech branches.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://kvmce.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Current admission form",
+        "url": "https://kvmce.in/admission-2025/",
+        "period": "Page internally labelled Admission 2026 despite older URL",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Placement information",
+        "url": "https://kvmce.in/placement/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current current NBA or NAAC award and validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "A current complete admission-year and quota-specific B.Tech fee schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The website publishes placement material and a broad 1000+ students placed counter.",
+      "note": "The counter has no cohort, programme or reporting period, while other counters are zero. It is not used as a current B.Tech hiring total or employment rate; median salary was not verified.",
+      "sources": [
+        "home",
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current readable named and dated hiring-employer roster was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kct",
+    "website": "https://kcaet.kau.in/",
+    "address": "Tavanur, Malappuram, Kerala 679573",
+    "overview": "Kelappaji College of Agricultural Engineering and Food Technology is a constituent college of Kerala Agricultural University at Tavanur, distinct from a KTU-affiliated private engineering college.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Agricultural Engineering"
+      },
+      {
+        "name": "Food Technology"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The official course page lists these two four-year B.Tech programmes with historical capacities 50 and 30. The latest sanctioned intake was not independently established. Food Engineering and Food Engineering and Technology are legacy equivalent names, not extra current degrees.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "University college course information",
+        "url": "https://kcaet.kau.in/courses",
+        "period": "Indexed official page; direct retrieval failed",
+        "publisher": "University college published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech courses and historical capacities",
+        "url": "https://kcaet.kau.in/courses",
+        "period": "Undated course information; contains older rules",
+        "publisher": "University college published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "award",
+        "title": "College accreditation statement",
+        "url": "https://kcaet.kau.in/accreditation",
+        "period": "Indexed statement; exact ICAR validity unavailable",
+        "publisher": "University college published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "admission",
+        "title": "University admission notices",
+        "url": "https://admissions.kau.in/kauonline/main/announcement.php",
+        "period": "2026 admission announcements",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "College placement and alumni destinations",
+        "url": "https://kcaet.kau.in/placement",
+        "period": "Undated narrative; indexed official page",
+        "publisher": "University college published",
+        "locator": null,
+        "access": "indexed excerpt"
+      }
+    ],
+    "accreditation": {
+      "summary": "The college states that KAU programmes are ICAR accredited and AICTE approved, and that it has not applied for NBA accreditation.",
+      "note": "Exact current ICAR programme scope and expiry were not verified. ICAR recognition is not described as NBA accreditation.",
+      "sources": [
+        "award"
+      ]
+    },
+    "fees": {
+      "summary": "A current verified current fee schedule distinguishing regular Agricultural Engineering and Food Technology was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The official placement page describes training, campus interviews and alumni careers.",
+      "note": "No dated graduating-cohort count, employment rate or median salary was verified. Alumni government employment and higher studies are not counted as recent campus hires.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "The page names alumni destinations including KAMCO, KAICO, RAIDCO, KAU and government agriculture-related departments.",
+      "note": "These are historical alumni destinations, not a dated confirmed campus recruiter list or guaranteed employment route.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kit",
+    "website": "https://www.kitsgroup.ac.in/",
+    "address": "Chengalam East P.O., Pallikathodu, Kottayam, Kerala 686585",
+    "overview": "Kottayam Institute of Technology and Science is managed by PSN Group. Its website publishes AICTE approval and KTU affiliation.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Automobile Engineering"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "Six engineering disciplines are advertised on the homepage. Current sanctioned intakes and branch vacancies were not verified; similarly abbreviated KITS institutions elsewhere are not used as sources.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Kottayam institution and courses",
+        "url": "https://www.kitsgroup.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Placement and training cell",
+        "url": "https://www.kitsgroup.ac.in/placement.php",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current current programme-specific NBA or institutional NAAC award and validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "A current admission-year and quota-specific engineering fee schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "placements": {
+      "summary": "The placement cell describes recruitment preparation, guidance and employer interaction.",
+      "note": "Its objective of placing all students is not an observed 100% outcome. Foreign internship and migration advertising does not establish paid employment or guaranteed visas; no cohort median salary was verified.",
+      "sources": [
+        "placement",
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster with confirmed college hiring scope was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-ksd",
+    "website": "https://lbscek.ac.in/",
+    "address": "Povval, Muliyar P.O., Kasaragod, Kerala 671542",
+    "overview": "LBS College of Engineering is managed by the LBS Centre for Science and Technology, a Government of Kerala undertaking. The 2026 disclosure publishes KTU affiliation.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Information Technology",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Business Systems",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Data Science)",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2026 disclosure lists eight UG programmes, including the two newer computing programmes. Additional lateral-entry seats are separate from base first-year intake; older six-branch navigation is not the full disclosure matrix.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://lbscek.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026-27",
+        "url": "https://lbscek.ac.in/wp-content/uploads/2026/03/mandatory_disclosure_026-27.pdf",
+        "period": "2026-27 filename; mixed historical tables",
+        "publisher": "College published",
+        "locator": "Pages 6-11 and 24; programmes, accreditation, outcomes and older fees",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "Regular B.Tech fee schedule 2026-27",
+        "url": "https://lbscek.ac.in/wp-content/uploads/2026/06/BTECH-202627-Fee.pdf",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": "Page 1; director-account and other funds",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://lbscek.ac.in/wp-content/uploads/2026/04/NIRF_LBSCEK.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure lists Mechanical, ECE, CSE, IT, Civil and EEE as NBA-accredited programmes.",
+      "note": "Current award expiry and renewal were not verified. The statement is not extended to Computer Science and Business Systems or CSE AI and Data Science.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 regular B.Tech schedule distinguishes annual tuition from first-admission payments.",
+      "note": "Published director-account totals mix annual and one-time items; they are not recurring tuition. Additional one-time funds total Rs. 17,680. Hostel and mess are separate. Category eligibility, government revisions and any CEE payment adjustment need confirmation.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Category",
+        "Tuition per year",
+        "Published director-account total"
+      ],
+      "rows": [
+        [
+          "Merit / full fee",
+          "Rs. 82,700",
+          "Rs. 1,02,220"
+        ],
+        [
+          "Merit / lower fee",
+          "Rs. 49,650",
+          "Rs. 69,170"
+        ],
+        [
+          "SC/ST/OEC/OBC(H)",
+          "Nil",
+          "Rs. 5,450"
+        ],
+        [
+          "Tuition fee waiver",
+          "Nil",
+          "Rs. 19,520"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "252",
+          "135",
+          "Rs. 4,50,000",
+          "2"
+        ],
+        [
+          "2023-24",
+          "262",
+          "107",
+          "Rs. 4,50,000",
+          "3"
+        ],
+        [
+          "2024-25",
+          "190",
+          "93",
+          "Rs. 4,50,000",
+          "0"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the college-published evidence.",
+      "note": "Historical student outcomes, employer visits and alumni destinations do not guarantee future recruitment. Training partners are not automatically hiring employers.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "TCS",
+          "2022-23 UG-PG employer table; not B.Tech-only counts"
+        ],
+        [
+          "Cognizant",
+          "2022-23 UG-PG employer table; not B.Tech-only counts"
+        ],
+        [
+          "EY",
+          "2022-23 UG-PG employer table; not B.Tech-only counts"
+        ],
+        [
+          "Acabes",
+          "2022-23 UG-PG employer table; not B.Tech-only counts"
+        ],
+        [
+          "ULTS",
+          "2022-23 UG-PG employer table; not B.Tech-only counts"
+        ],
+        [
+          "Gadgeon",
+          "2022-23 UG-PG employer table; not B.Tech-only counts"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-lbt",
+    "website": "https://lbt.ac.in/",
+    "address": "Poojappura, Thiruvananthapuram, Kerala 695012",
+    "overview": "LBS Institute of Technology for Women is a government engineering institution at Poojappura. The 2026-27 AICTE approval identifies its women-focused engineering programmes and KTU affiliation.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Computer Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Information Technology",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "approval",
+    "programmeNote": "The full approval includes six B.Tech programmes, with AI and Data Science marked as new for 2026-27. Base seats are not vacancies; postgraduate and diploma programmes are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://lbt.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE approval corrigendum 2026-27",
+        "url": "https://sdc.lbt.ac.in/webdesk2026/academic/eoa_report_aicte_2026-27_corrigendum.pdf",
+        "period": "9 April 2026; printed 10 April 2026",
+        "publisher": "College published",
+        "locator": "Pages 1-2; UG tables visually checked",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "KEAM B.Tech fee schedule 2026-27",
+        "url": "https://sdc.lbt.ac.in/webdesk2026/admission/btech_keam_fee_structure_2026.pdf",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": "Page 1; account and other funds",
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "NBA award and supporting reports",
+        "url": "https://sdc.lbt.ac.in/web_folder1/nba_reports/accreditation-status-26-32-2013-dt-26-06-2023.pdf",
+        "period": "26 June 2023; validity ended 30 June 2026",
+        "publisher": "College published",
+        "locator": "Page 1; four-programme award",
+        "access": "document"
+      },
+      {
+        "id": "award",
+        "title": "Accreditation and current assessment documents",
+        "url": "https://lbt.ac.in/nba_accreditation_process",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://sdc.lbt.ac.in/nirf/nirf2026_datasheet_engineering_lbsitw_20260216.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The reviewed NBA award covers Civil, CSE, ECE and IT through 30 June 2026; that period has ended.",
+      "note": "The 2026 DCP assessment reports do not by themselves establish renewed accreditation. A newer award and accreditation for Electronics and Computer Engineering or the new AI and Data Science programme were not verified.",
+      "sources": [
+        "nba",
+        "award"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 regular B.Tech schedule distinguishes annual tuition from first-admission payments.",
+      "note": "Published director-account totals mix annual and one-time items; they are not recurring tuition. Additional one-time funds total Rs. 17,890. Hostel and mess are separate. Category eligibility, government revisions and any CEE payment adjustment need confirmation.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Category",
+        "Tuition per year",
+        "Published director-account total"
+      ],
+      "rows": [
+        [
+          "Merit / full fee",
+          "Rs. 82,700",
+          "Rs. 1,02,220"
+        ],
+        [
+          "Merit / lower fee",
+          "Rs. 49,650",
+          "Rs. 69,170"
+        ],
+        [
+          "SC/ST/OEC/OBC(H)",
+          "Nil",
+          "Rs. 5,450"
+        ],
+        [
+          "Tuition fee waiver",
+          "Nil",
+          "Rs. 19,520"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "254",
+          "181",
+          "Rs. 4,00,000",
+          "8"
+        ],
+        [
+          "2023-24",
+          "235",
+          "174",
+          "Rs. 4,00,000",
+          "15"
+        ],
+        [
+          "2024-25",
+          "283",
+          "149",
+          "Rs. 5,00,000",
+          "8"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated verified named-employer roster in the reviewed documents was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "award"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-lmc",
+    "website": "https://lmcst.ac.in/",
+    "address": "Lourdes Hills, Kuttichal, Thiruvananthapuram, Kerala",
+    "overview": "Lourdes Matha College of Science and Technology publishes undergraduate engineering and separate postgraduate programmes from its Kuttichal campus.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The current programme page lists six B.Tech courses and EEE 30. The admission procedure page instead says EEE 60 and refers to 2025 rules; the discrepancy is flagged rather than treated as extra seats.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://lmcst.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Programmes and seats",
+        "url": "https://lmcst.ac.in/academics/courses-offered/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admission procedure and fees",
+        "url": "https://lmcst.ac.in/b-tech-admission-procedure/",
+        "period": "Contains KEAM 2025 references",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025-26",
+        "url": "https://lmcst.ac.in/wp-content/uploads/2026/03/Mandatory-24-25KU-converted-1.pdf",
+        "period": "Internally 2025-26; uploaded March 2026",
+        "publisher": "College published",
+        "locator": "Printed page 19; B.Tech fees",
+        "access": "document"
+      },
+      {
+        "id": "naac",
+        "title": "NAAC certificate",
+        "url": "https://lmcst.ac.in/wp-content/uploads/2023/05/image.png",
+        "period": "11 October 2022; valid through 10 October 2027",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Placement summary 2026",
+        "url": "https://lmcst.ac.in/wp-content/uploads/2026/06/2026-PLACEMENT-SUMMARY.pdf",
+        "period": "2026; mixed UG and PG student entries",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The published NAAC certificate awards B+ with CGPA 2.52, valid through 10 October 2027.",
+      "note": "This is institutional NAAC accreditation. The disclosure repeats B+ in department fields; those fields are not programme-specific NBA awards.",
+      "sources": [
+        "naac",
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025-26 disclosure quotes B.Tech tuition Rs. 50,250 per semester.",
+      "note": "This is a published historical admission-year schedule, not a verified 2026-27 quotation. It also lists annual value-added/special facilities Rs. 10,000, refundable deposit Rs. 10,000 and one-time admission/university items; university examinations and hostel are additional. The admission page is incomplete compared with the disclosure.",
+      "sources": [
+        "disclosure",
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The 2026 placement summary lists student and organization entries across engineering, MBA and MCA.",
+      "note": "Repeated students, multiple organizations and training-provider entries mean the serial numbers are not unique B.Tech hires. No deduplicated cohort employment rate or median salary is inferred.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the college-published evidence.",
+      "note": "Historical student outcomes, employer visits and alumni destinations do not guarantee future recruitment. Training partners are not automatically hiring employers.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "Ashok Leyland",
+          "Selected engineering-branch entries in mixed 2026 summary; college-published"
+        ],
+        [
+          "Sutherland",
+          "Selected engineering-branch entries in mixed 2026 summary; college-published"
+        ],
+        [
+          "Esteamx",
+          "Selected engineering-branch entries in mixed 2026 summary; college-published"
+        ],
+        [
+          "Universal",
+          "Selected engineering-branch entries in mixed 2026 summary; college-published"
+        ],
+        [
+          "Magnus",
+          "Selected engineering-branch entries in mixed 2026 summary; college-published"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mea",
+    "website": "https://www.meaec.edu.in/",
+    "address": "Vengoor P.O., Pattikkad Via, Perinthalmanna, Malappuram, Kerala 679325",
+    "overview": "MEA Engineering College is a private engineering institution established in 2002. The 2026-27 AICTE approval identifies KTU as its affiliating body.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Computer Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Information Technology",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "approval",
+    "programmeNote": "Nine UG engineering programmes appear in the 2026-27 approval, with ECE marked as newly approved. BCA and MCA are separate; approved seats do not indicate remaining vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://www.meaec.edu.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE approval 2026-27",
+        "url": "https://www.meaec.edu.in/uploads/3000_EOA_Report_2026-2027.pdf",
+        "period": "10 April 2026; printed 15 May 2026",
+        "publisher": "College published",
+        "locator": "Pages 1-2; engineering UG programmes",
+        "access": "document"
+      },
+      {
+        "id": "naac",
+        "title": "Second-cycle NAAC certificate",
+        "url": "https://www.meaec.edu.in/uploads/NAAC_0001_NAAC_merged.pdf",
+        "period": "14 March 2024; valid through 13 March 2029",
+        "publisher": "College published",
+        "locator": "Page 1; certificate",
+        "access": "document"
+      },
+      {
+        "id": "award",
+        "title": "Programme accreditation history",
+        "url": "https://www.meaec.edu.in/acc-iqac.php",
+        "period": "CSE, Mechanical and Civil periods listed through 2023-2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "College admission information",
+        "url": "https://www.meaec.edu.in/admission.php",
+        "period": "Undated rules; application fee separate from tuition",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Placement details index",
+        "url": "https://www.meaec.edu.in/pdetail.php",
+        "period": "Batch lists through 2020-2024",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "cgpu",
+        "title": "Career guidance and placement unit",
+        "url": "https://www.meaec.edu.in/cgpu.php",
+        "period": "Undated historical employer and company-visit narrative",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The second-cycle NAAC certificate awards B+ with CGPA 2.64, valid through 13 March 2029.",
+      "note": "The official accreditation page lists Civil, CSE and Mechanical NBA periods as 2023-2026; a renewed award was not verified. The NAAC grade is not extended into a blanket NBA claim.",
+      "sources": [
+        "naac",
+        "award"
+      ]
+    },
+    "fees": {
+      "summary": "A current current branch-specific B.Tech tuition and full admission payable schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The placement index links batch lists through 2020-2024, and the CGPU describes training and employer visits.",
+      "note": "Claims of support for all eligible students are not whole-cohort employment rates. Employment and higher studies must be separated; no current deduplicated cohort total or median salary was verified.",
+      "sources": [
+        "placement",
+        "cgpu"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the college-published evidence.",
+      "note": "Historical student outcomes, employer visits and alumni destinations do not guarantee future recruitment. Training partners are not automatically hiring employers.",
+      "sources": [
+        "cgpu"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "IBM",
+          "Undated historical student-employer and company-visit narrative"
+        ],
+        [
+          "Infosys",
+          "Undated historical student-employer and company-visit narrative"
+        ],
+        [
+          "Larsen & Toubro",
+          "Undated historical student-employer and company-visit narrative"
+        ],
+        [
+          "Wipro",
+          "Undated historical student-employer and company-visit narrative"
+        ],
+        [
+          "TCS",
+          "Undated historical student-employer and company-visit narrative"
+        ],
+        [
+          "Accenture",
+          "Undated historical student-employer and company-visit narrative"
+        ],
+        [
+          "Avalon Technologies",
+          "Undated historical student-employer and company-visit narrative"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  }
+]

@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';import {randomUUID} from 'node:crypto';import {execFileSync} from 'node:child_process';import {Pool} from 'pg';import nextEnv from '@next/env';
+nextEnv.loadEnvConfig(process.cwd());const branch=process.argv[2];if(!branch?.startsWith('verify-community-'))throw Error('Use an isolated verification branch.');
+const out=execFileSync(process.execPath,[`${process.env.APPDATA}/npm/node_modules/neon/dist/index.js`,'connection-string',branch,'--no-analytics'],{encoding:'utf8',stdio:['ignore','pipe','pipe']});const pool=new Pool({connectionString:out.match(/postgres(?:ql)?:\/\/[^\s]+/)[0].replace('sslmode=require','sslmode=verify-full'),max:1}),db=await pool.connect();
+async function scoped(id,sql,args=[]){await db.query("SELECT set_config('cr.account_id',$1,true)",[id??'']);await db.query(`SET LOCAL ROLE ${id?'authenticated':'anon'}`);const result=await db.query(sql,args);await db.query('RESET ROLE');return result;}
+async function denied(id,sql,args=[]){await db.query('SAVEPOINT negative');let failed=false;try{await scoped(id,sql,args);}catch{failed=true;await db.query('ROLLBACK TO SAVEPOINT negative');}await db.query('RELEASE SAVEPOINT negative');assert(failed);}
+const change=(id,op,input)=>scoped(id,'SELECT public.community_admin_change($1,$2)',[op,JSON.stringify(input)]);
+try{
+ await db.query('BEGIN');const ids={};for(const role of ['member','student','faculty','admin']){const id=randomUUID();ids[role]=id;await db.query("INSERT INTO auth.users(id,external_id,email,email_confirmed_at,raw_user_meta_data) VALUES($1,$2,$3,now(),'{}')",[id,`moderation-test-${id}`,`${id}@example.com`]);await db.query('UPDATE public.profiles SET role=$2,college_id=$3 WHERE id=$1',[id,role,['student','faculty'].includes(role)?'geck':null]);}
+ const message=(await scoped(ids.student,"INSERT INTO public.community_messages(space,body) VALUES('intercollege','Temporary private moderation fixture') RETURNING id")).rows[0].id;
+ await denied(ids.member,"SELECT public.community_report('message',$1,'privacy','Cannot read this private space')",[message]);
+ const report=(await scoped(ids.faculty,"SELECT public.community_report('message',$1,'privacy','Temporary report context') AS id",[message])).rows[0].id;
+ assert.equal((await scoped(ids.faculty,"SELECT public.community_report('message',$1,'privacy','Duplicate') AS id",[message])).rows[0].id,report);
+ await denied(ids.faculty,'SELECT * FROM public.community_reports');await denied(ids.faculty,'SELECT public.community_moderation_inbox()');
+ const inbox=(await scoped(ids.admin,'SELECT public.community_moderation_inbox() AS data')).rows[0].data;assert(inbox.reports.some(row=>row.id===report&&row.evidence.body.includes('Temporary private')));assert(!Object.hasOwn(inbox.reports.find(row=>row.id===report),'reporter_id'));
+ await denied(ids.faculty,"SELECT public.community_decide_report($1,'hide','Not allowed to decide')",[report]);
+ await scoped(ids.admin,"SELECT public.community_decide_report($1,'hide','Hide temporary fixture for verification')",[report]);
+ assert.equal((await scoped(ids.student,'SELECT * FROM public.community_messages WHERE id=$1',[message])).rowCount,0);
+ const decision=(await scoped(ids.student,'SELECT id FROM public.community_decisions WHERE report_id=$1',[report])).rows[0].id;
+ await denied(ids.member,"SELECT public.community_appeal($1,'Cannot appeal another account decision')",[decision]);
+ await scoped(ids.student,"SELECT public.community_appeal($1,'Please review the context of this temporary fixture.')",[decision]);
+ const appeal=(await scoped(ids.student,'SELECT id FROM public.community_appeals WHERE decision_id=$1',[decision])).rows[0].id;
+ await scoped(ids.admin,"SELECT public.community_resolve_appeal($1,true,'Overturn this temporary test decision')",[appeal]);assert.equal((await scoped(ids.student,'SELECT * FROM public.community_messages WHERE id=$1',[message])).rowCount,1);
+ await scoped(ids.admin,"SELECT public.community_decide_report($1,'mute','Timed mute verification fixture')",[report]);assert(!(await scoped(ids.student,'SELECT public.community_active(true) AS allowed')).rows[0].allowed);assert((await scoped(ids.student,'SELECT public.community_active(false) AS allowed')).rows[0].allowed);
+ const oldHide=(await scoped(ids.admin,"SELECT public.community_decide_report($1,'hide','First hide for stale appeal protection')",[report]));
+ const oldId=(await db.query('SELECT moderation_decision_id AS id FROM public.community_messages WHERE id=$1',[message])).rows[0].id;
+ await scoped(ids.student,"SELECT public.community_appeal($1,'Appeal an older hide before a newer independent decision')",[oldId]);const oldAppeal=(await scoped(ids.student,'SELECT id FROM public.community_appeals WHERE decision_id=$1',[oldId])).rows[0].id;
+ await scoped(ids.admin,"SELECT public.community_decide_report($1,'hide','New independent hide must stay in place')",[report]);await scoped(ids.admin,"SELECT public.community_resolve_appeal($1,true,'Overturn only the older hide decision')",[oldAppeal]);assert.equal((await scoped(ids.faculty,'SELECT * FROM public.community_messages WHERE id=$1',[message])).rowCount,0);
+ await db.query("UPDATE public.community_reports SET evidence_expires_at=now()-interval '1 day' WHERE id=$1",[report]);await scoped(ids.admin,'SELECT public.community_moderation_inbox()');assert.equal((await db.query('SELECT evidence FROM public.community_reports WHERE id=$1',[report])).rows[0].evidence,null);
+ await scoped(ids.member,"INSERT INTO public.community_suggestions(body) VALUES('Temporary suggestion workflow fixture')");const suggestion=(await db.query('SELECT id FROM public.community_suggestions WHERE author_id=$1',[ids.member])).rows[0].id;await scoped(ids.faculty,'SELECT public.set_suggestion_vote($1,1)',[suggestion]);
+ await denied(ids.member,"SELECT public.community_suggestion_status($1,'shipped','Not an admin')",[suggestion]);await denied(ids.admin,"SELECT public.community_suggestion_status($1,'declined','')",[suggestion]);await scoped(ids.admin,"SELECT public.community_suggestion_status($1,'planned','We are investigating this improvement.')",[suggestion]);
+ const idea=(await scoped(ids.member,'SELECT * FROM public.ranked_suggestions()')).rows.find(row=>row.id===suggestion);assert.equal(idea.status,'planned');assert.equal(Number(idea.upvotes),1);assert.equal(Number(idea.score),1);
+ console.log('PASS production moderation: private-target report denial; deduplication; private queue; admin-only decisions; hidden originals; owned appeals; restoration; stale-appeal protection; timed mute; evidence expiry; suggestion status authorization and preserved votes. Fixtures rolled back.');
+}finally{await db.query('ROLLBACK');db.release();await pool.end();}

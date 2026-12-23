@@ -1,0 +1,1354 @@
+[
+  {
+    "id": "cee-cek",
+    "website": "https://cekottarakkara.ihrd.ac.in/",
+    "address": "ETC P.O., Kottarakkara, Kollam, Kerala 691531",
+    "overview": "Established in 2004 under IHRD, Government of Kerala. The indexed official homepage publishes AICTE approval and KTU affiliation.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The official homepage lists two four-year B.Tech branches. BCA and BBA are separate degrees. Full-page retrieval returned 403, so programme information is attributed to the indexed official source.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Indexed official college overview",
+        "url": "https://cekottarakkara.ihrd.ac.in/",
+        "period": "2026 announcements; live retrieval returned 403",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE extension of approval",
+        "url": "https://cekottarakkara.ihrd.ac.in/uploads/eoa.pdf",
+        "period": "2026-27 indexed approval; live retrieval returned 403",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "notices",
+        "title": "Indexed admission fee notices",
+        "url": "https://cekottarakkara.ihrd.ac.in/?page_id=2474",
+        "period": "July 2026 fee notices; underlying amounts not retrieved",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      }
+    ],
+    "accreditation": {
+      "summary": "The indexed AICTE approval covers the 2026-27 academic year.",
+      "note": "A current NBA award or NAAC grade and validity was not verified. AICTE approval is not programme accreditation.",
+      "sources": [
+        "approval"
+      ]
+    },
+    "fees": {
+      "summary": "The official site lists 2026-27 allotment fee notices, but their complete amounts were not retrieved.",
+      "note": "No fee estimate is substituted for the unavailable schedule. Confirm tuition, quota, deposits and additional charges with the college before payment.",
+      "sources": [
+        "notices"
+      ]
+    },
+    "placements": {
+      "summary": "The indexed official site links a placement cell, but a current cohort outcome report was not verified.",
+      "note": "No placement percentage, number of employed graduates or median salary is inferred from the presence of a placement-cell link.",
+      "sources": [
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "A named, dated employer roster was not verified from the accessible official sources.",
+      "note": "Industry activities, training partnerships and participation in another college's drive do not by themselves establish hiring outcomes.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-tly",
+    "website": "https://cethalassery.ac.in/",
+    "address": "Eranholi P.O., Thalassery, Kannur, Kerala 670107",
+    "overview": "Established by Government of Kerala in 2000 under CAPE. The official site publishes KTU affiliation and AICTE approval.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Computer Science",
+        "intake": 60
+      },
+      {
+        "name": "Information Technology",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The admission page lists seven branches, beyond the older directory snapshot. Its Electronics and Computer Science NRI count differs between tables (0 versus 3); verify the current approved matrix. Published intakes are not vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college overview",
+        "url": "https://cethalassery.ac.in/index-new.php",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech courses and fee table",
+        "url": "https://cethalassery.ac.in/admission-B.Tech.php",
+        "period": "Page includes NRI 2026-27; some text references KEAM 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "Programme accreditation periods",
+        "url": "https://cethalassery.ac.in/accreditation.php",
+        "period": "Published validity ends 30 June 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026",
+        "url": "https://cethalassery.ac.in/files/Mandatory-Disclosure-2026.pdf",
+        "period": "2026-labelled disclosure; mixed historical department data",
+        "publisher": "College published",
+        "locator": "Page 4; accreditation status",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Official-linked placement site",
+        "url": "https://placement.cethalassery.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The NBA page and 2026 disclosure list Mechanical and EEE accreditation only through 30 June 2025.",
+      "note": "Those published periods have ended. Renewal was not verified, and accreditation is not extended to all seven branches. The disclosure states NAAC Not Accredited.",
+      "sources": [
+        "nba",
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The admission page gives tuition, totals and balances after CEE payment separately.",
+      "note": "The page mixes 2025 eligibility references and 2026-27 NRI information; confirm the applicable admission year and category in writing. Totals include one-time charges and deposits, not just tuition. Hostel and transport are separate.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "Displayed category",
+        "Tuition shown",
+        "Total before CEE deduction",
+        "Balance after listed CEE payment"
+      ],
+      "rows": [
+        [
+          "Merit regulated",
+          "Rs. 60,000",
+          "Rs. 82,975",
+          "Rs. 72,975"
+        ],
+        [
+          "Merit full fee",
+          "Rs. 80,000",
+          "Rs. 1,02,975",
+          "Rs. 92,975"
+        ],
+        [
+          "Co-operative staff",
+          "Rs. 65,000",
+          "Rs. 87,975",
+          "Rs. 77,975"
+        ],
+        [
+          "NRI",
+          "Rs. 1,25,000 per year",
+          "Rs. 1,47,975",
+          "Confirm with college"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The official placement link opens a Google Sites page whose embedded outcome content was not readable in this pass.",
+      "note": "The disclosure retains mixed-year departmental fields with missing placement counts. No current whole-cohort placement rate or median salary is inferred.",
+      "sources": [
+        "placement",
+        "disclosure"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current, dated employer roster was not verified from the readable official placement content.",
+      "note": "Unavailable embedded material and unscoped company logos are not used as evidence of current hiring.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-ekc",
+    "website": "https://ekctc.edu.in/",
+    "address": "Cherukulam, Elankur P.O., Manjeri, Malappuram, Kerala 676122",
+    "overview": "Eranad Knowledge City Technical Campus is a self-financing institution at Cherukulam, Manjeri. The college publishes KTU affiliation and AICTE approval.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Safety and Fire Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "Six engineering programmes are advertised in the current official navigation. The directory snapshot lists seven; a complete current sanctioned-intake matrix was not verified, so no seat counts or additional branch are inferred.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official overview and programme links",
+        "url": "https://ekctc.edu.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Admissions and address",
+        "url": "https://ekctc.edu.in/admission/",
+        "period": "Admission 2026; abstract seat information",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "certificate",
+        "title": "Published NAAC certificate",
+        "url": "https://ekctc.edu.in/wp-content/uploads/2023/01/certificate.png",
+        "period": "26 October 2022 to 25 October 2027",
+        "publisher": "College published",
+        "locator": "Certificate image; B+ and CGPA 2.64",
+        "access": "document"
+      },
+      {
+        "id": "aqar",
+        "title": "Annual quality assurance report",
+        "url": "https://ekctc.edu.in/wp-content/uploads/2024/03/32455.pdf",
+        "period": "2022-23 AQAR; generated February 2024",
+        "publisher": "College published",
+        "locator": "Page 2; accreditation table",
+        "access": "document"
+      },
+      {
+        "id": "conflict",
+        "title": "Conflicting letterhead grade",
+        "url": "https://ekctc.edu.in/wp-content/uploads/2024/01/5.3.2.pdf",
+        "period": "Includes 30 October 2022 committee document",
+        "publisher": "College published",
+        "locator": "A+ letterhead claim conflicts with certificate",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement support and employer narrative",
+        "url": "https://ekctc.edu.in/placements/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The NAAC certificate and AQAR agree on B+, CGPA 2.64, valid through 25 October 2027.",
+      "note": "A separate college document uses an A+ letterhead label; that conflicts with the actual certificate and is not adopted. A programme-specific NBA award was not verified.",
+      "sources": [
+        "certificate",
+        "aqar",
+        "conflict"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026 admission page does not provide a verified complete fee quotation in its accessible text.",
+      "note": "Scholarship descriptions do not establish tuition or guaranteed eligibility. Confirm branch, quota, yearly charges, one-time fees, deposits and hostel costs directly.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The CGPU page describes employability training and names organizations associated with past student outcomes.",
+      "note": "The claim of ensuring placement for all eligible students has no verified cohort denominator or reporting period. It is not presented as a 100% employment rate; no current median salary was verified.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations explicitly named by the college.",
+      "note": "Historical college-reported records do not guarantee future recruitment. Multiple offers, off-campus outcomes and training-service entries are not equivalent to unique campus hires.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "IBM",
+          "Undated college placement narrative"
+        ],
+        [
+          "Infosys",
+          "Undated college placement narrative"
+        ],
+        [
+          "Larsen & Toubro",
+          "Undated college placement narrative"
+        ],
+        [
+          "Wipro",
+          "Undated college placement narrative"
+        ],
+        [
+          "TCS",
+          "Undated college placement narrative"
+        ],
+        [
+          "HCL",
+          "Undated college placement narrative"
+        ],
+        [
+          "Accenture",
+          "Undated college placement narrative"
+        ],
+        [
+          "IBS",
+          "Undated college placement narrative"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "fisat",
+    "website": "https://fisat.ac.in/",
+    "address": "Hormis Nagar, Mookkannoor P.O., Angamaly, Ernakulam, Kerala 683577",
+    "overview": "FISAT is an autonomous institution publishing AICTE approval and KTU affiliation. Its mandatory disclosure was updated on 1 July 2026 and records 2026-27 approval.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Computer Science and Design",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Instrumentation Engineering"
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 120
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "Seven B.Tech branches are listed. EIE intake differs within the July disclosure (60 versus 30); the admission page also shows an inconsistent EEE total. These two intakes are omitted pending confirmation.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official FISAT website",
+        "url": "https://fisat.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026",
+        "url": "https://fisat.ac.in/wp-content/uploads/2026/07/Mandatory-Disclosure-2026.pdf",
+        "period": "Updated 1 July 2026",
+        "publisher": "College published",
+        "locator": "Pages 4, 6-7; programmes, fees and intake conflicts",
+        "access": "document"
+      },
+      {
+        "id": "admission",
+        "title": "Admission page with 2026 fee table",
+        "url": "https://fisat.ac.in/b-tech-admission-2027/",
+        "period": "Page advertises 2027; fee table explicitly Admission Year 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "naac",
+        "title": "NAAC second-cycle announcement",
+        "url": "https://fisat.ac.in/news/reaccredited-by-the-naac-with-an-a-grade-in-the-2nd-cycle-with-a-score-of-3-45-cgpa/",
+        "period": "14 March 2023 announcement",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "Engineering NIRF submission",
+        "url": "https://fisat.ac.in/wp-content/uploads/2022/06/NIRF-ENGINEERING.pdf",
+        "period": "Internally NIRF 2026 despite 2022 URL",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes (landscape scan)",
+        "access": "document"
+      },
+      {
+        "id": "companies",
+        "title": "Companies visited 2026",
+        "url": "https://fisat.ac.in/wp-content/uploads/2026/05/List-of-Companies-2026.xlsx",
+        "period": "2026 company list; linked on placements page",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The July 2026 disclosure marks CSE, ECE, EEE, EIE, Mechanical and Civil NBA accredited; Computer Science and Design is Not Accredited.",
+      "note": "The March 2023 announcement reports NAAC A+, CGPA 3.45, second cycle. Exact current award expiry dates were not verified. A broad all-programmes news headline is not extended to CSD.",
+      "sources": [
+        "disclosure",
+        "naac"
+      ]
+    },
+    "fees": {
+      "summary": "The admission page explicitly labels these amounts Admission Year 2026, although its URL and eligibility headings advertise 2027.",
+      "note": "Totals include tuition, special fees, NSDC, other fees and deposits. The table does not itself establish a four-year total or the frequency of every component. Fees are subject to government orders; hostel is separate.",
+      "sources": [
+        "admission",
+        "disclosure"
+      ],
+      "columns": [
+        "Admission 2026 category",
+        "Tuition component shown",
+        "Total amount shown"
+      ],
+      "rows": [
+        [
+          "NRI",
+          "Rs. 2,11,065",
+          "Rs. 2,80,986"
+        ],
+        [
+          "Management",
+          "Rs. 1,39,302",
+          "Rs. 2,09,223"
+        ],
+        [
+          "SM / EWSS",
+          "Rs. 70,355",
+          "Rs. 1,39,776"
+        ],
+        [
+          "SM LIG",
+          "Rs. 70,355",
+          "Rs. 1,04,600"
+        ],
+        [
+          "TFW",
+          "Rs. 0",
+          "Rs. 69,421"
+        ],
+        [
+          "SC / ST / OEC",
+          "Rs. 0",
+          "Rs. 25,045"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF submission reports UG four-year outcomes by graduating academic year.",
+      "note": "These are institution-submitted figures, not an independent audit or a NIRF rank. Median pay refers only to placed graduates; higher-study selections remain separate from employment.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "404",
+          "317",
+          "Rs. 4,00,000",
+          "8"
+        ],
+        [
+          "2023-24",
+          "306",
+          "208",
+          "Rs. 4,00,000",
+          "40"
+        ],
+        [
+          "2024-25",
+          "413",
+          "339",
+          "Rs. 4,00,000",
+          "15"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations explicitly named by the college.",
+      "note": "Historical college-reported records do not guarantee future recruitment. Multiple offers, off-campus outcomes and training-service entries are not equivalent to unique campus hires.",
+      "sources": [
+        "companies"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "TCS",
+          "2026 visited-company list"
+        ],
+        [
+          "UST",
+          "2026 visited-company list"
+        ],
+        [
+          "Infosys",
+          "2026 visited-company list"
+        ],
+        [
+          "Brakes India",
+          "2026 visited-company list"
+        ],
+        [
+          "Forbes Marshall",
+          "2026 visited-company list"
+        ],
+        [
+          "Experion",
+          "2026 visited-company list"
+        ],
+        [
+          "Mitsogo",
+          "2026 visited-company list"
+        ],
+        [
+          "Federal Bank",
+          "2026 visited-company list"
+        ],
+        [
+          "IBM Consulting",
+          "2026 visited-company list"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-knr",
+    "website": "https://gcek.ac.in/",
+    "address": "Mangattuparamba, Parassinikadavu P.O., Kannur, Kerala 670563",
+    "overview": "Government College of Engineering Kannur was established in 1986. Its official published programme content lists KTU-affiliated undergraduate engineering degrees.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The official UG page lists five branches. Current branch-specific sanctioned intakes were not verified, so older aggregate admission figures are not divided into assumed capacities.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college overview",
+        "url": "https://gcek.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Published UG programmes",
+        "url": "https://gcek.ac.in/ug-programs",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "Published accreditation status",
+        "url": "https://gcek.ac.in/accreditation-status.php",
+        "period": "Listed period 2023-2026; indexed and published site content",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "Published fee rules",
+        "url": "https://gcek.ac.in/fee.php",
+        "period": "Undated table; no confirmed 2026-27 quotation",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "Engineering NIRF submission",
+        "url": "https://etlab-internal.s3.ap-south-1.amazonaws.com/websites/gcek/pdfs/Government%20College%20of%20Engineering%20Kannur20260402-.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The published accreditation page lists all five UG branches for 2023-2026.",
+      "note": "Exact award end dates and a later renewal were not verified. A year range alone is not treated as proof of validity on the date of application.",
+      "sources": [
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The published fee page contains an undated Rs. 3,000 tuition entry and older fee rules.",
+      "note": "No confirmed 2026-27 schedule or payment frequency for that table was established. It is not presented as a current annual quotation or total attendance cost; obtain the latest college notice.",
+      "sources": [
+        "fees"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF submission reports UG four-year outcomes by graduating academic year.",
+      "note": "These are institution-submitted figures, not an independent audit or a NIRF rank. Median pay refers only to placed graduates; higher-study selections remain separate from employment.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "291",
+          "176",
+          "Rs. 4,00,000",
+          "6"
+        ],
+        [
+          "2023-24",
+          "317",
+          "113",
+          "Rs. 4,50,000",
+          "22"
+        ],
+        [
+          "2024-25",
+          "319",
+          "110",
+          "Rs. 4,00,000",
+          "9"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current named and dated recruiter roster was not verified from the reviewed sources.",
+      "note": "The NIRF outcome counts do not identify employers. No organization is inferred from counts or alumni affiliation.",
+      "sources": [
+        "nirf"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "barton",
+    "website": "https://www.gecbh.ac.in/",
+    "address": "Barton Hill, Thiruvananthapuram, Kerala 695035",
+    "overview": "Government Engineering College Barton Hill is a Kerala government institution established in 1999. Its 2026-27 disclosure publishes five regular B.Tech branches filled through CEE allotment.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Information Technology",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The disclosure gives five branches with 60 regular seats each. Spot-admission vacancy lists are historical snapshots and are not treated as current availability.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.gecbh.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026-27",
+        "url": "https://www.gecbh.ac.in/uploads/college/MandatoryDisclosure2026_27_1610.pdf",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": "Pages 9-10, 18; UG programmes and intake",
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "NBA accreditation status",
+        "url": "https://www.gecbh.ac.in/nba.php",
+        "period": "Four branches through December 2028; IT through June 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "letter",
+        "title": "NBA award letter",
+        "url": "https://www.gecbh.ac.in/uploads/college/Accreditation2028.pdf",
+        "period": "2 January 2026; renewal through 31 December 2028",
+        "publisher": "College published",
+        "locator": "Page 1; EEE, ECE, Mechanical and Civil",
+        "access": "document"
+      },
+      {
+        "id": "admission",
+        "title": "Spot-admission payment notice",
+        "url": "https://www.gecbh.ac.in/admission-schedule.php",
+        "period": "9 September 2026 spot admission notice",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "Published engineering NIRF submission",
+        "url": "https://www.gecbh.ac.in/uploads/NIRF%20_GECBH_2023-24.pdf",
+        "period": "Internally NIRF 2025; outcomes through 2023-24",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      },
+      {
+        "id": "records",
+        "title": "Placement details 2025-26",
+        "url": "https://www.gecbh.ac.in/uploads/4148_PLACED_STUDENT_DETAILS_2022-26_BATCH_Website.pdf",
+        "period": "2025-26 / 2022-2026 batch",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The January 2026 NBA letter covers EEE, ECE, Mechanical and Civil through 31 December 2028.",
+      "note": "The separate IT listing ends 30 June 2026; a renewal was not verified. The generic Yes labels in the disclosure do not override programme-specific validity dates.",
+      "sources": [
+        "letter",
+        "nba",
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The September 2026 spot notice asks candidates to pay Rs. 9,650, labelled Full Tuition fees, plus around Rs. 17,000 in other funds.",
+      "note": "These are the notice's labels and approximate admission instructions, not a verified annual-tuition breakdown or total course cost. PTA, bus, software and development-fund charges are mentioned separately; request the final category-specific invoice.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF submission reports UG four-year outcomes by graduating academic year.",
+      "note": "These are institution-submitted figures, not an independent audit or a NIRF rank. Median pay refers only to placed graduates; higher-study selections remain separate from employment.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2021-22",
+          "297",
+          "182",
+          "Rs. 4,85,000",
+          "37"
+        ],
+        [
+          "2022-23",
+          "298",
+          "124",
+          "Rs. 5,24,000",
+          "22"
+        ],
+        [
+          "2023-24",
+          "283",
+          "131",
+          "Rs. 4,50,000",
+          "24"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations explicitly named by the college.",
+      "note": "Historical college-reported records do not guarantee future recruitment. Multiple offers, off-campus outcomes and training-service entries are not equivalent to unique campus hires.",
+      "sources": [
+        "records"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Tismo",
+          "2025-26 named placement records"
+        ],
+        [
+          "Equifax",
+          "2025-26 named placement records"
+        ],
+        [
+          "Geojit",
+          "2025-26 named placement records"
+        ],
+        [
+          "Experion",
+          "2025-26 named placement records"
+        ],
+        [
+          "IBM",
+          "2025-26 named placement records"
+        ],
+        [
+          "CareStack",
+          "2025-26 named placement records"
+        ],
+        [
+          "EY",
+          "2025-26 named placement records"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-idk",
+    "website": "https://www.gecidukki.ac.in/",
+    "address": "Painavu, Idukki, Kerala 685603",
+    "overview": "Government Engineering College Idukki was established in 2000. Its 2026-27 disclosure publishes KTU-affiliated engineering programmes and government-regulated admissions.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Information Technology",
+        "intake": 60
+      },
+      {
+        "name": "Robotics and Artificial Intelligence",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2026-27 disclosure adds Robotics and Artificial Intelligence (30 seats), beyond the five-branch directory snapshot. Listed intake is not current vacancy availability.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.gecidukki.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026-27",
+        "url": "https://www.gecidukki.ac.in/pageimages/HDW32RS4.pdf",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": "Pages 5-6 and 9; programmes and fees",
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "NBA award letter",
+        "url": "https://www.gecidukki.ac.in/pageimages/8V4LQDTP.pdf",
+        "period": "27 June 2023; validity through 30 June 2026",
+        "publisher": "College published",
+        "locator": "Page 1; four UG branches",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "Engineering NIRF submission",
+        "url": "https://www.gecidukki.ac.in/pageimages/F26NWJRD.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Career guidance and placement cell",
+        "url": "https://www.gecidukki.ac.in/placement",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The published NBA letter covers EEE, ECE, IT and Mechanical through 30 June 2026.",
+      "note": "That period has ended; a later renewal was not verified. This letter does not establish accreditation for CSE or the new Robotics and AI branch.",
+      "sources": [
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 disclosure states that B.Tech fees follow government norms but supplies no numerical schedule.",
+      "note": "Government norms alone are not a complete payable quotation. Tuition, special fees, university charges, deposits, hostel and category concessions need the latest admission notice.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF submission reports UG four-year outcomes by graduating academic year.",
+      "note": "These are institution-submitted figures, not an independent audit or a NIRF rank. Median pay refers only to placed graduates; higher-study selections remain separate from employment.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "121",
+          "72",
+          "Rs. 6,00,000",
+          "5"
+        ],
+        [
+          "2023-24",
+          "152",
+          "39",
+          "Rs. 4,50,000",
+          "12"
+        ],
+        [
+          "2024-25",
+          "181",
+          "41",
+          "Rs. 4,00,000",
+          "5"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations explicitly named by the college.",
+      "note": "Historical college-reported records do not guarantee future recruitment. Multiple offers, off-campus outcomes and training-service entries are not equivalent to unique campus hires.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Infosys",
+          "Undated college placement narrative"
+        ],
+        [
+          "TCS",
+          "Undated college placement narrative"
+        ],
+        [
+          "UST",
+          "Undated college placement narrative"
+        ],
+        [
+          "IBS",
+          "Undated college placement narrative"
+        ],
+        [
+          "HCL",
+          "Undated college placement narrative"
+        ],
+        [
+          "Wipro",
+          "Undated college placement narrative"
+        ],
+        [
+          "Tata Elxsi",
+          "Undated college placement narrative"
+        ],
+        [
+          "Larsen & Toubro",
+          "Undated college placement narrative"
+        ],
+        [
+          "Bosch",
+          "Undated college placement narrative"
+        ]
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/fifth-batch/idk.jpg",
+        "title": "Idukki campus archive",
+        "caption": "Government Engineering College Idukki, photographed 16 February 2019.",
+        "description": "Archival campus building photograph; current conditions may differ.",
+        "source": "https://commons.wikimedia.org/wiki/File:Government_Engineering_college,_Idukki.jpg",
+        "credit": "Mujeebcpy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "capturedOn": "16 February 2019"
+      }
+    ],
+    "photoNote": "Licensed archival campus photograph dated 16 February 2019; not a current campus-condition assessment."
+  },
+  {
+    "id": "cee-pkd",
+    "website": "https://gecskp.ac.in/",
+    "address": "Mannampatta P.O., Sreekrishnapuram, Palakkad, Kerala 678633",
+    "overview": "Government Engineering College Palakkad at Sreekrishnapuram was established in 1999. The current disclosure publishes KTU affiliation and government-regulated admissions.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Information Technology",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The disclosure lists six B.Tech branches with 60 approved seats each. The older course page retains an outdated Calicut University reference and supernumerary IT counts; those are not used as current sanctioned capacity.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college overview",
+        "url": "https://gecskp.ac.in/index",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure",
+        "url": "https://gecskp.ac.in/pdf/AICTE_Mandatory_Disclosure_GECPKD.pdf",
+        "period": "Last approval dated 2 January 2026 for 2025-26",
+        "publisher": "College published",
+        "locator": "Pages 7, 9, 11, 13, 15, 17; UG branches",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "Annual B.Tech fee certificate",
+        "url": "https://gecskp.ac.in/pdf/Fee_Structue%202025-26.pdf",
+        "period": "2025-26; issued for scholarship applications",
+        "publisher": "College published",
+        "locator": "Single-page year-wise fee table",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "Engineering NIRF submission",
+        "url": "https://gecskp.ac.in/pdf/nirf/nirf_2026.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      },
+      {
+        "id": "records",
+        "title": "Placement statistics 2025-26",
+        "url": "https://gecskp.ac.in/pdf/placement/Placement%202026%20new.pdf",
+        "period": "2025-26; UG and PG columns",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure lists CSE accreditation for academic years 2025-26 through 2027-28.",
+      "note": "Mechanical retains an older 2019-20 to 2021-22 period; EEE, ECE, IT and Civil are marked not accredited. Exact award-register confirmation and later renewals were not verified. Programme scope and periods are kept separate.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025-26 scholarship certificate gives annual tuition of Rs. 6,300 and year-wise listed charges.",
+      "note": "This is a historical scholarship-purpose certificate, not a complete current admission invoice. Its listed four-year total is Rs. 56,470; hostel, transport, deposits and other funds may be additional.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Course year / 2025-26 schedule",
+        "Listed total"
+      ],
+      "rows": [
+        [
+          "First year",
+          "Rs. 15,180"
+        ],
+        [
+          "Second year",
+          "Rs. 14,165"
+        ],
+        [
+          "Third year",
+          "Rs. 14,340"
+        ],
+        [
+          "Fourth year",
+          "Rs. 12,785"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF submission reports UG four-year outcomes by graduating academic year.",
+      "note": "These are institution-submitted figures, not an independent audit or a NIRF rank. Median pay refers only to placed graduates; higher-study selections remain separate from employment.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "215",
+          "112",
+          "Rs. 3,74,000",
+          "28"
+        ],
+        [
+          "2023-24",
+          "278",
+          "135",
+          "Rs. 3,37,000",
+          "28"
+        ],
+        [
+          "2024-25",
+          "313",
+          "200",
+          "Rs. 4,25,000",
+          "29"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations explicitly named by the college.",
+      "note": "Historical college-reported records do not guarantee future recruitment. Multiple offers, off-campus outcomes and training-service entries are not equivalent to unique campus hires.",
+      "sources": [
+        "records"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Innovature",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "Experion",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "Infosys",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "Cognizant",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "Forbes Marshall",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "SFO Technologies",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "Ashok Leyland",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "TCS",
+          "2025-26 mixed UG/PG placement table"
+        ],
+        [
+          "Siemens",
+          "2025-26 mixed UG/PG placement table"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  }
+]

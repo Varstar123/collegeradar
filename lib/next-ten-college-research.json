@@ -1,0 +1,1517 @@
+[
+  {
+    "id": "cee-cma",
+    "website": "https://www.carmelcet.in/",
+    "address": "Punnapra P.O., Alappuzha, Kerala",
+    "overview": "Established in 2014-15, Carmel College of Engineering and Technology is managed by St. Joseph's Carmel Educational and Charitable Trust of CMI. The college publishes AICTE approval and KTU affiliation.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The college website and 2025-26 handbook list four B.Tech branches. Seat counts are the published intakes, not current vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College overview and programmes",
+        "url": "https://www.carmelcet.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "address",
+        "title": "College location and overview",
+        "url": "https://carmelcet.ac.in/overview",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "handbook",
+        "title": "Student handbook 2025-26",
+        "url": "https://www.carmelcet.in/uploaded_doc/Students-Handbook-2025-26.pdf",
+        "period": "2025-26",
+        "publisher": "College published",
+        "locator": "Page 6; semester-wise fees",
+        "access": "document"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure",
+        "url": "https://www.carmelcet.in/uploaded_doc/md.pdf",
+        "period": "Includes 2025 admission data",
+        "publisher": "College published",
+        "locator": "Page 11; accreditation",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Published placement records",
+        "url": "https://www.carmelcet.in/departments/career-guidance/placement_records",
+        "period": "2024-25 and earlier cohorts",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure lists Civil and Mechanical NBA accreditation for academic years 2023-24, 2024-25 and 2025-26.",
+      "note": "That published period has ended. A newer award and exact renewed validity were not verified. NBA icons beside other branches on the homepage do not establish their award scope.",
+      "sources": [
+        "disclosure",
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025 handbook explicitly labels these fees semester-wise.",
+      "note": "These are historical 2025 rates, not a confirmed 2026-27 quotation. Listed semester totals include tuition, special fees and administration charges; one-time caution deposit is Rs. 10,000 and university registration/sports fees Rs. 4,000. Hostel and transport are separate.",
+      "sources": [
+        "handbook"
+      ],
+      "columns": [
+        "Branch group / 2025",
+        "Tuition per semester",
+        "Listed semester total"
+      ],
+      "rows": [
+        [
+          "CSE",
+          "Rs. 40,000",
+          "Rs. 46,000"
+        ],
+        [
+          "Civil, Mechanical, EEE",
+          "Rs. 34,000",
+          "Rs. 40,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement page publishes student-employer records by academic year, including 2024-25. Some records list multiple organizations.",
+      "note": "A list of records is not a verified count of unique employed graduates. No consistent cohort denominator or median salary is supplied; a placement percentage is not calculated.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected employers explicitly named in the 2024-25 records.",
+      "note": "Historical employer mentions do not guarantee future campus recruitment. Multiple offers and placement-service providers should not be confused with unique graduate employment.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Tech Mahindra",
+          "2024-25"
+        ],
+        [
+          "Aarbee Structures",
+          "2024-25"
+        ],
+        [
+          "Infosys",
+          "2024-25"
+        ],
+        [
+          "Sutherland Global",
+          "2024-25"
+        ],
+        [
+          "Allianz",
+          "2024-25"
+        ],
+        [
+          "ESAF Bank",
+          "2024-25"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cce",
+    "website": "https://cce.edu.in/",
+    "address": "Irinjalakuda, Thrissur, Kerala",
+    "overview": "Christ College of Engineering (Autonomous), established in 2015, publishes KTU affiliation and AICTE recognition. It is distinct from Christ College's arts-and-science institution in Irinjalakuda.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 240
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Business Systems",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics Engineering (VLSI Design and Technology)",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The programme page lists eight B.Tech offerings. VLSI is starred in the source without a resolved condition; confirm admission-year approval before applying. Older CEE rounds cover a smaller programme set.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College introduction",
+        "url": "https://cce.edu.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Programmes and intakes",
+        "url": "https://cce.edu.in/aboutCCE/programs",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Admission and fee details",
+        "url": "https://cce.edu.in/admission",
+        "period": "Page includes 2026-27 merit admission notices",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "Programme NBA claims",
+        "url": "https://cce.edu.in/nba",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF 2025 submission",
+        "url": "https://dnbca6q7do6n.cloudfront.net/media/NIRF_PDF/CHRIST_COLLEGE_OF_ENGINEERING20250214-_1.pdf",
+        "period": "Graduating years 2021-22 to 2023-24",
+        "publisher": "College published",
+        "locator": "Page 1; four-year UG",
+        "access": "document"
+      },
+      {
+        "id": "statistics",
+        "title": "College placement statistics",
+        "url": "https://cce.edu.in/placements/statistics",
+        "period": "2022-23 to 2025-26",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The NBA page names Civil, CSE, ECE, EEE and Mechanical as accredited programmes.",
+      "note": "Award letters with exact validity dates and tiers were not established here. The five-programme statement is not extended to Data Science, Business Systems or VLSI by association.",
+      "sources": [
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The admission page lists B.Tech tuition and special fees separately, plus a refundable deposit.",
+      "note": "The billing period and branch/quota scope are not explicit beside these B.Tech amounts. The page states Rs. 1,00,000 refundable deposit: confirm this substantial amount directly rather than assuming a typographical correction. Government approval and accommodation charges need checking.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "Published B.Tech item",
+        "Amount shown"
+      ],
+      "rows": [
+        [
+          "Tuition",
+          "Rs. 1,05,525"
+        ],
+        [
+          "Special fee",
+          "Rs. 10,000"
+        ],
+        [
+          "Tuition + special fee",
+          "Rs. 1,15,525"
+        ],
+        [
+          "Refundable deposit, separately listed",
+          "Rs. 1,00,000; confirm with college"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "NIRF 2025 four-year UG figures are shown below. The college statistics page uses a different reporting basis.",
+      "note": "The website's headline percentage combines jobs, higher studies and entrepreneurship; it is not an employment-only rate. For 2023-24 it lists 178 placed versus 164 in NIRF. This difference is unresolved; no combined rate is calculated. Median is annual pay among placed graduates.",
+      "sources": [
+        "nirf",
+        "statistics"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduates in stipulated time",
+        "Placed students",
+        "Median / year",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2023-24",
+          "251",
+          "164",
+          "Rs. 3,20,000",
+          "2"
+        ],
+        [
+          "2022-23",
+          "200",
+          "186",
+          "Rs. 4,00,000",
+          "9"
+        ],
+        [
+          "2021-22",
+          "190",
+          "142",
+          "Rs. 4,00,000",
+          "8"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A dated, cohort-linked employer list was not established from the reviewed aggregate sources.",
+      "note": "Placement totals, the highest package and undated testimonials do not establish a current recruiter list. No company names are inferred from them.",
+      "sources": [
+        "statistics",
+        "nirf"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-ckc",
+    "website": "https://christknowledgecity.com/",
+    "address": "Airapuram P.O., Mannoor, M.C. Road, Muvattupuzha, Ernakulam, Kerala 683541",
+    "overview": "A co-educational engineering college established in 2010 under Christ Educational Trust. Its 2025-26 disclosure lists seven B.Tech branches, including Naval Architecture and Ship Building.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Naval Architecture and Ship Building Engineering"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Block Chain"
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "Seven branches appear in the 2025-26 mandatory disclosure. This is not a verified 2026-27 seat matrix; approved branch-wise intake was not established in this pass.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College identity and contact",
+        "url": "https://christknowledgecity.com/",
+        "period": "Website includes 2025-26 admissions",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025-26",
+        "url": "https://christknowledgecity.com/Mandatory%20Disclosure/Mandatory%20Disclosure.pdf",
+        "period": "2025-26",
+        "publisher": "College published",
+        "locator": "Pages 1-2 and 6",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "College placement page",
+        "url": "https://christknowledgecity.com/placement",
+        "period": "Undated narrative; historical batch chart",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2025-26 disclosure lists its seven B.Tech branches under programmes not applied for NBA accreditation.",
+      "note": "This is the status in that disclosure, not proof of present-day status. A newer award was not verified. Its NAAC application text does not establish completed institutional accreditation.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025-26 disclosure gives yearly tuition by branch and seat/eligibility condition.",
+      "note": "These rates are historical. Naval Architecture government tuition depends on income group; the threshold is not specified in the reviewed table. AI/ML and Block Chain fees are not supplied there. Additional charges and current terms require confirmation.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Branch / 2025 admission condition",
+        "Tuition per year"
+      ],
+      "rows": [
+        [
+          "Civil, CSE, ECE, Mechanical / listed government and management seats",
+          "Rs. 50,000"
+        ],
+        [
+          "Naval Architecture / government lower-income group",
+          "Rs. 85,000"
+        ],
+        [
+          "Naval Architecture / government higher-income group",
+          "Rs. 1,35,000"
+        ],
+        [
+          "Naval Architecture / management PCM 96-100%",
+          "Rs. 85,000"
+        ],
+        [
+          "Naval Architecture / management PCM 45-95%",
+          "Rs. 1,35,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement page publishes historical batch percentages and an undated average-pay claim, but no supporting cohort counts or salary sample.",
+      "note": "The 100% chart entries and Rs. 3 lakh average are not treated as independently verified outcomes. Without denominators, coverage and a reporting date they are not used for comparisons.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "The college's undated placement narrative explicitly names the following organizations.",
+      "note": "These are college-published employer claims with no verified recruiting year or independent confirmation; they do not promise a future visit.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "Aries Marine and Engineering Services",
+          "Undated college placement narrative"
+        ],
+        [
+          "Vedam Design",
+          "Undated college placement narrative"
+        ],
+        [
+          "TCS",
+          "Undated college placement narrative"
+        ],
+        [
+          "Experion",
+          "Undated college placement narrative"
+        ],
+        [
+          "Tech Mahindra",
+          "Undated college placement narrative"
+        ],
+        [
+          "RDC Concrete",
+          "Undated college placement narrative"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cdi",
+    "website": "https://www.kvasu.ac.in/college/more/10",
+    "address": "Kolahalamedu, Idukki, Kerala 685501",
+    "overview": "KVASU constituent dairy-technology college at Kolahalamedu. Its university profile describes dairy processing, engineering and practical training.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Dairy Technology"
+      }
+    ],
+    "programmeSource": "course",
+    "programmeNote": "KVASU lists a four-year, eight-semester B.Tech in Dairy Technology. Its undated university course table lists 20 seats here; confirm the current sanctioned intake and any supernumerary places with the admission authority.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "KVASU college profile",
+        "url": "https://www.kvasu.ac.in/college/more/10",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "course",
+        "title": "KVASU B.Tech Dairy Technology",
+        "url": "https://www.kvasu.ac.in/btech-dairy-technology",
+        "period": "Course page; fee table as of October 2020",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "welfare",
+        "title": "University placement support",
+        "url": "https://www.kvasu.ac.in/Directorate-of-Student-Welfare",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "This is a constituent college of Kerala Veterinary and Animal Sciences University, not a KTU-affiliated general engineering college.",
+      "note": "References to ICAR-aligned curriculum do not by themselves establish a current accreditation award. A college/programme-specific NBA or ICAR award and validity period were not verified.",
+      "sources": [
+        "home",
+        "course"
+      ]
+    },
+    "fees": {
+      "summary": "The university course page's fee table is explicitly dated October 2020. No current 2026-27 fee order was established.",
+      "note": "These are historical semester figures, not a current quotation. Confirm tuition, special fees, deposits, accommodation and any revision with KVASU.",
+      "sources": [
+        "course"
+      ],
+      "columns": [
+        "Historical October 2020 item",
+        "Semester 1",
+        "Semester 2"
+      ],
+      "rows": [
+        [
+          "Tuition",
+          "Rs. 4,000",
+          "Rs. 4,000"
+        ],
+        [
+          "Listed total",
+          "Rs. 11,000",
+          "Rs. 5,850"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The university describes placement and counselling support across its constituent colleges.",
+      "note": "No reliable campus-specific graduating-cohort placement count, denominator or median salary was established. University veterinary recruitment is not relabelled as dairy-technology placement.",
+      "sources": [
+        "welfare",
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "No dated employer-placement list for this dairy-college cohort was verified.",
+      "note": "Dairy plants named as internship sites or examples of career opportunities are not presented as confirmed campus recruiters.",
+      "sources": [
+        "home",
+        "course"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cdp",
+    "website": "https://www.kvasu.ac.in/college/more/11",
+    "address": "KVASU campus, Pookode, Lakkidi P.O., Wayanad, Kerala",
+    "overview": "Established in 2015 at the KVASU headquarters campus in Pookode. This is the dairy-technology college, distinct from the veterinary college on the campus.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Dairy Technology"
+      }
+    ],
+    "programmeSource": "course",
+    "programmeNote": "KVASU lists a four-year, eight-semester B.Tech in Dairy Technology. Its undated university course table lists 22 seats here; confirm the current sanctioned intake and any supernumerary places with the admission authority.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "KVASU college profile",
+        "url": "https://www.kvasu.ac.in/college/more/11",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "course",
+        "title": "KVASU B.Tech Dairy Technology",
+        "url": "https://www.kvasu.ac.in/btech-dairy-technology",
+        "period": "Course page; fee table as of October 2020",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "welfare",
+        "title": "University placement support",
+        "url": "https://www.kvasu.ac.in/Directorate-of-Student-Welfare",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "This is a constituent college of Kerala Veterinary and Animal Sciences University, not a KTU-affiliated general engineering college.",
+      "note": "References to ICAR-aligned curriculum do not by themselves establish a current accreditation award. A college/programme-specific NBA or ICAR award and validity period were not verified.",
+      "sources": [
+        "home",
+        "course"
+      ]
+    },
+    "fees": {
+      "summary": "The university course page's fee table is explicitly dated October 2020. No current 2026-27 fee order was established.",
+      "note": "These are historical semester figures, not a current quotation. Confirm tuition, special fees, deposits, accommodation and any revision with KVASU.",
+      "sources": [
+        "course"
+      ],
+      "columns": [
+        "Historical October 2020 item",
+        "Semester 1",
+        "Semester 2"
+      ],
+      "rows": [
+        [
+          "Tuition",
+          "Rs. 4,000",
+          "Rs. 4,000"
+        ],
+        [
+          "Listed total",
+          "Rs. 11,000",
+          "Rs. 5,850"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The university describes placement and counselling support across its constituent colleges.",
+      "note": "No reliable campus-specific graduating-cohort placement count, denominator or median salary was established. University veterinary recruitment is not relabelled as dairy-technology placement.",
+      "sources": [
+        "welfare",
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "No dated employer-placement list for this dairy-college cohort was verified.",
+      "note": "Dairy plants named as internship sites or examples of career opportunities are not presented as confirmed campus recruiters.",
+      "sources": [
+        "home",
+        "course"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cdv",
+    "website": "https://www.kvasu.ac.in/college/more/8",
+    "address": "BSNL-RTTC campus, Kaimanam, Thiruvananthapuram, Kerala 695040",
+    "overview": "A KVASU constituent dairy-technology college established in 2015. The university profile gives its functioning address at the BSNL-RTTC campus in Kaimanam.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Dairy Technology"
+      }
+    ],
+    "programmeSource": "course",
+    "programmeNote": "KVASU lists a four-year, eight-semester B.Tech in Dairy Technology. Its undated university course table lists 20 seats here; confirm the current sanctioned intake and any supernumerary places with the admission authority.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "KVASU college profile",
+        "url": "https://www.kvasu.ac.in/college/more/8",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "course",
+        "title": "KVASU B.Tech Dairy Technology",
+        "url": "https://www.kvasu.ac.in/btech-dairy-technology",
+        "period": "Course page; fee table as of October 2020",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "welfare",
+        "title": "University placement support",
+        "url": "https://www.kvasu.ac.in/Directorate-of-Student-Welfare",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "University published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "This is a constituent college of Kerala Veterinary and Animal Sciences University, not a KTU-affiliated general engineering college.",
+      "note": "References to ICAR-aligned curriculum do not by themselves establish a current accreditation award. A college/programme-specific NBA or ICAR award and validity period were not verified.",
+      "sources": [
+        "home",
+        "course"
+      ]
+    },
+    "fees": {
+      "summary": "The university course page's fee table is explicitly dated October 2020. No current 2026-27 fee order was established.",
+      "note": "These are historical semester figures, not a current quotation. Confirm tuition, special fees, deposits, accommodation and any revision with KVASU.",
+      "sources": [
+        "course"
+      ],
+      "columns": [
+        "Historical October 2020 item",
+        "Semester 1",
+        "Semester 2"
+      ],
+      "rows": [
+        [
+          "Tuition",
+          "Rs. 4,000",
+          "Rs. 4,000"
+        ],
+        [
+          "Listed total",
+          "Rs. 11,000",
+          "Rs. 5,850"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The university describes placement and counselling support across its constituent colleges.",
+      "note": "No reliable campus-specific graduating-cohort placement count, denominator or median salary was established. University veterinary recruitment is not relabelled as dairy-technology placement.",
+      "sources": [
+        "welfare",
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "No dated employer-placement list for this dairy-college cohort was verified.",
+      "note": "Dairy plants named as internship sites or examples of career opportunities are not presented as confirmed campus recruiters.",
+      "sources": [
+        "home",
+        "course"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kgr",
+    "website": "https://www.ce-kgr.org/",
+    "address": "Kidangoor South P.O., Kottayam, Kerala 686583",
+    "overview": "College of Engineering Kidangoor is a government-controlled self-financing institution under CAPE. It publishes KTU-affiliated B.Tech programmes and a dated 2026-27 fee schedule.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Computer Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The published seat allocation lists five B.Tech programmes. Older programme-page tuition differs from the explicitly dated 2026-27 admission schedule; the latter is used for fees below.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College identity and contact",
+        "url": "https://www.ce-kgr.org/index.php",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "UG programmes and seats",
+        "url": "https://www.ce-kgr.org/ug-prgms.php",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Tuition from 2026-27 onwards",
+        "url": "https://www.ce-kgr.org/admission-info.php",
+        "period": "2026-27 onwards",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Published mandatory disclosure",
+        "url": "https://www.ce-kgr.org/uploads/CEK%20Mandatory_Disclosure_2026.pdf",
+        "period": "Document updated 2 July 2025; filename says 2026",
+        "publisher": "College published",
+        "locator": "Pages 1 and 4",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF 2025 submission",
+        "url": "https://www.ce-kgr.org/uploads/NIRF2025_FinalData.pdf",
+        "period": "Graduating years 2021-22 to 2023-24",
+        "publisher": "College published",
+        "locator": "Page 1; four-year UG",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement records",
+        "url": "https://www.ce-kgr.org/placements.php",
+        "period": "2025-26 and earlier",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure gives Civil and CSE NBA validity through 30 June 2025.",
+      "note": "That published period has ended. A newer award was not verified; this does not mean renewal was refused. A filename containing 2026 does not update the award dates inside the document.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "Yearly tuition in the admission page explicitly dated 2026-27 onwards.",
+      "note": "Special fees, deposits, hostel and transport are additional. Full-fee merit is shown for CSE at Rs. 65,000; blank entries for other branches are not treated as zero. The co-operative-staff dependant rate is Rs. 65,000/year.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "Branch group",
+        "Regulated merit / year",
+        "Non-KEAM / year",
+        "NRI / year"
+      ],
+      "rows": [
+        [
+          "CSE",
+          "Rs. 55,000",
+          "Rs. 65,000",
+          "Rs. 1,00,000"
+        ],
+        [
+          "ECE",
+          "Rs. 50,000",
+          "Rs. 55,000",
+          "Rs. 1,00,000"
+        ],
+        [
+          "Civil, EEE, Electrical and Computer",
+          "Rs. 45,000",
+          "Rs. 50,000",
+          "Rs. 1,00,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "College-submitted NIRF 2025 outcomes for four-year UG programmes combined.",
+      "note": "Graduates completed within stipulated duration; placed counts are students, not offers. Median is annual pay among placed graduates. Employer lists contain repeated names and must not be summed as unique employed graduates.",
+      "sources": [
+        "nirf",
+        "placement"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduates",
+        "Placed students",
+        "Median / year",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2023-24",
+          "119",
+          "80",
+          "Rs. 3,00,000",
+          "22"
+        ],
+        [
+          "2022-23",
+          "88",
+          "64",
+          "Rs. 3,50,000",
+          "17"
+        ],
+        [
+          "2021-22",
+          "70",
+          "45",
+          "Rs. 3,50,000",
+          "20"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Examples explicitly recorded in the college's 2025-26 placement list.",
+      "note": "Historical placement mentions do not guarantee recruitment. Training/placement-assistance providers in the full list are not assumed to be direct engineering employers.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Sutherland Global",
+          "2025-26"
+        ],
+        [
+          "HowNWhy",
+          "2025-26"
+        ],
+        [
+          "Trenser Technology Solutions",
+          "2025-26"
+        ],
+        [
+          "Infosys",
+          "2025-26"
+        ],
+        [
+          "Axis Bank",
+          "2025-26"
+        ]
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/next-ten/campus-0.jpg",
+        "title": "Kidangoor campus in 2012",
+        "caption": "Main block of College of Engineering Kidangoor, photographed 23 March 2012; archival view.",
+        "source": "https://commons.wikimedia.org/wiki/File:KidangoorCollege.jpg",
+        "credit": "Roshrockshere",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "capturedOn": "2012-03-23",
+        "description": "Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence."
+      }
+    ],
+    "photoNote": "An openly licensed Wikimedia Commons photograph is shown with its author, licence and capture date. It is an archival view, not evidence of present campus conditions."
+  },
+  {
+    "id": "cee-cem",
+    "website": "https://cemuttathara.ac.in/",
+    "address": "St. Sebastian Church Road, Vallakadavu P.O., Thiruvananthapuram, Kerala 695008",
+    "overview": "A government-controlled self-financing college under CAPE in Muttathara. Its college course page lists five B.Tech branches.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The college course page lists this first-year seat allocation. Confirm admission-year approval and vacancies separately.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College website",
+        "url": "https://cemuttathara.ac.in/index.html",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Courses and seat allocation",
+        "url": "https://cemuttathara.ac.in/course-offered.html",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "First-year fee proceedings",
+        "url": "https://cemuttathara.ac.in/pdf/File.pdf",
+        "period": "Order dated 30 May 2026; AY 2026-27",
+        "publisher": "College published",
+        "locator": "Page 1",
+        "access": "document"
+      },
+      {
+        "id": "disclosure",
+        "title": "Historical mandatory disclosure",
+        "url": "https://cemuttathara.ac.in/wp-content/uploads/2022/02/Mandatory-Disclosure-2022-cem.pdf",
+        "period": "Document labelled 2022",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "placement",
+        "title": "Published placement records",
+        "url": "https://cemuttathara.ac.in/placement.html",
+        "period": "Multiple cohorts; some records undated",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The linked 2022 disclosure marks NBA-accredited programmes as not applicable at that time.",
+      "note": "This historical entry is not a current status determination. A newer programme award was not established. Hosting a faculty workshop about NBA accreditation does not itself confer accreditation.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The May 2026 order specifies annual first-year tuition for 2026-27 by seat category.",
+      "note": "Additional annual and one-time special charges appear separately in the order, including admission fee, deposit, establishment, library/lab and student funds. These tuition figures are not the complete admission payment or a four-year total.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Seat / branch group",
+        "Annual tuition"
+      ],
+      "rows": [
+        [
+          "Merit / CSE",
+          "Rs. 55,000"
+        ],
+        [
+          "Merit / other branches",
+          "Rs. 45,000"
+        ],
+        [
+          "Non-KEAM / CSE",
+          "Rs. 60,000"
+        ],
+        [
+          "Non-KEAM / other branches",
+          "Rs. 50,000"
+        ],
+        [
+          "Co-operative-sector reserved seat",
+          "Rs. 65,000"
+        ],
+        [
+          "NRI",
+          "Rs. 1,00,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The college publishes student-employer records across multiple cohorts.",
+      "note": "Some entries list several organizations and some lack a clear year. Without a common cohort denominator, a final unique-placement count or median salary is not established.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations explicitly named in the college's placement records.",
+      "note": "The source mixes cohorts, so no current recruiting year is inferred from these employer mentions.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "Infosys",
+          "College placement record; mixed cohorts"
+        ],
+        [
+          "TCS",
+          "College placement record; mixed cohorts"
+        ],
+        [
+          "EY Global Delivery Services",
+          "College placement record; mixed cohorts"
+        ],
+        [
+          "Envestnet Asset Management",
+          "College placement record; mixed cohorts"
+        ],
+        [
+          "UST Global",
+          "College placement record; mixed cohorts"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-pec",
+    "website": "https://cepathanapuram.ac.in/",
+    "address": "Elikkattoor P.O., Pathanapuram, Kollam, Kerala 689696",
+    "overview": "Established in 2011 under CAPE, College of Engineering Pathanapuram is a government-controlled self-financing institution at Elikkattoor in Kollam district.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The admission seat table lists these three B.Tech programmes. Other department descriptions remain on the homepage; they are not treated as proof of currently admitting additional branches.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College introduction",
+        "url": "https://cepathanapuram.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Admission, seats and fee tables",
+        "url": "https://cepathanapuram.ac.in/admission",
+        "period": "Undated page; confirm applicable admission year",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF 2026 submission",
+        "url": "https://cepathanapuram.ac.in/assets/doc/NIRF2026.pdf",
+        "period": "Graduating years 2022-23 to 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; four-year UG",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement cell",
+        "url": "https://cepathanapuram.ac.in/pc",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The admission page describes accreditation as in the process of applying.",
+      "note": "A current programme-specific award and validity period were not established. That page text is not an accreditation award or a definitive current registry result.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "fees": {
+      "summary": "The admission page lists yearly tuition for the three branches; it does not clearly date these rates.",
+      "note": "Treat this as an undated published schedule, not a confirmed 2026-27 quotation. The page gives two approximate one-time special-fee amounts, Rs. 19,000 and Rs. 19,930; confirm the exact payable charges and scholarship conditions.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "Seat category / CSE, Civil, Mechanical",
+        "Published tuition per year"
+      ],
+      "rows": [
+        [
+          "Merit",
+          "Rs. 40,000"
+        ],
+        [
+          "Non-KEAM",
+          "Rs. 45,000"
+        ],
+        [
+          "Co-operative-sector reserved",
+          "Rs. 65,000 before any eligible scholarship"
+        ],
+        [
+          "NRI",
+          "Rs. 1,00,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The college's NIRF 2026 submission reports these four-year UG outcomes.",
+      "note": "Graduates means completion within stipulated duration. Placed counts are students, not offers; median is annual pay for placed graduates. These are college-submitted historical figures, not an independent audit.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduates",
+        "Placed students",
+        "Median / year",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2024-25",
+          "63",
+          "38",
+          "Rs. 2,40,000",
+          "8"
+        ],
+        [
+          "2023-24",
+          "69",
+          "33",
+          "Rs. 2,40,000",
+          "5"
+        ],
+        [
+          "2022-23",
+          "74",
+          "25",
+          "Rs. 2,44,833",
+          "5"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A dated, named employer list linked to these UG cohorts was not established in the reviewed sources.",
+      "note": "Aggregate placement counts and a placement-cell page do not establish which companies recruited. No employer names are inferred.",
+      "sources": [
+        "nirf",
+        "placement"
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/next-ten/campus-2.jpg",
+        "title": "Pathanapuram campus in 2012",
+        "caption": "College of Engineering Pathanapuram, photographed 30 August 2012; archival view.",
+        "source": "https://commons.wikimedia.org/wiki/File:Peccolg.jpg",
+        "credit": "Pec0003",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "capturedOn": "2012-08-30",
+        "description": "Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence."
+      }
+    ],
+    "photoNote": "An openly licensed Wikimedia Commons photograph is shown with its author, licence and capture date. It is an archival view, not evidence of present campus conditions."
+  },
+  {
+    "id": "cee-prn",
+    "website": "https://perumonec.ac.in/",
+    "address": "Perumon P.O., Kollam, Kerala 691601",
+    "overview": "College of Engineering Perumon is a government-controlled self-financing institution under CAPE, established in 2000. The college publishes six full-time B.Tech programmes.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Computer Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The homepage department descriptions list these full-time programmes and intakes. Separate working-professional programmes are excluded. Verify the admission-year approval; old NIRF intake totals describe earlier cohorts.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College and department information",
+        "url": "https://perumonec.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "New-admission tuition and special-fee links",
+        "url": "https://www.perumonec.ac.in/pages/downloads/fee.php",
+        "period": "Page links 2026 new-admission special fees",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Programme accreditation disclosure",
+        "url": "https://perumonec.ac.in/assets/pdf/disclosure.pdf",
+        "period": "Undated disclosure",
+        "publisher": "College published",
+        "locator": "Page 15",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "College-linked NIRF submission",
+        "url": "https://perumonec.ac.in/assets/pdf/nirf2025.pdf",
+        "period": "Document internally labelled NIRF 2026; filename says 2025",
+        "publisher": "College published",
+        "locator": "Page 1; graduating years 2022-23 to 2024-25",
+        "access": "document"
+      },
+      {
+        "id": "placements",
+        "title": "2021-2025 batch placement details",
+        "url": "https://www.perumonec.ac.in/assets/pdf/cgpc/Placement25.pdf",
+        "period": "2021-2025 graduating batch",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure names CSE and Mechanical as NBA-accredited. The homepage also describes ECE and EEE as accredited.",
+      "note": "Programme letters with current exact validity periods were not established. The general claims do not cover the AI/Data Science or Electronics and Computer programmes by association.",
+      "sources": [
+        "disclosure",
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The new-admission page publishes these annual tuition categories and separate special-fee download links for 2026.",
+      "note": "Special fees, deposits and accommodation are not included in tuition below. Confirm category eligibility and the current order; the full-fee merit/reserved category wording follows the college's schedule.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Seat category",
+        "Tuition per year"
+      ],
+      "rows": [
+        [
+          "Regulated merit / KEAM",
+          "Rs. 60,000"
+        ],
+        [
+          "Regulated merit / non-KEAM",
+          "Rs. 65,000"
+        ],
+        [
+          "Full-fee merit / reserved / non-KEAM CSE",
+          "Rs. 80,000"
+        ],
+        [
+          "CB quota / other non-KEAM branches",
+          "Rs. 65,000"
+        ],
+        [
+          "NRI",
+          "Rs. 1,25,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The linked PDF is internally labelled NIRF 2026, despite its nirf2025 filename. Four-year UG outcomes are reproduced below.",
+      "note": "Graduates completed within stipulated duration; median is annual pay among placed students. The separate batch list's 150 total offers combines company listings, placement-assistance training and apprenticeships, so it is not treated as 150 employed graduates.",
+      "sources": [
+        "nirf",
+        "placements"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduates",
+        "Placed students",
+        "Median / year",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2024-25",
+          "202",
+          "132",
+          "Rs. 5,00,000",
+          "33"
+        ],
+        [
+          "2023-24",
+          "205",
+          "130",
+          "Rs. 4,20,000",
+          "32"
+        ],
+        [
+          "2022-23",
+          "203",
+          "120",
+          "Rs. 4,00,000",
+          "30"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the 2021-2025 batch company records.",
+      "note": "Internships, training with placement assistance and apprenticeship schemes are distinct sections in the source. Repeated names indicate multiple records; no unique-student count is derived from this list.",
+      "sources": [
+        "placements"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence cohort"
+      ],
+      "rows": [
+        [
+          "EY GDS",
+          "2021-2025"
+        ],
+        [
+          "Infosys",
+          "2021-2025"
+        ],
+        [
+          "UST",
+          "2021-2025"
+        ],
+        [
+          "Mitsogo",
+          "2021-2025"
+        ],
+        [
+          "Cognizant",
+          "2021-2025"
+        ],
+        [
+          "Deloitte",
+          "2021-2025"
+        ]
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/next-ten/campus-1.jpg",
+        "title": "Perumon campus in 2011",
+        "caption": "Main block of College of Engineering Perumon, photographed 9 September 2011; archival view.",
+        "source": "https://commons.wikimedia.org/wiki/File:PerumonEngineeringCollege.jpg",
+        "credit": "ceperumon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "capturedOn": "2011-09-09",
+        "description": "Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence."
+      }
+    ],
+    "photoNote": "An openly licensed Wikimedia Commons photograph is shown with its author, licence and capture date. It is an archival view, not evidence of present campus conditions."
+  }
+]

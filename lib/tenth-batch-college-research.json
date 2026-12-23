@@ -1,0 +1,1348 @@
+[
+  {
+    "id": "cee-mlm",
+    "website": "https://www.mangalam.ac.in/",
+    "address": "Mangalam Hills, Vettimukkal P.O., Ettumanoor, Kottayam, Kerala 686631",
+    "overview": "Mangalam College of Engineering publishes engineering degrees and separate management, computer-application and diploma programmes at Ettumanoor.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "name": "Chemical Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Business Systems",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Computer Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Safety and Fire Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2025-26 disclosure lists ten B.Tech programmes and base seats. Current vacancies and later intake changes need confirmation; diploma and postgraduate courses are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.mangalam.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025-26",
+        "url": "https://www.mangalam.ac.in/assets/about/md/2025-2026_Mandatory_disclosure.pdf",
+        "period": "2025-26",
+        "publisher": "College published",
+        "locator": "Pages 6-7; programmes, annual tuition and placement counts",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "Proposed fee schedules",
+        "url": "https://www.mangalam.ac.in/admission/fees",
+        "period": "Page heading 2025-26; entries labelled proposed 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "NBA award letter",
+        "url": "https://www.mangalam.ac.in/mlmce/nba/Accreditation-Certificate.pdf",
+        "period": "5 June 2023; validity ended 30 June 2026",
+        "publisher": "College published",
+        "locator": "Page 1; CSE, Civil, Mechanical and ECE",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://www.mangalam.ac.in/assets/nirf/2026/Engineering.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The published NBA award covers CSE, Civil, Mechanical and ECE through 30 June 2026; that period has ended.",
+      "note": "A renewed award was not verified. This letter is not extended to the other engineering branches or treated as institutional NAAC accreditation.",
+      "sources": [
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025-26 disclosure quotes annual B.Tech tuition: merit Rs. 75,000 and management Rs. 90,000.",
+      "note": "The fee page separately labels proposed 2026 branch/quota schedules and retains an older heading. The disclosure figures are historical tuition, not a complete confirmed 2026-27 payment. Deposits, special fees, university charges and hostel costs need a written quotation.",
+      "sources": [
+        "disclosure",
+        "fees"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "136",
+          "103",
+          "Rs. 2,50,000",
+          "33"
+        ],
+        [
+          "2023-24",
+          "84",
+          "71",
+          "Rs. 2,25,000",
+          "13"
+        ],
+        [
+          "2024-25",
+          "119",
+          "97",
+          "Rs. 3,00,000",
+          "22"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "The reviewed disclosure lists engineering and management placement totals separately.",
+      "note": "Its engineering counts 140 in 2025 and 170 in 2024 have a different scope from the NIRF minimum-time UG cohort. They are not silently substituted for NIRF outcomes or used as a verified employer roster.",
+      "sources": [
+        "disclosure",
+        "nirf"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "mace",
+    "website": "https://mace.ac.in/",
+    "address": "Kothamangalam, Ernakulam, Kerala 686666",
+    "overview": "Mar Athanasius College of Engineering is managed by the Mar Athanasius College Association and aided by the Government of Kerala.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2025 disclosure lists seven B.Tech programmes. The older UG webpage includes historical seat arrangements, so latest branch-wise first-year capacity and vacancies are not inferred from it.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official engineering college website",
+        "url": "https://mace.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025",
+        "url": "https://mace.ac.in/wp-content/uploads/2025/09/Mandatory-Disclosure-2025-.pdf",
+        "period": "2025",
+        "publisher": "College published",
+        "locator": "Page 5; programme list",
+        "access": "document"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech spot admission 2026",
+        "url": "https://mace.ac.in/admission-2025/",
+        "period": "Internally September 2026 despite older URL",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "NBA CSE and ECE award",
+        "url": "https://mace.ac.in/wp-content/uploads/2026/04/NBA-CSE-ECE-ORDER.pdf",
+        "period": "3 November 2025; valid through 31 December 2028",
+        "publisher": "College published",
+        "locator": "Page 1; award table",
+        "access": "document"
+      },
+      {
+        "id": "nba2",
+        "title": "NBA Civil, EEE and Mechanical award",
+        "url": "https://mace.ac.in/wp-content/uploads/2025/09/NBA-_ME_EEE_CE_ORDER.pdf",
+        "period": "5 August 2025; valid through 30 June 2028",
+        "publisher": "College published",
+        "locator": "Page 1; award table",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://mace.ac.in/wp-content/uploads/2026/04/NIRF-2026.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The published awards cover CSE and ECE through 31 December 2028, and Civil, EEE and Mechanical through 30 June 2028.",
+      "note": "These are programme-specific NBA awards. They are not extended to AI and ML or CSE Data Science; institutional accreditation is a separate question.",
+      "sources": [
+        "nba",
+        "nba2"
+      ]
+    },
+    "fees": {
+      "summary": "The September 2026 spot-admission notice requires Rs. 32,570 at admission.",
+      "note": "This combines tuition, entry charges, deposits, university fees, PTA and alumni items. It is not recurring annual tuition or a four-year total. The notice says fees paid to CEE, if any, will be refunded later; confirm category concessions and the current payable amount.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "478",
+          "303",
+          "Rs. 4,01,988",
+          "14"
+        ],
+        [
+          "2023-24",
+          "514",
+          "287",
+          "Rs. 3,90,000",
+          "18"
+        ],
+        [
+          "2024-25",
+          "517",
+          "297",
+          "Rs. 3,60,000",
+          "14"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster in the reviewed documents was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mbc",
+    "website": "https://www.mbccet.ac.in/",
+    "address": "Kuttikanam, Peermade, Idukki, Kerala 685531",
+    "overview": "Mar Baselios Christian College of Engineering and Technology is the Peermade institution, distinct from the Mar Baselios colleges at Nalanchira and Nellimattom.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Electronics and Computer Engineering"
+      },
+      {
+        "name": "Electrical and Computer Engineering"
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The disclosure lists six established branches and marks Electronics and Computer and Electrical and Computer as subject to approval. An additional CSE AI intake is also starred. The eight names are not an independently verified current sanctioned matrix; no provisional seats are added.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Peermade institution website",
+        "url": "https://www.mbccet.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "College mandatory disclosure",
+        "url": "https://mbccet.ac.in/storage/uploads/links/177502232754.pdf",
+        "period": "Includes subject-to-approval branches and different fee schedule",
+        "publisher": "College published",
+        "locator": "Pages 2-3; programmes and fees",
+        "access": "document"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admission and tentative fees",
+        "url": "https://www.mbccet.ac.in/admissions/btech",
+        "period": "Tentative 2026 tables; management/NRI per semester",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "naac",
+        "title": "Published NAAC certificate",
+        "url": "https://mbccet.ac.in/storage/uploads/ckeditor_files/MBC_NAAC_Certificate_1774284448.pdf",
+        "period": "2 February 2021; validity ended 1 February 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "Published NBA award",
+        "url": "https://mbccet.ac.in/storage/uploads/ckeditor_files/NBA_Certificate_1774283448.pdf",
+        "period": "22 August 2022; validity ended 30 June 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2025",
+        "url": "https://mbccet.ac.in/storage/uploads/ckeditor_files/MBCCET_2025_E_1774284758.pdf",
+        "period": "NIRF 2025; outcomes through 2023-24",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The linked NAAC B++/2.88 certificate ended 1 February 2026. The reviewed Civil and EEE NBA award ended 30 June 2025.",
+      "note": "Newer renewal documents were not verified. Archived certificates and accreditation badges are not treated as proof of current validity.",
+      "sources": [
+        "naac",
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The admission page labels its 2026 management/NRI tuition table per semester.",
+      "note": "Tentative management tuition is Rs. 37,500 for CSE/CSE AI, Rs. 30,000 for EC-CS/EE-CS and Rs. 22,500 for other listed branches; NRI CSE/CSE AI is Rs. 60,000. Special fee Rs. 7,500 is listed for all branches. Entry deposits, university fees and hostel are additional. The disclosure has a different annual schedule; confirm quota, period and final payable amount.",
+      "sources": [
+        "admission",
+        "disclosure"
+      ]
+    },
+    "placements": {
+      "summary": "The available NIRF 2025 engineering submission reports historical UG four-year cohort outcomes through 2023-24.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2021-22",
+          "65",
+          "45",
+          "Rs. 2,00,000",
+          "6"
+        ],
+        [
+          "2022-23",
+          "71",
+          "60",
+          "Rs. 3,00,000",
+          "11"
+        ],
+        [
+          "2023-24",
+          "85",
+          "66",
+          "Rs. 3,50,000",
+          "19"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated verified named-employer roster was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mbt",
+    "website": "https://mbcet.ac.in/",
+    "address": "Mar Ivanios Vidyanagar, Nalanchira, Thiruvananthapuram, Kerala 695015",
+    "overview": "Mar Baselios College of Engineering and Technology is the autonomous engineering college at Nalanchira, distinct from Peermade and MBITS.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 90
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Computer Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The 2026 admission page lists seven B.Tech programmes. CSE AI and Electrical and Computer are starred in the table; confirm final approval and current vacancies rather than assuming those seats are unconditionally available.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Nalanchira college website",
+        "url": "https://mbcet.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admissions 2026 and fee tables",
+        "url": "https://mbcet.ac.in/admissions/b-tech/",
+        "period": "2026-27; annual and one-time components",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "naac",
+        "title": "Published NAAC certificate",
+        "url": "https://mbcet.ac.in/wp-content/uploads/2021/03/NAAC_Accreditation_Certificate_Web-1.jpg",
+        "period": "A grade; validity ended 31 December 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "NBA award 2022",
+        "url": "https://mbcet.ac.in/wp-content/uploads/2023/02/NBA-MBCET-2022.pdf",
+        "period": "16 December 2022; validity ended 30 June 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://mbcet.ac.in/wp-content/uploads/2026/04/DCS-Report-Engineering-.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The linked NAAC A/3.13 certificate ended 31 December 2025, and the reviewed five-branch NBA award ended 30 June 2025.",
+      "note": "A later renewal was not verified. Autonomous status is separate from current NAAC or programme-specific NBA validity.",
+      "sources": [
+        "naac",
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026 admission page gives annual tuition Rs. 1,05,525 plus annual facilities/value-added fees Rs. 10,000.",
+      "note": "The published first-year total Rs. 2,28,395 includes a separate Rs. 1,00,000 interest-free refundable deposit and Rs. 10,000 refundable caution deposit. NRI total is Rs. 1,28,395 without the Rs. 1 lakh deposit. These are entry totals, not recurring tuition; university examinations and hostel require confirmation.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "362",
+          "191",
+          "Rs. 3,80,000",
+          "22"
+        ],
+        [
+          "2023-24",
+          "317",
+          "291",
+          "Rs. 3,60,000",
+          "20"
+        ],
+        [
+          "2024-25",
+          "359",
+          "234",
+          "Rs. 5,27,000",
+          "36"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster in the reviewed evidence was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mbi",
+    "website": "https://mbits.ac.in/",
+    "address": "Nellimattom P.O., Kothamangalam, Ernakulam, Kerala 686693",
+    "overview": "Mar Baselios Institute of Technology and Science at Nellimattom is a KTU-affiliated engineering institution. Its official approval compilation includes the 2026-27 matrix.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "approval",
+    "programmeNote": "The first 2026-27 approval in the compilation lists seven B.Tech programmes. Diploma, postgraduate engineering, BCA, MCA and MBA are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official MBITS website",
+        "url": "https://mbits.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE approval compilation",
+        "url": "https://mbits.ac.in/wp-content/uploads/2026/08/AICTE-Approvals.pdf",
+        "period": "First approval 2026-27; printed 25 March 2026",
+        "publisher": "College published",
+        "locator": "Pages 2-3; programme scope",
+        "access": "document"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025",
+        "url": "https://mbits.ac.in/wp-content/uploads/2025/06/MD-2025-1.pdf",
+        "period": "2025-26 programme and annual fee tables",
+        "publisher": "College published",
+        "locator": "Pages 3-7; programmes and fees",
+        "access": "document"
+      },
+      {
+        "id": "naac",
+        "title": "NAAC extension correspondence",
+        "url": "https://mbits.ac.in/wp-content/uploads/2025/09/Extension-Approval_NAAC.pdf",
+        "period": "January 2025 conditional extension letter",
+        "publisher": "College published",
+        "locator": "Page 1; B++/2.78 and MBGL condition",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://mbits.ac.in/wp-content/uploads/2026/04/NIRF-2026.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The NAAC correspondence records B++/2.78 originally valid through 13 February 2025, with extension until three months after MBGL launch.",
+      "note": "This conditional extension does not provide a fixed new expiry date. The 2025 disclosure marks CSE and ECE NBA-accredited, but their exact award validity was not verified or extended to the other branches.",
+      "sources": [
+        "naac",
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025 disclosure publishes annual B.Tech tuition by branch and quota.",
+      "note": "These are historical batch-specific figures, not a verified 2026-27 quotation. New CSE AI/ML is not assigned a fee by analogy. Other fees, refundable deposits and hostel costs are additional and require confirmation.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Branch group",
+        "State merit / year",
+        "Management / year",
+        "NRI / year"
+      ],
+      "rows": [
+        [
+          "Civil; Mechanical",
+          "Rs. 40,000",
+          "Rs. 50,000",
+          "Rs. 60,000"
+        ],
+        [
+          "ECE; EEE",
+          "Rs. 60,000",
+          "Rs. 50,000",
+          "Rs. 60,000"
+        ],
+        [
+          "CSE; CSE Data Science",
+          "Rs. 75,000",
+          "Rs. 80,000",
+          "Rs. 1,00,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "79",
+          "60",
+          "Rs. 2,50,000",
+          "19"
+        ],
+        [
+          "2023-24",
+          "127",
+          "108",
+          "Rs. 2,50,000",
+          "4"
+        ],
+        [
+          "2024-25",
+          "117",
+          "85",
+          "Rs. 2,65,000",
+          "6"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster in the reviewed evidence was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mce",
+    "website": "https://www.marian.ac.in/",
+    "address": "Menamkulam, Kazhakuttom, Thiruvananthapuram, Kerala 695582",
+    "overview": "Marian Engineering College was established in 2001 at Menamkulam. The college publishes engineering degrees separately from postgraduate management and computer applications.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Computer Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Computer Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The current course page lists eight B.Tech programmes and seats. Confirm the latest approval and remaining vacancies; postgraduate and integrated computer-application courses are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Marian institution website",
+        "url": "https://www.marian.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Courses offered and seats",
+        "url": "https://www.marian.ac.in/pages/Courses_Offered",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "B.Tech fee structure 2026-27",
+        "url": "https://www.marian.ac.in/pages/fee-structure",
+        "period": "2026-27 entry fee table",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "NBA award compilation",
+        "url": "https://www.marian.ac.in/public/images/uploads/NBA-AC-letters.pdf",
+        "period": "First letter 5 August 2025; Civil/ECE valid through 30 June 2028",
+        "publisher": "College published",
+        "locator": "Page 1; latest Civil/ECE award",
+        "access": "document"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026-27",
+        "url": "https://www.marian.ac.in/public/images/uploads/mandatory_disclosure/mandatory_disclosure2026-27_updated%20(1).pdf",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The first NBA letter in the published compilation covers Civil and ECE through 30 June 2028.",
+      "note": "Other letters in the compilation include historical periods. This reviewed award is not extended to every branch; a current institutional NAAC certificate and exact validity for other programmes were not established.",
+      "sources": [
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 B.Tech table lists tuition Rs. 1,05,525 and special add-on fee Rs. 10,000.",
+      "note": "The published entry total Rs. 1,34,895 includes Rs. 10,000 refundable deposit, Rs. 4,200 examination fee and other admission/university/PTA items. The table does not specify every item payment frequency, so this is not labelled a recurring annual total. Hostel costs and category eligibility need confirmation.",
+      "sources": [
+        "fees"
+      ]
+    },
+    "placements": {
+      "summary": "A current current deduplicated UG graduating-cohort outcome and median salary was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster in the reviewed documents was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cim",
+    "website": "https://mentorcolleges.com/",
+    "address": "Ettapilly, Mannathoor P.O., Pampakuda via Muvattupuzha, Ernakulam, Kerala 686667",
+    "overview": "Mentor Academy for Design, Entrepreneurship, Innovation and Technology uses Mentor Academy of Excellence and Mentor College branding. The disclosure identifies the institution and KTU affiliation.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Data Science)"
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)"
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)"
+      },
+      {
+        "name": "Computer Science and Engineering (Internet of Things)"
+      },
+      {
+        "name": "Computer Science and Engineering (Block Chain)"
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2026-27-named disclosure contains a programme table headed 2024-25 with malformed approval-year text. It advertises six engineering specializations; current formal approval names and intakes require confirmation. BCA, BBA and B.Des are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://mentorcolleges.com/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Published mandatory disclosure",
+        "url": "https://mentorcolleges.com/pdf/disclosure/Mandatory_Disclosure_Latest_Mentor_2026-27_MADEIT.pdf",
+        "period": "2026-27 filename; programme table headed 2024-25",
+        "publisher": "College published",
+        "locator": "Pages 1-2; identity and course scope",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current NBA or NAAC award with verified programme scope and validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "A current current branch/quota-specific tuition and complete payable schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "placements": {
+      "summary": "The reviewed official disclosure establishes identity and advertised courses but does not establish a dated graduating-cohort result.",
+      "note": "AI-focused marketing, employer mentoring and training promises are not verified completed hires, employment rates or median salaries.",
+      "sources": [
+        "home",
+        "disclosure"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named hiring-employer roster was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-met",
+    "website": "https://metsengg.ac.in/",
+    "address": "Kuruvilassery P.O., Mala, Thrissur, Kerala",
+    "overview": "METS School of Engineering at Mala publishes engineering degrees and separate diploma and vocational programmes.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Biotechnology Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Robotics and Automation"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Artificial Intelligence and Data Science"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The current B.Tech page advertises six programmes. The 2023 disclosure lists four older engineering degrees; its diploma AI/ML and Civil/Environmental branches are not transferred to the B.Tech list. Latest sanctioned intakes remain unverified.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official engineering school website",
+        "url": "https://metsengg.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech programme page",
+        "url": "https://metsengg.ac.in/B.TechProgrammes",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2023",
+        "url": "https://metsengg.ac.in/downloads/mandatory_disclosure%202023.pdf",
+        "period": "2023 historical disclosure",
+        "publisher": "College published",
+        "locator": "Pages 11-12, 18 and 22; programmes, annual fees and accreditation",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement information",
+        "url": "https://metsengg.ac.in/placement",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2023 disclosure states NBA and NAAC Not Accredited.",
+      "note": "This is historical evidence, not proof of a later award. A current certificate and validity were not verified.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2023 disclosure lists historical annual B.Tech fees by quota.",
+      "note": "Government Rs. 55,000, management Rs. 75,000 and NRI Rs. 1,50,000 are not confirmed 2026-27 fees or automatically applicable to newer Robotics/AI branches. Other charges, deposits and hostel costs need written confirmation.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "placements": {
+      "summary": "A current current dated graduating-cohort outcome and median salary was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster with confirmed B.Tech hiring scope was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "mec",
+    "website": "https://www.mec.ac.in/",
+    "address": "Thrikkakara, Kochi, Ernakulam, Kerala 682021",
+    "overview": "Government Model Engineering College is managed by IHRD. The official public admission page describes regulated-fee, full-fee and NRI seat categories.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Business Systems",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Biomedical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics (VLSI Design and Technology)",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The public admission content lists seven regular B.Tech programmes. Separate EEE and ECE working-professional seats are not added to regular first-year intake; latest sanctioned changes and vacancies need confirmation.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college admission information",
+        "url": "https://www.mec.ac.in/admissions2026",
+        "period": "Indexed admission content; also checked public website script",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "admission",
+        "title": "Public B.Tech admission information",
+        "url": "https://www.mec.ac.in/admissions2026",
+        "period": "2026 URL; published fees and regular/working-professional separation",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "documents",
+        "title": "Official public document index",
+        "url": "https://www.mec.ac.in/api/documents?section=CommonDocuments",
+        "period": "Public API; document title NIRF links internally to 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2025",
+        "url": "https://www.mec.ac.in/model_media/documents/Model_Engineering_College20250217-.pdf",
+        "period": "Internally NIRF 2025; outcomes through 2023-24",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current programme-specific NBA or institutional NAAC award with verified validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "documents"
+      ]
+    },
+    "fees": {
+      "summary": "The public admission table quotes annual tuition by branch and seat category.",
+      "note": "CS/CU/EC/EV: regulated Rs. 49,613, full Rs. 82,688, NRI Rs. 2,00,000. EEE/EB/ME: regulated Rs. 44,100, full Rs. 77,175, NRI Rs. 1,50,000. NRI has an additional Rs. 1,25,000 refundable deposit. Other charges and the final admission-year quotation need confirmation; working-professional fees are separate.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The linked NIRF 2025 engineering report gives historical UG four-year outcomes through 2023-24; it is not a 2026 submission.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2021-22",
+          "390",
+          "327",
+          "Rs. 6,80,000",
+          "2"
+        ],
+        [
+          "2022-23",
+          "409",
+          "331",
+          "Rs. 6,30,000",
+          "12"
+        ],
+        [
+          "2023-24",
+          "494",
+          "292",
+          "Rs. 7,40,000",
+          "20"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current current dated named-employer roster in the reviewed documents was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "documents"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mct",
+    "website": "https://mcet.ac.in/",
+    "address": "Anad, Nedumangad, Thiruvananthapuram, Kerala",
+    "overview": "Mohandas College of Engineering and Technology was established in 2002 at Anad. The South Park Hotel address on its website is an admissions/administrative contact rather than the engineering campus.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "name": "Biotechnology and Biochemical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Computer Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The B.Tech page lists eight programmes and advertised seats, including Electronics and Computer Engineering not separately shown in the main department navigation. Current sanctioned intake and vacancies need confirmation.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://mcet.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech programmes and seats",
+        "url": "https://mcet.ac.in/b-tech/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "naac",
+        "title": "NAAC certificate",
+        "url": "https://mcet.ac.in/wp-content/uploads/2024/04/naac.pdf",
+        "period": "11 April 2023; valid through 10 April 2028",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "Linked education-loan fee application form",
+        "url": "https://mcet.ac.in/wp-content/uploads/2024/04/fee_structure.pdf",
+        "period": "Blank request form; not a numerical fee schedule",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "Linked historical NIRF document",
+        "url": "https://mcet.ac.in/wp-content/uploads/2024/04/n1.pdf",
+        "period": "Internally 30 November 2016, despite newer upload path",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The NAAC certificate awards A grade with CGPA 3.03, valid through 10 April 2028.",
+      "note": "NAAC is institutional. NBA DCS assessment material does not establish a completed programme award, and a current NBA award was not verified.",
+      "sources": [
+        "naac"
+      ]
+    },
+    "fees": {
+      "summary": "The fee link opens a blank application to request an education-loan fee statement.",
+      "note": "This is not a published numerical tuition schedule. Obtain a current branch/quota quotation including deposits, university charges and hostel costs; no amount is inferred from the form.",
+      "sources": [
+        "fees"
+      ]
+    },
+    "placements": {
+      "summary": "The linked NIRF document is internally dated November 2016.",
+      "note": "Its upload path is not the reporting year. No current graduating-cohort employment rate, unique hiring count or median salary is asserted from this historical report.",
+      "sources": [
+        "nirf"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster beyond unscoped placement-provider logos was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  }
+]

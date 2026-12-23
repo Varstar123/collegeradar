@@ -1,0 +1,14 @@
+.loading{--loading-fill:#e7eee4;--loading-detail:#d4e0d0;--loading-shine:#ffffff9c;padding:18px 0 24px;color:#536f5b}
+.caption{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 24px;font-size:12px;font-weight:550;letter-spacing:.1px}
+.dots{display:flex;gap:4px;align-items:center;height:16px}.dots i{width:4px;height:4px;border-radius:50%;background:currentColor;animation:chat-loading-dot 1.25s ease-in-out infinite}.dots i:nth-child(2){animation-delay:140ms}.dots i:nth-child(3){animation-delay:280ms}
+.preview{display:grid;gap:18px}.row{display:flex;align-items:flex-start;gap:10px;width:min(78%,380px)}
+.row[data-own=true]{justify-self:end;flex-direction:row-reverse;width:min(65%,320px)}
+.avatar{flex:0 0 30px;width:30px;height:30px;border-radius:11px;background:var(--loading-detail)}
+.bubble{position:relative;isolation:isolate;overflow:hidden;flex:1;min-width:0;display:grid;gap:10px;padding:15px 17px;background:var(--loading-fill);border:1px solid var(--border);border-radius:4px 16px 16px}
+.row[data-own=true] .bubble{border-radius:16px 4px 16px 16px}.name,.line,.shortLine{display:block;height:7px;border-radius:8px;background:var(--loading-detail)}.name{width:29%;height:6px;margin-bottom:3px}.line{width:91%}.shortLine{width:63%}
+.bubble::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 20%,var(--loading-shine) 48%,transparent 75%);transform:translateX(-110%);animation:chat-loading-shimmer 1.9s ease-in-out infinite}.row:nth-child(2) .bubble::after{animation-delay:180ms}.row:nth-child(3) .bubble::after{animation-delay:360ms}
+:global(html[data-theme=dark]) .loading{--loading-fill:#243b2e;--loading-detail:#3a5440;--loading-shine:#b0d4b21c;color:var(--muted)}
+@keyframes chat-loading-dot{0%,65%,100%{transform:translateY(0);opacity:.5}32%{transform:translateY(-3px);opacity:1}}
+@keyframes chat-loading-shimmer{0%{transform:translateX(-110%)}75%,100%{transform:translateX(110%)}}
+@media(max-width:480px){.row{width:88%;gap:7px}.row[data-own=true]{width:78%}.avatar{width:26px;height:26px;flex-basis:26px}.bubble{padding:13px}}
+@media(prefers-reduced-motion:reduce){.dots i,.bubble::after{animation:none}.bubble::after{display:none}}

@@ -1,9 +1,44 @@
 'use client';
-import { useState } from 'react';
+import {useState} from 'react';
+import Image from 'next/image';
 import AssessmentOptions from './assessment-options';
+import s from './aptitude-feature.module.css';
 
-export default function AptitudeFeature({ onStart }: { onStart: () => void }) {
-  const [sample, setSample] = useState(false);
-  const [compare, setCompare] = useState(false);
-  return <section className="aptitude-feature" id="tools" aria-labelledby="aptitude-feature-title"><div className="aptitude-feature-copy"><span className="aptitude-free-label">Start free · No payment details</span><h2 id="aptitude-feature-title">KEAM B.Tech branch finder</h2><p>Not sure which B.Tech branch to choose? Try 25 questions on KEAM maths, physics and chemistry topics, and the engineering projects that interest you.</p><button className="button aptitude-start" onClick={onStart}>Start my free check <span aria-hidden="true">↗</span></button><span className="aptitude-time">25 questions · One at a time · Free results</span><small>An untimed exploration tool, not a validated aptitude assessment or admission prediction.</small><button className="aptitude-compare-link" onClick={() => setCompare(!compare)} aria-expanded={compare} aria-controls="assessment-plan-details">{compare ? 'Hide assessment options' : 'What’s free, and what comes next?'}</button></div><div className="aptitude-feature-preview"><div className="aptitude-preview-heading"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4 4-2Z"/></svg><span>What you get</span></div><ol><li><strong>Explore five engineering areas</strong><p>See your project interests alongside your topic-question scores.</p></li><li><strong>Explore possible courses</strong><p>Explore B.Tech course labels from the CEE engineering catalogue.</p></li><li><strong>Start your college shortlist</strong><p>Explore campuses with your interests in mind.</p></li></ol><button className="aptitude-sample-button" onClick={() => setSample(!sample)} aria-expanded={sample} aria-controls="assessment-sample">{sample ? 'Close sample result' : 'See a sample result'} <span aria-hidden="true">{sample ? '−' : '+'}</span></button>{sample && <div className="aptitude-sample" id="assessment-sample"><span>Illustrative example · Not your result</span><h3>Computing & data</h3><p>An example result might show 5/6 project-interest points and 2/3 topic questions correct. You could explore Computer Science & Engineering, Information Technology and related AI or data-science branches.</p><strong>Your next step</strong><p>Try a small coding project, read a course syllabus, then compare colleges. These separate scores suggest what to explore and practise; they are not a suitability percentage.</p></div>}</div>{compare && <div id="assessment-plan-details" className="aptitude-plans-expanded"><AssessmentOptions onStart={onStart} /></div>}</section>;
+const areas=[
+ {id:'computing',label:'Computing',project:'Write the code that helps a rover find its way.'},
+ {id:'electronics',label:'Electronics',project:'Connect sensors and circuits to make a device respond.'},
+ {id:'mechanical',label:'Mechanical',project:'Explore how motion, materials and energy power a machine.'},
+ {id:'civil',label:'Civil',project:'Design structures that connect people and places.'},
+ {id:'process',label:'Process',project:'Turn materials into useful products with less waste.'},
+];
+
+export default function AptitudeFeature({onStart}:{onStart:()=>void}){
+ const [compare,setCompare]=useState(false),[selected,setSelected]=useState<string|null>(null);
+ const area=areas.find(item=>item.id===selected);
+ return <section className={s.feature} id="tools" aria-labelledby="aptitude-feature-title">
+  <div className={s.ruler} aria-hidden="true"/>
+  <div className={s.sheetHead}><span><span className={s.compass} aria-hidden="true">↗</span> Your engineering sketchbook</span><span>Free B.Tech branch finder</span></div>
+  <div className={s.layout}>
+   <div className={s.copy}>
+    <h2 id="aptitude-feature-title">Find your kind of engineering.</h2>
+    <p>A little reasoning. A little curiosity. <br/>A clearer next step.</p>
+    <button className={s.start} aria-label="Start my free check" onClick={onStart}>Take the free B.Tech test <span aria-hidden="true">↗</span></button>
+    <ul className={s.facts} aria-label="Test format">
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h5"/></svg><span><strong>30 reasoning questions</strong><small>36 minutes · Five reasoning areas</small></span></li>
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M9 18h6M10 21h4M8 14a7 7 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2Z"/></svg><span><strong>20 project interests</strong><small>Untimed · Follow your curiosity</small></span></li>
+    </ul>
+    <p className={s.free}>Free results. Sign in only to see your report.</p>
+    <button className={s.detailsLink} onClick={()=>setCompare(!compare)} aria-expanded={compare} aria-controls="assessment-plan-details">{compare?'Hide assessment options':'What’s included?'} <span aria-hidden="true">{compare?'−':'+'}</span></button>
+   </div>
+   <div className={s.artwork}>
+    <div className={s.drawing}>
+     <Image src="/images/engineering-blueprint.webp" width={1536} height={1024} sizes="(max-width: 800px) 90vw, 55vw" alt="Engineering sketches of a rover, circuit board, turbine, truss bridge and process vessels." className={s.illustration}/>
+     {areas.map(item=><button key={item.id} className={`${s.area} ${s[item.id]}`} aria-pressed={selected===item.id} aria-controls="blueprint-project" onClick={()=>setSelected(selected===item.id?null:item.id)}>{item.label}<span aria-hidden="true">↗</span></button>)}
+    </div>
+    <p className={s.project} id="blueprint-project" aria-live="polite">{area?<><strong>{area.label}:</strong> {area.project}</>:<>Every sketch starts with a question. <strong>Tap an area to explore.</strong></>}</p>
+   </div>
+  </div>
+  <div className={s.bottom}><p><span aria-hidden="true">✧</span> Explore your strengths and interests. <span>Not an admission prediction.</span></p></div>
+  {compare&&<div className={s.options} id="assessment-plan-details"><AssessmentOptions onStart={onStart}/></div>}
+ </section>;
 }

@@ -4,22 +4,21 @@ import { headers, cookies } from 'next/headers';
 import { redirect } from 'next/navigation';
 import { revalidatePath } from 'next/cache';
 import { authClient, requireAccount, postLoginDestination } from '@/lib/auth/server';
-import { testingEnabled, startTestAccount } from '@/lib/auth/testing';
+import { testingEnabled, startCredentialTestAccount } from '@/lib/auth/testing';
 import { isRole } from '@/lib/auth/roles';
 import { neonAuth } from '@/lib/neon/auth';
 
 export type AuthState = { error?: string; message?: string; success?: boolean; redirectTo?: string; verificationRequired?:boolean; email?:string };
 async function pendingVerification(email:string,intent:FormDataEntryValue|null){
- (await cookies()).set('cr_pending_verification',JSON.stringify({email,intent:intent==='assessment-results'?'assessment-results':undefined}),{httpOnly:true,secure:process.env.NODE_ENV==='production',sameSite:'lax',path:'/',maxAge:1800});
+ (await cookies()).set('cr_pending_verification',JSON.stringify({email,intent:intent==='assessment-results'||intent==='engineering-results'?intent:undefined}),{httpOnly:true,secure:process.env.NODE_ENV==='production',sameSite:'lax',path:'/',maxAge:1800});
  return {verificationRequired:true,email,message:'A six-digit code has been sent to your inbox. Enter it to finish creating your account.'};
 }
 export async function authenticate(mode: 'login' | 'signup', _: AuthState, form: FormData): Promise<AuthState> {
-  if(testingEnabled() && form.get('test_login')==='true'){
-    if(!await startTestAccount(form))return {error:'Choose a test role.'};
-    const destination=(!form.get('account_kind') || form.get('account_kind')==='student')?'/survey':'/community';
+  const testEmail=String(form.get('email')||'').trim().toLowerCase();
+  if(testEmail.endsWith('@collegeradar.test')){
+    if(!testingEnabled() || mode!=='login' || !await startCredentialTestAccount(testEmail,String(form.get('password')||'')))return {error:'Incorrect local test email or password. Test accounts work on localhost only.'};
     revalidatePath('/', 'layout');
-    if(form.get('overlay')==='true')return {success:true,redirectTo:form.get('return_intent')==='assessment-results'?undefined:destination};
-    redirect(destination);
+    return {success:true};
   }
   const email = String(form.get('email') || '').trim().toLowerCase();
   const password = String(form.get('password') || '');
@@ -67,7 +66,7 @@ export async function finishEmailVerification(intent?:string):Promise<AuthState>
  if(error)return {error:'Your email is verified, but your college status could not be checked. Please try again.'};
  (await cookies()).delete('cr_pending_verification');
  revalidatePath('/','layout');
- return {success:true,redirectTo:intent==='assessment-results'?'/#tools':await postLoginDestination()};
+ return {success:true,redirectTo:intent==='engineering-results'?'/engineering-test?results=1':intent==='assessment-results'?'/#tools':await postLoginDestination()};
 }
 
 export async function signOut(): Promise<{error?:string}> {
@@ -78,7 +77,7 @@ export async function signOut(): Promise<{error?:string}> {
     const { error } = await neonAuth.signOut();
     if (error) return {error:'Unable to log out. Please try again.'};
   }
-  for(const name of ['cr_test_account','cr_test_survey','cr_test_messages','cr_test_suggestions','cr_pending_verification'])store.delete(name);
+  for(const name of ['cr_test_account','cr_test_account_sig','cr_test_survey','cr_test_messages','cr_test_suggestions','cr_pending_verification'])store.delete(name);
   store.delete({name:'auth_return_intent',path:'/auth'});
   store.delete({name:'community_onboarding',path:'/auth'});
   // The button performs a full navigation, dropping client caches and live
@@ -89,6 +88,7 @@ export async function signOut(): Promise<{error?:string}> {
 export async function assignRole(_: AuthState, form: FormData): Promise<AuthState> {
   const account = await requireAccount();
   if (account.role !== 'admin') return { error: 'Administrator access is required.' };
+  if(account.test_mode)return {error:'Local admin preview cannot change live accounts.'};
   const id = String(form.get('id') || '');
   const role = form.get('role');
   const college = String(form.get('college_id') || '').trim();
@@ -109,8 +109,8 @@ export async function authenticateWithGoogle(_: AuthState, form: FormData): Prom
   const origin = (await headers()).get('origin');
   if (!origin) return { error: 'Please refresh the page and try again.' };
   const store = await cookies();
-  if (form.get('return_intent') === 'assessment-results') {
-    store.set('auth_return_intent', 'assessment-results', { httpOnly: true, secure: origin.startsWith('https:'), sameSite: 'lax', path: '/auth', maxAge: 600 });
+  if (form.get('return_intent') === 'assessment-results' || form.get('return_intent') === 'engineering-results') {
+    store.set('auth_return_intent', String(form.get('return_intent')), { httpOnly: true, secure: origin.startsWith('https:'), sameSite: 'lax', path: '/auth', maxAge: 600 });
   } else {
     store.delete({ name: 'auth_return_intent', path: '/auth' });
   }
@@ -136,6 +136,7 @@ export async function authenticateWithGoogle(_: AuthState, form: FormData): Prom
 export async function verifyEnrollment(_: AuthState, form: FormData): Promise<AuthState> {
  const account=await requireAccount();
  if(account.role!=='admin')return {error:'Administrator access required.'};
+ if(account.test_mode)return {error:'Local admin preview cannot change live enrollment.'};
  const id=String(form.get('id')||'');
  const until=String(form.get('verified_until')||'');
  if(!/^[0-9a-f-]{36}$/i.test(id))return {error:'Invalid student account.'};
@@ -143,6 +144,6 @@ export async function verifyEnrollment(_: AuthState, form: FormData): Promise<Au
  const client=await authClient();
  const {error}=await client!.rpc('verify_current_enrollment',{target_id:id,valid_until:until?`${until}T23:59:59+05:30`:null});
  if(error)return {error:'Check that this account has a student role and college. Expiry must be in the future and within one year.'};
- revalidatePath('/admin');revalidatePath('/survey');revalidatePath('/survey/results');revalidatePath('/colleges/geck');
+ revalidatePath('/admin');revalidatePath('/survey');revalidatePath('/colleges/geck');
  return {message:until?'Enrollment verification saved.':'Enrollment verification revoked.'};
 }

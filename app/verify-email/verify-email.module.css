@@ -9,3 +9,9 @@
 .card button[type=button]{background:#e9f2eb;color:#175540}
 .card button:disabled{opacity:.6;cursor:wait}
 .card>a:last-child{display:inline-block;color:#175540;text-underline-offset:4px}
+
+:global(html[data-theme=dark]) .card{background:var(--surface);border-color:var(--border);color:var(--ink)}
+:global(html[data-theme=dark]) .card h1,:global(html[data-theme=dark]) .card form label{color:var(--ink)}
+:global(html[data-theme=dark]) .card p{color:var(--muted)}
+:global(html[data-theme=dark]) .card button[type=button]{background:var(--mint);color:var(--green)}
+:global(html[data-theme=dark]) .card>a:last-child{color:var(--green)}

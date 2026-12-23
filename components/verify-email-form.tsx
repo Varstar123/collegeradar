@@ -5,7 +5,7 @@ import {finishEmailVerification} from '@/app/auth/actions';
 import {classifyEmail,normalizeEmail} from '@/lib/email-identity';
 import EmailRecognition from './email-recognition';
 const auth=createAuthClient();
-export default function VerifyEmailForm({initialEmail='',initiallySent=false,intent}:{initialEmail?:string;initiallySent?:boolean;intent?:'assessment-results'}){
+export default function VerifyEmailForm({initialEmail='',initiallySent=false,intent}:{initialEmail?:string;initiallySent?:boolean;intent?:'assessment-results'|'engineering-results'}){
  const [email,setEmail]=useState(initialEmail);const [otp,setOtp]=useState('');
  const [pending,setPending]=useState(false);const [message,setMessage]=useState(initiallySent?'Check your inbox and spam folder for your six-digit code.':'');
  const [error,setError]=useState('');const [sent,setSent]=useState(initiallySent);const [retryAt,setRetryAt]=useState(initiallySent?Date.now()+60000:0);const [remaining,setRemaining]=useState(initiallySent?60:0);

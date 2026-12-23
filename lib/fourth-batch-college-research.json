@@ -1,0 +1,1489 @@
+[
+  {
+    "id": "cee-aec",
+    "website": "https://cearanmula.ac.in/",
+    "address": "Aranmula P.O., Pathanamthitta, Kerala 689533",
+    "overview": "Established in 2014 under CAPE, Government of Kerala. The college publishes KTU affiliation; its 2026-27 disclosure cites AICTE approval for 2025-26.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The disclosure extends Civil and CSE intake tables through 2025-26. Its ECE/EEE tables stop at 2021-22, although the homepage still advertises ECE. Those older branches are not treated as confirmed current admissions; verify the latest approval.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution overview",
+        "url": "https://cearanmula.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026-27",
+        "url": "https://cearanmula.ac.in/wp-content/uploads/2026/03/Mandatory-Disclosure.pdf",
+        "period": "Updated 15 February 2026; last approval 2025-26",
+        "publisher": "College published",
+        "locator": "Department intake and accreditation tables",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "First-year B.Tech fee structure",
+        "url": "https://cearanmula.ac.in/wp-content/uploads/2026/07/B.TECH-FIRST-YEAR-FEE-STRUCTURE.pdf",
+        "period": "2026-27; dated 20 May 2026",
+        "publisher": "College published",
+        "locator": "Single-page scanned schedule",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Historical placement records",
+        "url": "https://cearanmula.ac.in/cgpc/placement-statistics/",
+        "period": "2018-2020 named records",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure labels the listed B.Tech courses Not accredited.",
+      "note": "Some department entries retain much older data. A current NBA award or NAAC grade and validity were not verified.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The signed 2026-27 schedule separates yearly tuition from first-year totals.",
+      "note": "Totals include one-time deposits and funds, not just tuition. SC/ST/OEC payment timing and concessions require confirmation; CEE-paid amounts, hostel and transport should be checked separately.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "2026-27 category",
+        "Yearly tuition",
+        "Listed first-year total"
+      ],
+      "rows": [
+        [
+          "Merit",
+          "Rs. 45,000",
+          "Rs. 67,130"
+        ],
+        [
+          "SC / ST / OEC",
+          "Rs. 45,000",
+          "Rs. 64,130"
+        ],
+        [
+          "Non-KEAM",
+          "Rs. 50,000",
+          "Rs. 72,130"
+        ],
+        [
+          "NRI",
+          "Rs. 1,00,000",
+          "Rs. 1,22,130"
+        ],
+        [
+          "Co-operative staff reserved seat",
+          "Rs. 65,000",
+          "Rs. 87,130"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement-statistics page lists student-employer records for 2018, 2019 and 2020.",
+      "note": "Repeated students and multiple offers prevent treating row count as unique employed graduates. The homepage 100% placement label lacks a verified cohort denominator and is not used as a placement rate.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the published records.",
+      "note": "These are college-published historical records, not guarantees of future visits. Multiple offers, training services and off-campus outcomes are not equivalent to unique campus hires.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Infosys",
+          "2018-2020 records"
+        ],
+        [
+          "Wipro",
+          "2018-2020 records"
+        ],
+        [
+          "TCS",
+          "2018-2020 records"
+        ],
+        [
+          "Techgentsia",
+          "2018-2020 records"
+        ],
+        [
+          "Experion",
+          "2018-2020 records"
+        ],
+        [
+          "IBS Software",
+          "2018-2020 records"
+        ],
+        [
+          "QBurst",
+          "2018-2020 records"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-adr",
+    "website": "https://cea.ac.in/",
+    "address": "Manakkala P.O., Adoor, Pathanamthitta, Kerala 691551",
+    "overview": "Established in October 1995 by IHRD, a Government of Kerala undertaking. The official site publishes KTU affiliation and AICTE approval.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "Five B.Tech branches and intakes are published on the admission page and in the disclosure. Published capacities do not indicate live vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution overview",
+        "url": "https://cea.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech courses and category fees",
+        "url": "https://cea.ac.in/admissions/",
+        "period": "Page links KEAM 2026; fee revision caveat",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure",
+        "url": "https://cea.ac.in/wp-content/uploads/2026/07/02-06-26mandatory-disclosure_2025.pdf",
+        "period": "Contains 2025-26 intake and outcome tables",
+        "publisher": "College published",
+        "locator": "Mechanical Engineering department and accreditation entries",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Career guidance and placement unit",
+        "url": "https://cea.ac.in/placement/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure marks Mechanical Engineering Accredited and records NBA accreditation among its achievements.",
+      "note": "Exact current award validity was not verified. This programme-specific statement is not extended to the other four branches.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The admission page publishes annual category fees and warns of a possible further 5% revision.",
+      "note": "These are the displayed base amounts, not a confirmed final 2026-27 invoice. Extra charges and deposits are separate. The NRI refundable deposit is listed as Rs. 1,25,000.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "Category",
+        "Displayed annual fee"
+      ],
+      "rows": [
+        [
+          "Merit regulated",
+          "Rs. 42,000"
+        ],
+        [
+          "Merit full fee",
+          "Rs. 68,250"
+        ],
+        [
+          "NRI / CSE",
+          "Rs. 1,25,000"
+        ],
+        [
+          "NRI / other branches",
+          "Rs. 1,00,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "CGPU describes interview preparation, campus drives and alumni support; year-labelled placement statistics are presented on the site.",
+      "note": "The narrative still uses an older branch distribution. No consistent, currently verified cohort count or median salary was extracted, so no placement percentage is calculated.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current named employer roster was not verified from the accessible placement text.",
+      "note": "The linked October 2026 brochure timed out during retrieval. Employer logos or unavailable documents are not used to invent recruiter names or hiring counts.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cea",
+    "website": "https://www.ihrd.ac.in/index.php/institutions/engineering-colleges/178-college-of-engineering-attingal",
+    "address": "Near KSRTC Bus Stand, Attingal P.O., Thiruvananthapuram, Kerala 695101",
+    "overview": "An IHRD institution under Government of Kerala, publishing AICTE approval and KTU affiliation. The managing institution profile is used for the official website link because the college site could not be reliably retrieved in this pass.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "IHRD and the indexed college admission page list four B.Tech branches. The college site returned access errors; these are published capacities, not verified current vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "IHRD institution profile",
+        "url": "https://www.ihrd.ac.in/index.php/institutions/engineering-colleges/178-college-of-engineering-attingal",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "Managing institution published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "admission",
+        "title": "Indexed college admission information",
+        "url": "https://ceattingal.ihrd.ac.in/index.php/academics/student/admission-procedure",
+        "period": "2026-27 link in indexed page; live retrieval returned 403",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "placement",
+        "title": "Indexed college placement-cell records",
+        "url": "https://ceattingal.ihrd.ac.in/index.php/activities/placement-cell",
+        "period": "2024-25 and ongoing 2025-26",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      }
+    ],
+    "accreditation": {
+      "summary": "The official sources publish university affiliation and AICTE approval.",
+      "note": "A current programme-specific NBA award or NAAC grade with a verified validity period was not established in this pass. Approval and affiliation do not themselves establish accreditation.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The indexed admission page links 2026-27 fee details, but a complete current fee schedule was not retrieved.",
+      "note": "No fee estimate is substituted. Confirm annual tuition, category, one-time charges and deposits directly with the college before payment.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The indexed placement page contains 2024-25 and ongoing 2025-26 records.",
+      "note": "Its 70% and 40% claims refer to eligible students without a verified denominator. Training-service entries appear in the lists; these claims are not used as whole-cohort employment rates or median salaries.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the published records.",
+      "note": "These are college-published historical records, not guarantees of future visits. Multiple offers, training services and off-campus outcomes are not equivalent to unique campus hires.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Infosys",
+          "Ongoing 2025-26 indexed records"
+        ],
+        [
+          "TCS",
+          "Ongoing 2025-26 indexed records"
+        ],
+        [
+          "White Track Technologies",
+          "Ongoing 2025-26 indexed records"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-cec",
+    "website": "https://www.cectl.ac.in/",
+    "address": "Pallippuram P.O., Alappuzha, Kerala 688541",
+    "overview": "Established under IHRD in 2004. The official site publishes AICTE recognition and KTU affiliation, with a campus at Pallippuram near Vembanad lake.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "Four B.Tech branches are listed. MCA is a separate postgraduate programme and is not counted among the B.Tech branches.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official overview and courses",
+        "url": "https://www.cectl.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admission information",
+        "url": "https://www.cectl.ac.in/index.php/admission-2026-27/b-tech",
+        "period": "NRI admission 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "KEAM admission fee-document link",
+        "url": "https://www.cectl.ac.in/index.php/admission-2026-27/b-tech-keam-admission",
+        "period": "Admission 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Training and placement records",
+        "url": "https://www.cectl.ac.in/index.php/placement",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "records",
+        "title": "2022-2026 batch placement list",
+        "url": "https://www.cectl.ac.in/images/CEC/PLACEMENT/placement_docs/Placement20261.pdf",
+        "period": "2025-26 / 2022-2026 batch",
+        "publisher": "College published",
+        "locator": "Pages 1-2",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2026 admission page states that the CSE B.Tech programme is NBA accredited.",
+      "note": "Exact award validity and renewal were not verified. The statement is programme-specific and is not extended to ECE, EEE or AI and Data Science.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "fees": {
+      "summary": "The KEAM 2026 admission page links Fee Details through a public Drive document.",
+      "note": "The linked fee table was not verified in this pass. A payment portal does not establish a fee amount; obtain the current category-specific schedule including deposits and additional charges.",
+      "sources": [
+        "fees"
+      ]
+    },
+    "placements": {
+      "summary": "The 2022-2026 batch document contains 50 numbered records, including repeated students and entries explicitly marked Training.",
+      "note": "This is not 50 unique employed graduates. Salary numbers have no explicit currency scale in the table and some are undisclosed; no median salary or placement percentage is derived.",
+      "sources": [
+        "records"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the published records.",
+      "note": "These are college-published historical records, not guarantees of future visits. Multiple offers, training services and off-campus outcomes are not equivalent to unique campus hires.",
+      "sources": [
+        "records"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Gadgeon",
+          "2022-2026 batch list"
+        ],
+        [
+          "Mu Sigma",
+          "2022-2026 batch list"
+        ],
+        [
+          "Infosys",
+          "2022-2026 batch list"
+        ],
+        [
+          "Trenser",
+          "2022-2026 batch list"
+        ],
+        [
+          "Vonnue",
+          "2022-2026 batch list"
+        ],
+        [
+          "Gap Blue",
+          "2022-2026 batch list"
+        ],
+        [
+          "Claysys",
+          "2022-2026 batch list"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-pta",
+    "website": "https://cek.ac.in/",
+    "address": "Kadamankulam P.O., Thiruvalla, Pathanamthitta, Kerala 689583",
+    "overview": "College of Engineering Kallooppara is managed by IHRD, Government of Kerala. Its official 2026 announcements describe a new Cyber Physical Systems B.Tech programme approved by AICTE and KTU.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Cyber Physical Systems",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The 2026-27 admission page adds Cyber Physical Systems to the older four-branch course page. Seat-category splits conflict within the admission page; confirm the latest allotment matrix. Intake is not a vacancy count.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college overview",
+        "url": "https://cek.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "2026-27 programmes and tuition",
+        "url": "https://cek.ac.in/admissions-2026-27/",
+        "period": "2026-27 admission page",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Earlier four-branch course list",
+        "url": "https://cek.ac.in/courses/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "CGPU site linked by the college",
+        "url": "https://cgpucek.netlify.app/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "statistics",
+        "title": "CGPU company-wise placement charts",
+        "url": "https://cgpucek.netlify.app/IMAGES%20WEBSITE/gallery.html",
+        "period": "2022 and 2023 charts",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The official sources publish university affiliation and AICTE approval.",
+      "note": "A current programme-specific NBA award or NAAC grade with a verified validity period was not established in this pass. Approval and affiliation do not themselves establish accreditation.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 admission table publishes annual tuition and a separate NRI refundable deposit.",
+      "note": "Tuition excludes other admission charges, hostel and transport. The NRI deposit is Rs. 1,25,000. Conflicting seat-category counts on the page should be checked against the latest allotment matrix.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "2026-27 category",
+        "Annual tuition"
+      ],
+      "rows": [
+        [
+          "Merit lower fee",
+          "Rs. 44,100"
+        ],
+        [
+          "Merit full fee",
+          "Rs. 71,663"
+        ],
+        [
+          "NRI",
+          "Rs. 1,05,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The official-linked CGPU site presents company-wise placement charts for 2022 and 2023.",
+      "note": "The 2023 chart includes training providers and does not establish unique employed students or a cohort denominator. Chart slices are not added to produce a placement rate.",
+      "sources": [
+        "placement",
+        "statistics"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the published records.",
+      "note": "These are college-published historical records, not guarantees of future visits. Multiple offers, training services and off-campus outcomes are not equivalent to unique campus hires.",
+      "sources": [
+        "statistics"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "TCS",
+          "2023 company-wise chart"
+        ],
+        [
+          "Wipro",
+          "2023 company-wise chart"
+        ],
+        [
+          "Virtusa",
+          "2023 company-wise chart"
+        ],
+        [
+          "Quest Global",
+          "2023 company-wise chart"
+        ],
+        [
+          "Cognizant",
+          "2023 company-wise chart"
+        ],
+        [
+          "Infosys",
+          "2023 company-wise chart"
+        ],
+        [
+          "Capgemini",
+          "2023 company-wise chart"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-knp",
+    "website": "https://www.ceknpy.ac.in/",
+    "address": "Thodiyoor P.O., Karunagappally, Kollam, Kerala 690523",
+    "overview": "Established in 2000, this Government of Kerala institution is managed by IHRD. Its admission page publishes KTU affiliation and AICTE approval.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The 2026 page lists four B.Tech branches. It gives ECE intake as 60 but its category split sums to 30; confirm the latest sanctioned-intake and allotment matrix.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution overview",
+        "url": "https://www.ceknpy.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "UG admission 2026",
+        "url": "https://www.ceknpy.ac.in/adm2024",
+        "period": "2026-27 content despite older URL",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "NBA CSE extension letter",
+        "url": "https://www.ceknpy.ac.in/img/mandatory/ceknpy_nba_certi_new.pdf",
+        "period": "Dated 6 July 2021; valid through 30 June 2022",
+        "publisher": "College published",
+        "locator": "Page 1; CSE validity table",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Training and placement records",
+        "url": "https://www.ceknpy.ac.in/campus",
+        "period": "Named records including 2021-22; older combined outcomes",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The linked NBA letter extends CSE accreditation only through 30 June 2022.",
+      "note": "That validity period has ended. The 2026 admission page still labels CSE NBA accredited, but a newer award letter was not verified; current accreditation is not assumed.",
+      "sources": [
+        "nba",
+        "admission"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026 admission page contains conflicting semester fee figures.",
+      "note": "For lower fee it shows Rs. 22,405 and Rs. 23,145; for full fee Rs. 36,187 and Rs. 36,927. These are source conflicts, not a confirmed range or annual quotation. Obtain a written current schedule including extra charges.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The placement page publishes named student-organization records and older branch tables combining placement with higher studies.",
+      "note": "Combined placed/higher-studies counts are not employment rates. Multiple offers and training-service entries appear; no comparable current median salary was verified.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the published records.",
+      "note": "These are college-published historical records, not guarantees of future visits. Multiple offers, training services and off-campus outcomes are not equivalent to unique campus hires.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "TCS",
+          "2021-22 records"
+        ],
+        [
+          "Wipro",
+          "2021-22 records"
+        ],
+        [
+          "Marlabs",
+          "2021-22 records"
+        ],
+        [
+          "CareStack",
+          "2021-22 records"
+        ],
+        [
+          "Infosys",
+          "2021-22 records"
+        ],
+        [
+          "Capgemini",
+          "2021-22 records"
+        ],
+        [
+          "Quest Global",
+          "2021-22 records"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mnr",
+    "website": "https://cemunnar.ac.in/",
+    "address": "Munnar, Idukki, Kerala 685612",
+    "overview": "Established by Government of Kerala in 2000 under CCEK. The current homepage says the college is managed by IHRD and records its handing-over ceremony; the earlier CCEK management description is historical.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The indexed 2026-27 admission page lists four B.Tech branches with 60 seats each. Live retrieval returned 404 during this pass, so confirm the latest approval and vacancies directly.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official overview and management update",
+        "url": "https://cemunnar.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Indexed admission programmes",
+        "url": "https://cemunnar.ac.in/admission/",
+        "period": "2026-27 indexed content; live retrieval returned 404",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "brochure",
+        "title": "Historical admission brochure",
+        "url": "https://www.cemunnar.ac.in/wp-content/uploads/2023/05/brochure.pdf",
+        "period": "KEAM 2023 brochure; indexed excerpt",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "placement",
+        "title": "Indexed placement-record page",
+        "url": "https://cemunnar.ac.in/placement-records/",
+        "period": "Indexed heading BATCH 2026; live retrieval returned 404",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      }
+    ],
+    "accreditation": {
+      "summary": "The official sources publish university affiliation and AICTE approval.",
+      "note": "A current programme-specific NBA award or NAAC grade with a verified validity period was not established in this pass. Approval and affiliation do not themselves establish accreditation.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "An indexed KEAM 2023 brochure lists merit-low Rs. 35,000, merit-high Rs. 65,000 and NRI Rs. 75,000.",
+      "note": "These are historical brochure figures, not a current 2026-27 quotation. Their payment frequency and current charges were not verified from the accessible extract; no total course cost is inferred.",
+      "sources": [
+        "brochure"
+      ]
+    },
+    "placements": {
+      "summary": "The indexed placement page is labelled BATCH 2026, but the live page returned 404 during retrieval.",
+      "note": "No verified current cohort counts, placement percentage or median salary were obtained. The presence of a batch heading alone does not establish outcomes.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A named and dated recruiter roster was not verified from the accessible sources.",
+      "note": "No employer names or hiring counts are inferred from a placement-page heading. Contact the placement office for the dated records.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/fourth-batch/mnr.jpg",
+        "title": "Campus archive",
+        "caption": "Archival campus photograph, 17 June 2011.",
+        "description": "A dated campus view; buildings and surroundings may have changed since this photograph.",
+        "source": "https://commons.wikimedia.org/wiki/File:Munnar_engineering_college.jpg",
+        "credit": "Sivahari",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "capturedOn": "17 June 2011"
+      }
+    ],
+    "photoNote": "Licensed archival campus photograph from 17 June 2011; this is not a current campus-condition assessment."
+  },
+  {
+    "id": "cee-tkr",
+    "website": "https://www.cetkr.ac.in/",
+    "address": "Cheemeni P.O., Kasaragod, Kerala 671313",
+    "overview": "College of Engineering Trikaripur is a CAPE institution under Government of Kerala. The college publishes KTU affiliation and AICTE approval.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The current course list advertises six B.Tech programmes, including two CSE specializations beyond the older directory snapshot. ECE intake differs: 60 on the course page versus 120 on admission procedure. Verify the current approval and allotment matrix.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college site",
+        "url": "https://www.cetkr.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Published programmes and intake",
+        "url": "https://www.cetkr.ac.in/coursesoffered.php",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Admission procedure and conflicting ECE intake",
+        "url": "https://www.cetkr.ac.in/Admission-Procedure.php",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "Regular first-year fee summary",
+        "url": "https://cetkr.ac.in/Fee-Structure.php",
+        "period": "2026-27 regular admissions; separate LET tables",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "csnba",
+        "title": "CSE accreditation statement",
+        "url": "https://cetkr.ac.in/cs.php",
+        "period": "References NBA letter dated 4 April 2024",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "eenba",
+        "title": "EEE accreditation statement",
+        "url": "https://cetkr.ac.in/eee.php",
+        "period": "Published validity ended 30 June 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "iqac",
+        "title": "IQAC office order",
+        "url": "https://www.cetkr.ac.in/uploads/iqac_2026.pdf",
+        "period": "5 January 2026; letterhead NAAC A claim",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement activities 2025-26",
+        "url": "https://www.cetkr.ac.in/Placement-details2025-26.php",
+        "period": "2025-26",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "CSE is stated as NBA accredited through 30 June 2027; the EEE page gives validity only through 30 June 2025.",
+      "note": "The EEE period has ended and renewal was not verified. A January 2026 IQAC letterhead claims NAAC A, but the award cycle and validity were not verified. These claims are not extended to every programme.",
+      "sources": [
+        "csnba",
+        "eenba",
+        "iqac"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 regular-admission summary separates yearly tuition and first-year additional fees.",
+      "note": "The page also contains separate lateral-entry and NRI tables; they are not merged here. First-year additional fees are Rs. 24,725 in this summary. College payment deducts the CEE token already paid; hostel and transport are separate.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "2026-27 regular category",
+        "Annual tuition",
+        "First-year total shown"
+      ],
+      "rows": [
+        [
+          "KEAM / Civil and EEE",
+          "Rs. 50,000",
+          "Rs. 74,725"
+        ],
+        [
+          "KEAM / ECE",
+          "Rs. 55,000",
+          "Rs. 79,725"
+        ],
+        [
+          "KEAM / CSE and CSE specializations",
+          "Rs. 60,000",
+          "Rs. 84,725"
+        ],
+        [
+          "CSE full fee / CB quota",
+          "Rs. 65,000",
+          "Rs. 89,725"
+        ],
+        [
+          "NRI / all courses",
+          "Rs. 1,00,000",
+          "Rs. 1,24,725"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The 2025-26 placement page lists students and organizations across departments.",
+      "note": "Some students have multiple organizations and QSpiders entries are included. No whole-cohort employment rate or verified median salary is derived from this list.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the published records.",
+      "note": "These are college-published historical records, not guarantees of future visits. Multiple offers, training services and off-campus outcomes are not equivalent to unique campus hires.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Infosys",
+          "2025-26 published records"
+        ],
+        [
+          "TCS",
+          "2025-26 published records"
+        ],
+        [
+          "Forbes Marshall",
+          "2025-26 published records"
+        ],
+        [
+          "Prospira India",
+          "2025-26 published records"
+        ],
+        [
+          "Tenneco",
+          "2025-26 published records"
+        ],
+        [
+          "Sutherland",
+          "2025-26 published records"
+        ],
+        [
+          "Inker Robotics",
+          "2025-26 published records"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-vda",
+    "website": "https://www.cev.ac.in/en/",
+    "address": "Mandarathur P.O., Vadakara, Kozhikode, Kerala 673105",
+    "overview": "Established in 1999 as the first engineering college under CAPE, Government of Kerala, and formerly called Co-operative Institute of Technology Vadakara. The campus is at Kurunthodi in Maniyur village.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Information Technology"
+      },
+      {
+        "name": "Civil Engineering"
+      }
+    ],
+    "programmeSource": "brochure",
+    "programmeNote": "The 2026 prospectus cover lists five B.Tech programmes. Current sanctioned branch intakes were not verified; the older disclosure contains historical and supernumerary figures that are not substituted for current capacity.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution overview",
+        "url": "https://www.cev.ac.in/en/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "brochure",
+        "title": "Admission prospectus 2026",
+        "url": "https://www.cev.ac.in/en/wp-content/uploads/2026/08/Prospectus_VDA_compressed-for-3rd-allotment-new.pdf",
+        "period": "2026 cover; contains older internal fee material",
+        "publisher": "College published",
+        "locator": "Page 1; courses and address",
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "ECE accreditation announcement",
+        "url": "https://www.cev.ac.in/en/news/nba-accredited-department-of-electronics-and-communication-engineering/",
+        "period": "Undated announcement; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Older mandatory disclosure",
+        "url": "https://www.cev.ac.in/en/wp-content/uploads/2026/01/Mandatory-Disclosure.pdf",
+        "period": "Internal admission calendar ends October 2023",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "B.Tech fee schedule 2026-27",
+        "url": "https://www.cev.ac.in/en/b-tech-fee-for-2024-25.html",
+        "period": "Page heading 2026-27 despite older URL",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nirf",
+        "title": "Submitted institute data NIRF 2026",
+        "url": "https://www.cev.ac.in/en/wp-content/uploads/2026/02/nirf-2026-1.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      },
+      {
+        "id": "records",
+        "title": "Historical placement details",
+        "url": "https://www.cev.ac.in/en/wp-content/uploads/2026/01/placement-details-latest_compressed.pdf",
+        "period": "Includes 2020-2024 cohort",
+        "publisher": "College published",
+        "locator": "Page 1; named organizations and on/off-campus labels",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The newer homepage, announcement and 2026 prospectus identify ECE as NBA accredited.",
+      "note": "An older disclosure says Not accredited and contains 2023 admission material; it is not used to override the newer announcement. Exact renewed validity was not verified, and this claim is limited to ECE.",
+      "sources": [
+        "home",
+        "nba",
+        "brochure",
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The fee page is internally labelled 2026-27 despite its 2024-25 URL.",
+      "note": "Use the displayed 2026-27 category schedule rather than old fee material embedded in the prospectus. Totals include first-year charges and deposits; confirm CEE payment adjustments and category concessions. Hostel and transport are separate.",
+      "sources": [
+        "fees",
+        "brochure"
+      ],
+      "columns": [
+        "2026-27 category",
+        "Annual tuition",
+        "First-year total shown"
+      ],
+      "rows": [
+        [
+          "Regulated / ECE and IT",
+          "Rs. 55,000",
+          "Rs. 77,470"
+        ],
+        [
+          "Regulated / CSE",
+          "Rs. 60,000",
+          "Rs. 82,470"
+        ],
+        [
+          "Regulated / EEE and Civil",
+          "Rs. 50,000",
+          "Rs. 72,470"
+        ],
+        [
+          "Full fee / CSE only",
+          "Rs. 80,000",
+          "Rs. 1,02,470"
+        ],
+        [
+          "SC / ST / OEC",
+          "Rs. 0",
+          "Rs. 12,470"
+        ],
+        [
+          "Co-operative staff dependants",
+          "Rs. 65,000",
+          "Rs. 87,470"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 submission reports UG four-year outcomes by graduating academic year.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Higher studies remain separate from employment, and median pay refers only to placed graduates.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "205",
+          "44",
+          "Rs. 2,50,000",
+          "6"
+        ],
+        [
+          "2023-24",
+          "111",
+          "83",
+          "Rs. 2,25,000",
+          "5"
+        ],
+        [
+          "2024-25",
+          "101",
+          "90",
+          "Rs. 2,00,000",
+          "10"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the published records.",
+      "note": "These are college-published historical records, not guarantees of future visits. Multiple offers, training services and off-campus outcomes are not equivalent to unique campus hires.",
+      "sources": [
+        "records"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "AarBee Structures",
+          "2020-2024 cohort; on/off-campus records"
+        ],
+        [
+          "Paradigm",
+          "2020-2024 cohort; on/off-campus records"
+        ],
+        [
+          "TCS",
+          "2020-2024 cohort; on/off-campus records"
+        ],
+        [
+          "CybroSis Technologies",
+          "2020-2024 cohort; on/off-campus records"
+        ],
+        [
+          "Speridian",
+          "2020-2024 cohort; on/off-campus records"
+        ],
+        [
+          "JMR Infotech",
+          "2020-2024 cohort; on/off-campus records"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-chn",
+    "website": "https://ceconline.edu/",
+    "address": "Chengannur, Alappuzha, Kerala 689121",
+    "overview": "College of Engineering Chengannur is an IHRD institution. The official B.Tech admission page describes CEE allotment and IHRD-managed NRI admission.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The official B.Tech course and 2026-27 admission pages agree on four branches and published intakes. MCA and doctoral programmes are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college site",
+        "url": "https://ceconline.edu/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admissions and annual tuition",
+        "url": "https://ceconline.edu/b-tech-admissionsnew/",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "Admission-time fee schedule",
+        "url": "https://ceconline.edu/wpdata/admission/2026/FeeDetails2026_27.pdf",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": "Pages 1-2; admission payments and later tuition",
+        "access": "document"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE extension of approval",
+        "url": "https://ceconline.edu/wpdata/document/AICTEAffiliationorder2025.pdf",
+        "period": "2025-26; printed 12 April 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Training and placement cell",
+        "url": "https://ceconline.edu/placement/",
+        "period": "Historical statistics headings through 2022",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The official site publishes an AICTE extension-of-approval document for 2025-26.",
+      "note": "The approval letter does not establish NBA or NAAC accreditation. A current programme-specific award and exact validity were not verified.",
+      "sources": [
+        "approval"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 admission page gives annual tuition by branch group and merit category.",
+      "note": "These are tuition amounts, not admission-time payable totals or full living costs. The separate PDF splits initial payments, later-semester tuition, deposits and additional funds. NRI tuition and the Rs. 1,25,000 refundable deposit are separate.",
+      "sources": [
+        "admission",
+        "fees"
+      ],
+      "columns": [
+        "2026-27 branch group",
+        "Merit lower / year",
+        "Merit full / year"
+      ],
+      "rows": [
+        [
+          "EEE",
+          "Rs. 44,100",
+          "Rs. 77,175"
+        ],
+        [
+          "CSE, CSE AI and ML, ECE",
+          "Rs. 49,613",
+          "Rs. 82,688"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement page describes training and recruitment support and presents historical statistics headings through 2022.",
+      "note": "A current, readable cohort table or median salary was not verified in the accessible page. Older graphics and recruiter logos are not treated as 2026 employment outcomes.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "The accessible placement text has an Our Recruiters heading but no verified named and dated roster.",
+      "note": "No current employer names or hiring counts are inferred from a heading. Obtain a dated placement report from the TPC for comparison.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/fourth-batch/chn.jpg",
+        "title": "Campus archive",
+        "caption": "Archival campus photograph, 4 February 2023.",
+        "description": "A dated campus view; buildings and surroundings may have changed since this photograph.",
+        "source": "https://commons.wikimedia.org/wiki/File:IHRD_college_of_engineering_chengannur.jpg",
+        "credit": "Vachan5678",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "capturedOn": "4 February 2023"
+      }
+    ],
+    "photoNote": "Licensed archival campus photograph from 4 February 2023; this is not a current campus-condition assessment."
+  }
+]

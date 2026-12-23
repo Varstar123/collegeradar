@@ -42,7 +42,7 @@ The active backend is Neon project `solitary-rain-78079814`, branch `production`
 - `components/`: React search, filters, shortlist, dialogs, interest reflection and course filter.
 - `content/`: trusted, repository-owned editorial HTML reused from the prototype; parsed into React elements. Never put user-supplied HTML here.
 - `lib/`: directory data and server-only Neon query/authentication layer.
-- `supabase/migrations/`: preserved historical business schema, applied by the Neon migration runner; `neon/`: Neon-specific migrations.
+- `neon/migrations/application/`: application schema, applied by the Neon migration runner; `neon/`: Neon setup and migrations.
 - `public/`: campus image and research template.
 
 Implementation follows the [Next.js App Router installation guide](https://nextjs.org/docs/app/getting-started/installation) and [Neon Auth Next.js guide](https://neon.com/docs/auth/quick-start/nextjs-api-only).
@@ -83,12 +83,12 @@ College-email ownership alone does not establish current enrollment. After valid
 
 All sign-in paths prompt student accounts (including pending student claims) without a recent response to visit `/survey`; taking the survey is optional and public browsing remains open. Guests, alumni, faculty and parents can read `/survey/results`. GECK's student-review section now uses the real survey results instead of sample testimonials. Results show per-category means, counts and latest response dates. Categories without responses remain unrated; fewer than five responses are labelled limited feedback. Public results include only surveys updated in the previous 12 months from students whose verification is currently valid. Responses are self-selected opinions, not independently audited institutional scores. Raw student IDs and individual survey rows are not publicly readable.
 
-Deployment checks against a test Supabase project: confirm guests cannot read raw surveys or submit; members/faculty/alumni cannot submit; confirmed student accounts need current enrollment verification; cross-college writes fail; scores 0, 11, fractions, strings, unknown categories and missing required categories fail; repeated submission edits one response; category counts exclude unanswered ratings; different colleges remain isolated; revoking/expiring enrollment removes contributions; withdrawal removes the response; email/password, signup confirmation, Google callback and login overlay prompt the survey correctly. Live database and email checks require configured Supabase credentials.
+Deployment checks against a test Neon branch: confirm guests cannot read raw surveys or submit; members/faculty/alumni cannot submit; confirmed student accounts need current enrollment verification; cross-college writes fail; scores 0, 11, fractions, strings, unknown categories and missing required categories fail; repeated submission edits one response; category counts exclude unanswered ratings; different colleges remain isolated; revoking/expiring enrollment removes contributions; withdrawal removes the response; email/password, signup confirmation, Google callback and login overlay prompt the survey correctly. Live database and email checks require configured Neon credentials.
 
 
 ## Temporary local role testing
 
-Local `.env.local` enables `COLLEGERADAR_TEST_MODE=true`. The regular Continue button accepts incomplete details and the selected student, alumni, faculty, Plus Two or parent identity without email verification. In testing mode the login form also shows role choices. Unselected identity defaults to student; an omitted/unmatched college defaults to GECK. Passwords and email values are not stored by test login. Students open the survey immediately. Test messages and ratings use browser cookies only, are labelled testing data, and never write to Supabase or verified aggregates. Messages are limited to 500 characters and a small recent history. Log out or start another test role to clear test data. Set `COLLEGERADAR_TEST_MODE=false` and restart to restore real authentication; production defaults to real authentication unless explicitly opted into testing.
+Local `.env.local` enables `COLLEGERADAR_TEST_MODE=true`. The regular Continue button accepts incomplete details and the selected student, alumni, faculty, Plus Two or parent identity without email verification. In testing mode the login form also shows role choices. Unselected identity defaults to student; an omitted/unmatched college defaults to GECK. Passwords and email values are not stored by test login. Students open the survey immediately. Test messages and ratings use browser cookies only, are labelled testing data, and never write to Neon or verified aggregates. Messages are limited to 500 characters and a small recent history. Log out or start another test role to clear test data. Set `COLLEGERADAR_TEST_MODE=false` and restart to restore real authentication; production defaults to real authentication unless explicitly opted into testing.
 
 
 ## Community suggestion box
@@ -106,3 +106,12 @@ Love, thumbs-up and laughter reactions are real per-account records, with aggreg
 ## Intercollege community
 
 The second community tab is Intercollege, a shared space for student and faculty accounts across colleges (plus administrators). Apply `202610250006_intercollege.sql`. Intercollege messages are stored under `space=intercollege` with no college partition; sender college names come from the trusted profile and appear under the sender's role. Replies, reactions and polls work across colleges within this shared space. Parents, alumni, Plus Two members and guests continue using Global chat and cannot read or contribute to Intercollege. Existing historical college-private messages retain their original access policy and are not moved into the shared space. Local role testing follows the same Intercollege participation rules.
+
+## Local administrator workspace
+
+The localhost admin profile includes college editing, student/message moderation and Community suggestion-prompt management. The Community page also has an admin update portal. See [local admin setup and behavior](docs/local-admin.md). Local credentials and preview data are excluded from Git and deployment file traces.
+
+
+### Engineering discovery exam
+
+The free B.Tech check opens `/engineering-test`: 30 original engineering reasoning questions in 36 minutes, followed by 20 untimed project-interest prompts. Guests can complete the attempt; verified login is required only to open the report. Includes review flags, a question palette, server-enforced deadlines, Neon persistence and reload recovery. This is an exploratory pilot, not a validated assessment. See [research, scoring, privacy and verification](docs/engineering-exam.md). Run `node scripts/verify-engineering-exam.mjs` for state/scoring checks.

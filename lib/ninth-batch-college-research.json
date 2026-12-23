@@ -1,0 +1,1144 @@
+[
+  {
+    "id": "cee-mes",
+    "website": "https://mesce.ac.in/",
+    "address": "Thrikkanapuram South P.O., Kuttippuram, Malappuram, Kerala 679582",
+    "overview": "MES College of Engineering at Kuttippuram publishes engineering, architecture and separate management/computer-application programmes.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 240
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The current admission page lists seven B.Tech branches and these seats. Mechanical remains in older disclosures/navigation but is absent from the current admission list. Applied Electronics and Instrumentation is explicitly withdrawn from 2020-21; B.Arch is separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://mesce.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Admission seats and programmes",
+        "url": "https://mesce.ac.in/admission",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Programme list and withdrawal note",
+        "url": "https://mesce.ac.in/programmes",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025",
+        "url": "https://mesce.ac.in/files/Mandatory_Disclosures_2025.pdf",
+        "period": "2025; includes historical course tables",
+        "publisher": "College published",
+        "locator": "Pages 5-6; annual fees and one-time charges",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://mesce.ac.in/files/NIRF26/MESCEK-NIRF-2026-Engineering-Report.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement cell",
+        "url": "https://mesce.ac.in/placement",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The admission page labels Civil, CSE, ECE and EEE NBA accredited; the programme page records award history.",
+      "note": "Current programme-specific award expiry was not verified. Historic accreditation years and badges are not extended to every newer computing programme.",
+      "sources": [
+        "admission",
+        "courses"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025 disclosure publishes annual quota-specific fees for named branches.",
+      "note": "Historical disclosure figures are not a verified 2026-27 quotation. Management CSE, AI and Data Science and Cyber Security include Rs. 99,000 tuition plus Rs. 25,000 special fee. One-time caution deposit Rs. 10,000 and miscellaneous Rs. 10,480 are additional; hostel costs are separate. No fee is inferred for CSE AI, absent from this fee table.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Branch group",
+        "Management / year",
+        "Merit / year",
+        "NRI / year"
+      ],
+      "rows": [
+        [
+          "Civil; EEE; ECE",
+          "Rs. 85,000",
+          "Rs. 75,000",
+          "Rs. 1,00,000"
+        ],
+        [
+          "CSE; AI and Data Science; Cyber Security",
+          "Rs. 1,24,000",
+          "Rs. 75,000",
+          "Rs. 1,50,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "189",
+          "102",
+          "Rs. 1,80,000",
+          "10"
+        ],
+        [
+          "2023-24",
+          "204",
+          "107",
+          "Rs. 2,39,214",
+          "11"
+        ],
+        [
+          "2024-25",
+          "209",
+          "92",
+          "Rs. 2,82,000",
+          "9"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated verified employer roster in the reviewed placement material was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mgc",
+    "website": "https://www.mgcet.com/",
+    "address": "Vandithadam, Thiruvallam P.O., Thiruvananthapuram, Kerala 695027",
+    "overview": "MG College of Engineering and Polytechnic publishes separate degree and diploma programmes from its Thiruvallam campus.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The department page advertises three four-year B.Tech programmes, each with 60 seats. Diploma AI/ML, Civil, Mechanical and Hotel Management are not extra B.Tech degrees; latest approval and vacancies need confirmation.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.mgcet.com/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Academic programmes and advertised intake",
+        "url": "https://www.mgcet.com/departments",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Admissions 2026-27",
+        "url": "https://www.mgcet.com/admissions",
+        "period": "2026-27 heading; eligibility and scholarship descriptions",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current NBA or NAAC award with programme scope and validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "A current complete branch/quota-specific B.Tech payable schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The reviewed website describes engineering education and admissions but does not establish a dated graduating-cohort result.",
+      "note": "No placement rate, unique hiring count or median salary is inferred from general career promises.",
+      "sources": [
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster with confirmed hiring scope was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-dmc",
+    "website": "https://mdit.ac.in/",
+    "address": "Ulliyeri P.O., Kozhikode, Kerala",
+    "overview": "M. Dasan Institute of Technology was established in 2012 under its memorial co-operative engineering and information technology institution.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Computer Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The disclosure lists eight UG programmes and base seats. Its fee section is for 2025-26; the current intake webpage did not provide a usable table. Confirm the latest approval and vacancies rather than treating older seats as current availability.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://mdit.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure",
+        "url": "https://mdit.ac.in/imgserver/uploads/attachments/mandatory-disclosures_1071e56c-d532-46bf-99ac-70406a769887_0.pdf",
+        "period": "Includes 2025-26 fee schedule",
+        "publisher": "College published",
+        "locator": "Pages 4-5 and 14-15; programmes, accreditation process and fees",
+        "access": "document"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admission information",
+        "url": "https://mdit.ac.in/admissions/btech-admission",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "College placement page",
+        "url": "https://mdit.ac.in/placement",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure describes CSE and ECE NBA applications and SAR submission as ongoing.",
+      "note": "An application is not an accreditation award. A completed programme-specific award with validity or current NAAC certificate was not verified.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The disclosure gives a branch/quota fee matrix for 2025-26 B.Tech admission.",
+      "note": "Payment is due before semester registration, but the numeric matrix does not clearly establish annual versus semester tuition. No four-year total is calculated. A Rs. 10,000 caution deposit is additional. AI/ML NRI is marked not applicable; lower LET rates are separate. Obtain a written current quotation.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "2025-26 branch group",
+        "Government / published fee",
+        "Management / published fee",
+        "NRI / published fee"
+      ],
+      "rows": [
+        [
+          "CSE; Cyber Security",
+          "Rs. 50,000",
+          "Rs. 75,000",
+          "Rs. 1,05,000"
+        ],
+        [
+          "AI and ML",
+          "Rs. 50,000",
+          "Rs. 75,000",
+          "Not applicable"
+        ],
+        [
+          "Civil; EEE; ECE; Mechanical; Electrical and Computer",
+          "Rs. 35,000",
+          "Rs. 75,000",
+          "Rs. 1,05,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "A current current deduplicated graduating-cohort outcome and median salary was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster with confirmed hiring scope was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mee",
+    "website": "https://www.mescet.ac.in/",
+    "address": "Kunnukara P.O., Ernakulam, Kerala 683578",
+    "overview": "MES College of Engineering and Technology at Kunnukara was established in 2011 by the Muslim Educational Society. It is distinct from MES Kuttippuram and MES Chathannoor.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The course page and March 2026 disclosure list these five B.Tech programmes. A Robotics and AI navigation item is not treated as an approved additional degree without a matching programme matrix.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Kunnukara institution website",
+        "url": "https://www.mescet.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Courses offered and seats",
+        "url": "https://www.mescet.ac.in/courses-offered",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure updated March 2026",
+        "url": "https://www.mescet.ac.in/userfiles/Mandatory-Disclosure-2026_new_1.pdf",
+        "period": "Updated 9 March 2026; includes 2025-26 fee waiver references",
+        "publisher": "College published",
+        "locator": "Pages 5-6; programmes, fees and salary claims",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement overview",
+        "url": "https://www.mescet.ac.in/placement-overview",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The reviewed disclosure marks the programme matrix Not Accredited.",
+      "note": "A newer NBA award or institutional NAAC certificate and validity were not verified. AICTE approval and ISO branding are separate from those awards.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The March 2026 disclosure quotes tuition per year by quota.",
+      "note": "Government quota is Rs. 70,000 and management quota Rs. 90,000. These are tuition figures, not a complete payable total; deposits, university fees, hostel and branch/category exceptions require written confirmation.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Quota",
+        "Tuition per year"
+      ],
+      "rows": [
+        [
+          "Government",
+          "Rs. 70,000"
+        ],
+        [
+          "Management",
+          "Rs. 90,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The disclosure gives college-reported average annual salaries by placement year.",
+      "note": "The 2024-25 figure is Rs. 5 lakh; 2023-24 Rs. 4 lakh; 2022-23 Rs. 3.5 lakh. These are averages, not medians, and no matching cohort denominator or verified employment rate is supplied. The placement-support promise is not a 100% whole-cohort result.",
+      "sources": [
+        "disclosure",
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster with verified college hiring scope was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mek",
+    "website": "https://mesitam.ac.in/",
+    "address": "Chathannoor P.O., Kollam, Kerala 691572",
+    "overview": "MES Institute of Technology and Management began in 2009-2010 at Chathannoor. Its website publishes AICTE approval and KTU affiliation.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "Six engineering programmes are advertised. The disclosure separates existing seats from Applied 2026-27 seats, including proposed Civil and Mechanical reductions; applications are not treated as approved intakes. MBA is separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Chathannoor institution website",
+        "url": "https://mesitam.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026-27",
+        "url": "https://mesitam.ac.in/admin/pdf/downloads/mandatorydisclosure.pdf",
+        "period": "2026-27 heading; updated 20 December 2025; last approval 2025-26",
+        "publisher": "College published",
+        "locator": "Pages 9-13; proposed seats, fee examples and placements",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Career guidance and placement cell",
+        "url": "https://mesitam.ac.in/placement.php",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "award",
+        "title": "College accreditation status",
+        "url": "https://mesitam.ac.in/accreditation_status.php",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The disclosure lists NBA-accredited programmes NIL and NAAC accreditation NIL.",
+      "note": "These are the reviewed institution statements, not proof of a later award. Proposed intake changes and accreditation applications do not establish approval or accreditation.",
+      "sources": [
+        "disclosure",
+        "award"
+      ]
+    },
+    "fees": {
+      "summary": "The disclosure provides quota fee examples associated with named last-admitted candidates and years.",
+      "note": "For 2025 it shows government Rs. 30,000, management Rs. 35,000 and NRI Rs. 70,000, but does not establish a universal branch fee, payment frequency or all-inclusive current total. Conditional KEAM-rank tuition waivers on the homepage are not free tuition for all applicants.",
+      "sources": [
+        "disclosure",
+        "home"
+      ]
+    },
+    "placements": {
+      "summary": "The disclosure presents branch placement counts and year-specific minimum, average and maximum salaries.",
+      "note": "The count column lacks a clear year scope; some salary rows are internally inconsistent, including an average exceeding the maximum. Counts are not summed into unique hires or a cohort rate. No median salary is inferred.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current verified dated employer roster in the reviewed readable material was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mge",
+    "website": "https://www.mgmcet.ac.in/",
+    "address": "Pampakuda, Ernakulam, Kerala 686667",
+    "overview": "MGM College of Engineering and Technology is the Pampakuda institution identified by code MGE, separate from MGM Valanchery.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The current indexed college homepage advertises five B.Tech programmes. Its older 2023 disclosure lists different legacy branches; it is not used as a current intake matrix. Diploma courses remain separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Pampakuda college homepage",
+        "url": "https://www.mgmcet.ac.in/",
+        "period": "Indexed official page; direct retrieval failed",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2023",
+        "url": "https://www.mgmcet.ac.in/_files/ugd/d90d18_ccf58f557c2f42f4baa54befc003661f.pdf",
+        "period": "Updated 1 June 2023; historical",
+        "publisher": "College published",
+        "locator": "Pages 4-5; history, programmes and annual fees",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The homepage publishes AICTE approval and KTU affiliation.",
+      "note": "An A+ graphic next to approval branding does not establish a NAAC grade. A current NBA or NAAC award and validity were not verified.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The 2023 disclosure lists historical annual quota fees for its legacy undergraduate courses.",
+      "note": "Government Rs. 49,000, management Rs. 75,000 and NRI Rs. 90,000 are not a verified 2026-27 quote or automatically applicable to newer AI/ML and Cyber Security branches. Confirm the complete current schedule.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "placements": {
+      "summary": "A current dated college-specific graduating-cohort outcome and median salary was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster beyond broad industry-partner claims was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-ccv",
+    "website": "https://www.mgmtc.in/",
+    "address": "Athippatta, Edayur P.O., Valanchery, Malappuram, Kerala",
+    "overview": "MGM Technological Campus at Valanchery is the directory institution identified by CCV. Its engineering information must be kept separate from the Pampakuda campus.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The current campus webpage advertises these five B.Tech courses, but contains shared MGM College branding. Campus-specific approved nomenclature and sanctioned intakes were not verified; the list remains advertised rather than an independently confirmed approval matrix.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Valanchery campus website",
+        "url": "https://www.mgmtc.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "group",
+        "title": "MGM group campus directory",
+        "url": "https://mgmschool.com/",
+        "period": "Group-published Valanchery and Pampakuda descriptions",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current campus-specific NBA or NAAC award and validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "A current Valanchery-specific branch/quota fee quotation was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "placements": {
+      "summary": "The reviewed campus website describes industry interaction and career opportunities.",
+      "note": "Group-wide claims and Pampakuda results are not attributed to CCV. No dated Valanchery cohort count, employment rate or median salary was verified.",
+      "sources": [
+        "home",
+        "group"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated Valanchery-specific employer roster was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-vpe",
+    "website": "https://www.mahagurutech.ac.in/",
+    "address": "Kattachira, Pallickal P.O., Mavelikkara, Alappuzha, Kerala 690503",
+    "overview": "Mahaguru Institute of Technology is a private engineering institution established in 2009. The 2026-27 approval lists KTU as affiliating university.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "approval",
+    "programmeNote": "The 2026-27 AICTE approval lists seven engineering UG programmes. Postgraduate engineering and MBA are separate; approved seats do not indicate remaining vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.mahagurutech.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE approval 2026-27",
+        "url": "https://www.mahagurutech.ac.in/NewWebsite/documents/Accreditation/aicteEOA/EOA2026-27.pdf",
+        "period": "9 April 2026; printed 17 April 2026",
+        "publisher": "College published",
+        "locator": "Pages 1-2; UG matrix",
+        "access": "document"
+      },
+      {
+        "id": "naac",
+        "title": "NAAC second-cycle certificate",
+        "url": "https://www.mahagurutech.ac.in/NewWebsite/documents/Accreditation/NAACB++Certificate.pdf",
+        "period": "14 November 2024; valid through 13 November 2029",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "CSE NBA award",
+        "url": "https://www.mahagurutech.ac.in/NewWebsite/documents/Accreditation/NBACSE2024.pdf",
+        "period": "6 December 2023; validity ended 30 June 2026",
+        "publisher": "College published",
+        "locator": "Page 1; CSE and validity",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF engineering submission 2026",
+        "url": "https://www.mahagurutech.ac.in/NewWebsite/documents/NIRF/DCSReports/Engineering2026.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "Page 1; UG four-year outcomes",
+        "access": "document"
+      },
+      {
+        "id": "admission",
+        "title": "Prospectus 2026-27",
+        "url": "https://www.mahagurutech.ac.in/NewWebsite/documents/Admission/MITBrochure2026.pdf",
+        "period": "2026-27; scanned brochure",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement cell and student outcomes",
+        "url": "https://www.mahagurutech.ac.in/placement.php",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The NAAC certificate awards B++ with CGPA 2.98, valid through 13 November 2029.",
+      "note": "The reviewed CSE NBA award ended 30 June 2026. A DCS assessment report does not establish renewal, and the CSE award is not extended to all programmes.",
+      "sources": [
+        "naac",
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "A current complete current branch/quota-specific fee quotation was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "admission"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 engineering submission reports UG four-year graduating-cohort outcomes.",
+      "note": "These are institution-submitted figures, not an independent audit or NIRF rank. Median annual salary covers placed graduates; higher studies and postgraduate outcomes remain separate. The 2023-24 salary cell prints 270000 but its words say two lakh sixty thousand; the numeric value is reproduced with this source inconsistency flagged.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "38",
+          "11",
+          "Rs. 2,60,000",
+          "5"
+        ],
+        [
+          "2023-24",
+          "39",
+          "17",
+          "Rs. 2,70,000",
+          "3"
+        ],
+        [
+          "2024-25",
+          "62",
+          "39",
+          "Rs. 2,60,000",
+          "3"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the college-published evidence.",
+      "note": "Historical student outcomes, employer visits and alumni destinations do not guarantee future recruitment. Training partners are not automatically hiring employers.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "Tata Consultancy Services",
+          "College-published B.Tech AI/ML 2022-26 student outcome cards"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mec",
+    "website": "https://www.malabarcet.ac.in/",
+    "address": "Desamangalam, Pallur P.O., Thrissur, Kerala 679532",
+    "overview": "Malabar College of Engineering and Technology is the Desamangalam institution, distinct from Malabar Institute of Technology at Kannur.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Mechatronics Engineering"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Biomedical Engineering"
+      },
+      {
+        "name": "Electronics and Computer Engineering"
+      }
+    ],
+    "programmeSource": "home",
+    "programmeNote": "The current site advertises these five B.Tech programmes. Latest sanctioned intakes were not verified; older traditional branch listings and generic seat cards are not substituted for a dated approval matrix. BCA, BBA and M.Tech are separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Desamangalam institution and programme navigation",
+        "url": "https://www.malabarcet.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "identity",
+        "title": "District administration college directory",
+        "url": "https://thrissur.nic.in/en/public-utility/malabar-college-of-engineering-and-technology/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "District administration",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current current NBA or NAAC award with verified validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "A current complete current quota-specific engineering fee schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "placements": {
+      "summary": "The homepage includes a student-placement heading and career-oriented programme advertising.",
+      "note": "No dated cohort table, unique employment count or median salary was verified. Its vision of becoming autonomous is not treated as an already conferred autonomous status.",
+      "sources": [
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named hiring-employer roster was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "home"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-mlt",
+    "website": "https://mitkannur.ac.in/",
+    "address": "Anjarakandy Integrated Campus, Anjarakandy P.O., Kannur, Kerala 670612",
+    "overview": "Malabar Institute of Technology is a private engineering institution established in 2010. Its published AICTE approval identifies KTU affiliation.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 15
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "approval",
+    "programmeNote": "The published approval is for 2025-26, not a verified 2026-27 matrix. It lists seven B.Tech programmes and EEE intake reduced to 15. Confirm latest approved seats and current vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official Kannur institution website",
+        "url": "https://mitkannur.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE approval 2025-26",
+        "url": "https://mitkannur.ac.in/wp-content/uploads/2026/03/EOA-Report-2025-26-1.pdf",
+        "period": "3 January 2025; 2025-26 despite March 2026 upload",
+        "publisher": "College published",
+        "locator": "Pages 1-2; UG courses and reduced intake footnote",
+        "access": "document"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure updated February 2026",
+        "url": "https://mitkannur.ac.in/pdf/FINAL.pdf",
+        "period": "Updated 26 February 2026; last approval 2025-26",
+        "publisher": "College published",
+        "locator": null,
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current NBA or NAAC award with verified programme scope and validity was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "A current current branch/quota-specific tuition and complete payable schedule was not verified from the reviewed official material.",
+      "note": "Confirm the admission year, programme and scope directly with the college. No estimate or group-wide claim is substituted for verified college-specific evidence.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "placements": {
+      "summary": "The homepage publishes individual student placement examples.",
+      "note": "These undated examples do not establish a graduating-cohort employment rate or median salary. Alumni testimonials and recruiter logos are not counted as additional hires.",
+      "sources": [
+        "home"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected organizations named in the college-published evidence.",
+      "note": "Historical student outcomes, employer visits and alumni destinations do not guarantee future recruitment. Training partners are not automatically hiring employers.",
+      "sources": [
+        "home"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence scope"
+      ],
+      "rows": [
+        [
+          "Mark Developers",
+          "Undated college-published student placement examples"
+        ],
+        [
+          "Leader Investment Group",
+          "Undated college-published student placement examples"
+        ],
+        [
+          "Technologics Global",
+          "Undated college-published student placement examples"
+        ],
+        [
+          "SMEC Industry Automation",
+          "Undated college-published student placement examples"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  }
+]

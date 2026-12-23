@@ -1,0 +1,54 @@
+[
+  {
+    "collegeId": "cee-awh",
+    "src": "/assets/first-ten/campus-0.jpg",
+    "title": "The campus in 2007",
+    "caption": "AWH Engineering College, photographed 18 September 2007; archival view, not a record of current conditions.",
+    "source": "https://commons.wikimedia.org/wiki/File:AWH_Engineering_College,_Kuttikkattoor,_Kerala,_India.jpg",
+    "credit": "Hariskite",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "capturedOn": "2007-09-18",
+    "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/3/3d/AWH_Engineering_College%2C_Kuttikkattoor%2C_Kerala%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "collegeId": "cee-asi",
+    "src": "/assets/first-ten/campus-1.jpg",
+    "title": "The entrance in 2012",
+    "caption": "Adi Shankara Institute gate, photographed 12 March 2012; archival view.",
+    "source": "https://commons.wikimedia.org/wiki/File:Adi_Sankara_Institute_of_science_and_Technology_Gate.JPG",
+    "credit": "Ranjithsiji",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "capturedOn": "2012-03-12",
+    "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Adi_Sankara_Institute_of_science_and_Technology_Gate.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "collegeId": "cee-ajc",
+    "src": "/assets/first-ten/campus-2.jpg",
+    "title": "Around the campus",
+    "caption": "Amal Jyothi campus, photographed 12 December 2024.",
+    "source": "https://commons.wikimedia.org/wiki/File:Amal_Jyothi_College_of_Engineering_Kanjirappally_Campus_DSC_9457.jpg",
+    "credit": "Ranjithsiji",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "capturedOn": "2024-12-12",
+    "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Amal_Jyothi_College_of_Engineering_Kanjirappally_Campus_DSC_9457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  },
+  {
+    "collegeId": "cee-bjk",
+    "src": "/assets/first-ten/campus-3.jpg",
+    "title": "Kollam campus from above",
+    "caption": "Bishop Jerome Institute, photographed 26 October 2014; archival view.",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bishop_Jerome_Institute,_Kollam.jpg",
+    "credit": "Arunvrparavur",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "capturedOn": "2014-10-26",
+    "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/5/56/Aerial_view_of_Bishop_Jerome_Institute%2C_Kollam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+  }
+]

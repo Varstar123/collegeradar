@@ -93,3 +93,11 @@
 @media(max-width:600px){.assessment h2{font-size:25px}.assessment .intro{font-size:12px;margin-bottom:16px}.progress{margin-bottom:18px}.question legend{font-size:18px;line-height:1.5}.questionType{margin-bottom:14px;font-size:11px}.areaIcon{width:36px;height:36px;flex-basis:36px;border-radius:12px}.areaIcon svg{width:21px;height:21px}.options{gap:9px}.option{font-size:13px;padding:12px 10px;gap:8px;min-height:61px}.option input{width:16px;height:16px;flex-basis:16px}.option[data-unsure=true]{font-size:11px}.navigation{margin-top:20px}.primary,.secondary{font-size:12px;padding:11px 14px;gap:9px}.primary{max-width:75%}.branch{padding:18px}.assessment .branch h3{font-size:18px}.signals{gap:6px 13px}.summary{gap:7px 16px}.summary strong{font-size:17px}.tableWrap th,.tableWrap td{font-size:11px;padding:9px 5px}.assessment .note{font-size:10px}.explore{width:100%}}
 @media(max-width:360px){.options{grid-template-columns:1fr}.option{min-height:48px}.assessment h2{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.questionPanel{animation:none}.option,.primary,.secondary,.explore,.progress progress::-webkit-progress-value{transition:none}.option:hover,.primary:enabled:hover,.explore:hover{transform:none}}
+
+:global(html[data-theme=dark]) .assessment{--assessment-green:#8cdbb2;--assessment-ink:#e5f0e9;--assessment-muted:#a8bbb0}
+:global(html[data-theme=dark]) .option,:global(html[data-theme=dark]) .branch,:global(html[data-theme=dark]) .summary{background:var(--surface);border-color:var(--border);color:var(--ink)}
+:global(html[data-theme=dark]) .option:hover,:global(html[data-theme=dark]) .option[data-selected=true],:global(html[data-theme=dark]) .option[data-unsure=true][data-selected=true]{background:#2f503a;border-color:#84ba8a;color:var(--ink)}
+:global(html[data-theme=dark]) .option[data-unsure=true],:global(html[data-theme=dark]) .secondary,:global(html[data-theme=dark]) .radar,:global(html[data-theme=dark]) .tableWrap thead th{background:var(--surface-raised);color:var(--ink);border-color:var(--border)}
+:global(html[data-theme=dark]) .primary,:global(html[data-theme=dark]) .explore{background:#287b58;color:#fff}
+:global(html[data-theme=dark]) .branch h4,:global(html[data-theme=dark]) .signals strong{color:var(--ink)}
+:global(html[data-theme=dark]) .preparingEyebrow{color:#f4b77b}

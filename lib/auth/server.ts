@@ -5,6 +5,7 @@ import { databaseClient } from '@/lib/neon/database';
 import { cache } from 'react';
 import { redirect } from 'next/navigation';
 import { connection } from 'next/server';
+import {cookies} from 'next/headers';
 import { testAccount } from './testing';
 import type { Account } from './roles';
 import {classifyEmail} from '@/lib/email-identity';
@@ -12,7 +13,8 @@ import {classifyEmail} from '@/lib/email-identity';
 export async function authClient() {
   if (!process.env.NEON_AUTH_BASE_URL || !process.env.DATABASE_URL) return null;
   await connection();
-  const {data: session, error} = await neonAuth.getSession();
+  const hasSession=(await cookies()).getAll().some(cookie=>Boolean(cookie.value)&&['neon-auth.session_token','__Secure-neon-auth.session_token'].includes(cookie.name));
+  const {data: session, error} = hasSession?await neonAuth.getSession():{data:null,error:null};
   if (error) throw new Error('Your account session could not be verified. Please try again.');
   let user = session?.user ? await synchronizeIdentity(session.user) : null;
   const database = () => databaseClient(user?.id ?? null);
@@ -48,7 +50,7 @@ export const getAccount = cache(async (): Promise<Account | null> => {
   const { data: { user } } = await client.auth.getUser();
   if (!user) return null;
   if(user.email_confirmed_at){const result=await client.rpc('verify_student_membership');if(result.error)throw new Error('College membership could not be checked. Please try again.');}
-  const { data, error } = await client.from('profiles').select('id, display_name, role, college_id, account_kind, requested_college, student_verified_until').eq('id', user.id).single();
+  const { data, error } = await client.from('profiles').select('id, display_name, role, college_id, account_kind, requested_college, student_verified_until, community_muted_until, community_suspended_until, community_access_version').eq('id', user.id).single();
   if (error) throw new Error('Your account profile could not be loaded. Please try again or contact support.');
   const identity=classifyEmail(user.email);
   return { ...data, email_verified: Boolean(user.email_confirmed_at),email_identity:identity,college_email_verified:identity.kind==='college' && Boolean(user.email_confirmed_at) } as Account;
@@ -62,11 +64,5 @@ export async function requireAccount() {
 
 
 export async function postLoginDestination() {
- const account=await getAccount();
- if(!account || (account.role !== 'student' && account.account_kind !== 'student')) return '/community';
- if(account.test_mode)return '/survey';
- const client=await authClient();
- const {data,error}=await client!.from('college_surveys').select('updated_at').eq('student_id',account.id).maybeSingle();
- if(error || !data || Date.parse(data.updated_at)<Date.now()-365*24*60*60*1000) return '/survey';
  return '/community';
 }

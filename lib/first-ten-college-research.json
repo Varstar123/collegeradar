@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "cee-mhp",
+    "website": "https://acetvm.com/",
+    "address": "Thiruvallam P.O., Thiruvananthapuram, Kerala 695027",
+    "overview": "A self-financing engineering college in Thiruvallam, established in 2013 by Manarul Huda Trust.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Aeronautical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "name": "Mechatronics Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "2026-27 admission seat matrix. Figures are published total first-year seats, not seats remaining. Check the current allotment notice before applying.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College introduction",
+        "url": "https://acetvm.com/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "Admission and fee instructions",
+        "url": "https://acetvm.com/admission/",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "2025 placement records",
+        "url": "https://bmwordpress.s3.ap-south-1.amazonaws.com/acetvm/2025/12/10130814/Placements-2021-2025.pdf",
+        "period": "2025 graduating batch",
+        "publisher": "College published",
+        "locator": "Pages 1-2",
+        "access": "document"
+      },
+      {
+        "id": "cgpu",
+        "title": "Career guidance and placement unit",
+        "url": "https://acetvm.com/placement-cell/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A programme-specific NBA award and current validity period were not established in the reviewed sources.",
+      "note": "AICTE approval, university affiliation and institutional NAAC assessment are separate from programme-level NBA accreditation. Do not infer an NBA award from a general approval claim.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 reporting instructions refer students to their CEE allotment memo for annual tuition and special fees.",
+      "note": "The full annual charge is not published on this page. One-time charges require an admission-office quotation; hostel and other costs are not included below.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "Published item",
+        "Amount / basis"
+      ],
+      "rows": [
+        [
+          "Annual tuition + special fee",
+          "As shown on the CEE allotment memo"
+        ],
+        [
+          "TFW special fee",
+          "Rs. 27,500"
+        ],
+        [
+          "Value-added courses and special facilities",
+          "Rs. 10,000; applicable to all students"
+        ],
+        [
+          "One-time charges",
+          "Contact the admission office"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The college publishes a 2025 list of student-employer records with on-campus/off-campus labels. Some students appear more than once.",
+      "note": "These are placement-list entries, not a deduplicated count of employed graduates. No cohort denominator or median salary is supplied; a placement percentage cannot be calculated. The CGPU 100% statement is a goal, not a measured result.",
+      "sources": [
+        "placement",
+        "cgpu"
+      ]
+    },
+    "recruiters": {
+      "summary": "Examples from the 2025 student-employer list, preserving the recorded recruitment mode.",
+      "note": "Historical records do not promise future recruitment or an offer. The list also contains training/placement providers; it is not a list of guaranteed core-engineering jobs.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Recorded mode / period"
+      ],
+      "rows": [
+        [
+          "Aero Connections",
+          "On campus / 2025"
+        ],
+        [
+          "HCL",
+          "On campus / 2025"
+        ],
+        [
+          "Sutherland",
+          "On and off campus / 2025"
+        ],
+        [
+          "Tech Mahindra",
+          "Off campus / 2025"
+        ],
+        [
+          "Schneider Electric Global",
+          "Off campus / 2025"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus image with a verified reuse licence was added in this research pass. See the official website for campus photographs."
+  },
+  {
+    "id": "cee-awh",
+    "website": "https://awhengg.org/",
+    "address": "Kuttikkattoor, Kozhikode, Kerala 673008",
+    "overview": "Established in 2001 and managed by the Association for Welfare of Handicapped. The college publishes AICTE approval and KTU affiliation details.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "The 2026 mandatory disclosure lists six B.Tech programmes and these first-year intakes. Older CEE rounds may contain fewer branches.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College introduction and contact",
+        "url": "https://awhengg.org/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026",
+        "url": "https://awhengg.org/media/downloads-file/MANDATORY_DISCLOSURE_2026.pdf",
+        "period": "2026",
+        "publisher": "College published",
+        "locator": "Programmes table",
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "fees",
+        "title": "Admission procedure and quota fees",
+        "url": "https://website.awhengg.org/admission-procedure/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "mechanical",
+        "title": "Mechanical department placement records",
+        "url": "https://website.awhengg.org/department-details/6/",
+        "period": "2020-2024 graduating batch",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2026 programme table marks Civil and CSE accredited; the homepage advertises a 2025-2028 NBA period.",
+      "note": "The same disclosure also retains an ongoing-accreditation sentence. A programme award letter with exact start/end dates was not verified, so the banner is not treated as a certificate for every branch.",
+      "sources": [
+        "home",
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "Published tuition figures differ between the admission page and the 2026 disclosure. They are presented as a source conflict, not a confirmed payable fee.",
+      "note": "The admission table does not specify an academic year or fee period. The disclosure lists Rs. 50,000 government-quota tuition for every UG branch, while the admission page lists Rs. 75,000 for CSE and AI/Data Science. Obtain a dated, quota-specific quotation before payment.",
+      "sources": [
+        "fees",
+        "disclosure"
+      ],
+      "columns": [
+        "Admission-page branch group",
+        "Government / Management / NRI"
+      ],
+      "rows": [
+        [
+          "Civil, Mechanical, Electrical",
+          "Rs. 50,000 / 50,000 / 75,000"
+        ],
+        [
+          "Electronics and Communication",
+          "Rs. 50,000 / 75,000 / 1,00,000"
+        ],
+        [
+          "CSE and AI/Data Science",
+          "Rs. 75,000 / 1,00,000 / 1,25,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The Mechanical department publishes named job records for its 2020-2024 batch.",
+      "note": "This is department-level evidence, not a whole-college placement rate. No consistent graduating-cohort denominator, unique college-wide placement count or median salary was verified.",
+      "sources": [
+        "mechanical"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected employers in the Mechanical department 2020-2024 list.",
+      "note": "Evidence is limited to the named Mechanical batch and does not establish current recruitment agreements.",
+      "sources": [
+        "mechanical"
+      ],
+      "columns": [
+        "Employer",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Forbes Marshall",
+          "Mechanical / 2020-2024"
+        ],
+        [
+          "Veekesy Elastomers",
+          "Mechanical / 2020-2024"
+        ],
+        [
+          "ETA Technologies",
+          "Mechanical / 2020-2024"
+        ],
+        [
+          "Kairali Steels and Alloys",
+          "Mechanical / 2020-2024"
+        ]
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/first-ten/campus-0.jpg",
+        "title": "The campus in 2007",
+        "caption": "AWH Engineering College, photographed 18 September 2007; archival view, not a record of current conditions.",
+        "source": "https://commons.wikimedia.org/wiki/File:AWH_Engineering_College,_Kuttikkattoor,_Kerala,_India.jpg",
+        "credit": "Hariskite",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "capturedOn": "2007-09-18",
+        "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence."
+      }
+    ],
+    "photoNote": "The campus photograph is an attributed Wikimedia Commons image under its stated Creative Commons licence. Its capture date is shown; older images do not establish current campus conditions."
+  },
+  {
+    "id": "cee-asi",
+    "website": "https://www.adishankara.ac.in/",
+    "address": "Vidya Bharathi Nagar, Mattoor, Kalady, Ernakulam, Kerala 683574",
+    "overview": "A self-financing institute in Kalady, established in 2001 and managed by Adi Sankara Trust. Its UG page lists KTU-affiliated B.Tech programmes.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electronics and Biomedical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Robotics and Automation",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "College-published first-year intakes; lateral-entry places are separate. The course page is undated, so confirm the admission-year approval before applying.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Institution and contact",
+        "url": "https://www.adishankara.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Undergraduate programmes",
+        "url": "https://www.adishankara.ac.in/site/ug-programs",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "NBA programme award",
+        "url": "https://www.adishankara.ac.in/images/iqac-nba-uploads/nba5.pdf",
+        "period": "Letter dated 2 January 2026",
+        "publisher": "NBA letter hosted by college",
+        "locator": "Page 1",
+        "access": "document"
+      },
+      {
+        "id": "iqac",
+        "title": "IQAC and Civil accreditation",
+        "url": "https://www.adishankara.ac.in/iqac",
+        "period": "Civil award 2024-2027",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "B.Tech admission fee schedule",
+        "url": "https://www.adishankara.ac.in/images/files/1168/FeeStructure2026Admission.pdf",
+        "period": "2026 admissions",
+        "publisher": "College published",
+        "locator": "Page 2; regular entry",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF 2025 Engineering submission",
+        "url": "https://www.adishankara.ac.in/images/files/950/Engineering_NIRF%202025.pdf",
+        "period": "Graduating years 2021-22 to 2023-24",
+        "publisher": "College published",
+        "locator": "Page 1; four-year UG",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The January 2026 NBA letter covers CSE, ECE, Mechanical and EEE under Tier II. The IQAC page separately lists Civil through June 2027.",
+      "note": "The letter covers 1 July-31 December 2025 and 1 January 2026-31 December 2028 for its four listed programmes. It does not extend to the AI, Data Science, Biomedical or Robotics programmes by association.",
+      "sources": [
+        "nba",
+        "iqac"
+      ],
+      "columns": [
+        "Programme group",
+        "Published validity"
+      ],
+      "rows": [
+        [
+          "CSE, ECE, Mechanical, EEE",
+          "Through 31 December 2028 / Tier II"
+        ],
+        [
+          "Civil",
+          "Through 30 June 2027 / IQAC-listed award"
+        ]
+      ]
+    },
+    "fees": {
+      "summary": "Regular-entry B.Tech annual fees and listed admission totals from the 2026 schedule.",
+      "note": "Admission totals include the schedule's additional charges and refundable deposit; they are not four-year totals. Uniform is extra, university fees may change, and SC/ST/OEC has separate payment conditions. Lateral entry has a separate table.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Quota / branch group",
+        "Annual fee",
+        "Listed admission total"
+      ],
+      "rows": [
+        [
+          "Government / except Civil",
+          "Rs. 82,500",
+          "Rs. 1,08,420"
+        ],
+        [
+          "Government / Civil",
+          "Rs. 40,000",
+          "Rs. 65,920"
+        ],
+        [
+          "Management / CSE, CSE-AI, CSE-DS",
+          "Rs. 1,25,000",
+          "Rs. 1,50,920"
+        ],
+        [
+          "Management / EBE, ECE, Robotics",
+          "Rs. 1,05,000",
+          "Rs. 1,30,920"
+        ],
+        [
+          "Management / Civil, EEE, Mechanical",
+          "Rs. 95,000",
+          "Rs. 1,20,920"
+        ],
+        [
+          "NRI / CSE group",
+          "Rs. 1,62,500",
+          "Rs. 1,88,420"
+        ],
+        [
+          "NRI / other listed branches",
+          "Rs. 1,37,500",
+          "Rs. 1,63,420"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "College-submitted NIRF 2025 outcomes for all four-year UG programmes combined. Median salary is annual pay among placed graduates.",
+      "note": "Graduates means students completing within the stipulated duration; placed counts are students, not offers. These are historical, college-submitted outcomes, not an independent audit or branch-specific prediction.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduates",
+        "Placed students",
+        "Median / year",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2023-24",
+          "257",
+          "161",
+          "Rs. 3,50,000",
+          "21"
+        ],
+        [
+          "2022-23",
+          "242",
+          "183",
+          "Rs. 3,50,000",
+          "5"
+        ],
+        [
+          "2021-22",
+          "229",
+          "210",
+          "Rs. 3,60,000",
+          "7"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A dated recruiter list tied to the reported UG cohorts was not verified in this pass.",
+      "note": "Industry MoUs, training partners and alumni employers are not automatically campus recruiters. No company list is inferred from those relationships.",
+      "sources": [
+        "nirf"
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/first-ten/campus-1.jpg",
+        "title": "The entrance in 2012",
+        "caption": "Adi Shankara Institute gate, photographed 12 March 2012; archival view.",
+        "source": "https://commons.wikimedia.org/wiki/File:Adi_Sankara_Institute_of_science_and_Technology_Gate.JPG",
+        "credit": "Ranjithsiji",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "capturedOn": "2012-03-12",
+        "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence."
+      }
+    ],
+    "photoNote": "The campus photograph is an attributed Wikimedia Commons image under its stated Creative Commons licence. Its capture date is shown; older images do not establish current campus conditions."
+  },
+  {
+    "id": "cee-atp",
+    "website": "https://ahalia.ac.in/",
+    "address": "Kozhippara P.O., Palakkad, Kerala 678557",
+    "overview": "Ahalia School of Engineering and Technology is part of the Ahalia campus in Palakkad. The college publishes AICTE approval and KTU affiliation information.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The admission eligibility page lists these six B.Tech branches. It does not supply an admission-year intake matrix.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College and campus information",
+        "url": "https://ahalia.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech admissions and programmes",
+        "url": "https://ahalia.ac.in/admissions/eligibility/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "nba",
+        "title": "NBA accreditation letter",
+        "url": "https://ahalia.ac.in/wp-content/uploads/2026/04/NBA-Accreditation-Certificate-2026.pdf",
+        "period": "Letter dated 6 April 2026",
+        "publisher": "NBA letter hosted by college",
+        "locator": "Page 1",
+        "access": "document"
+      },
+      {
+        "id": "fees",
+        "title": "Published fee structure",
+        "url": "https://ahalia.ac.in/admissions/fee-structure/",
+        "period": "Admissions 2025-26",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placements",
+        "title": "Batch placement statistics",
+        "url": "https://ahalia.ac.in/wp-content/uploads/2026/01/PLACEMENT-STATISTICS-2025-BATCH-1.pdf",
+        "period": "2022-2025 batches",
+        "publisher": "College published",
+        "locator": "Pages 1-4",
+        "access": "document"
+      }
+    ],
+    "accreditation": {
+      "summary": "The April 2026 NBA letter accredits Computer Science and Engineering and Electronics and Communication Engineering under Tier II.",
+      "note": "Validity is 1 January 2026 to 31 December 2028, subject to approval conditions. This is programme accreditation; it is not a blanket award for all six branches.",
+      "sources": [
+        "nba"
+      ],
+      "columns": [
+        "Programme",
+        "Validity / basis"
+      ],
+      "rows": [
+        [
+          "Computer Science and Engineering",
+          "1 January 2026-31 December 2028 / Tier II"
+        ],
+        [
+          "Electronics and Communication Engineering",
+          "1 January 2026-31 December 2028 / Tier II"
+        ]
+      ]
+    },
+    "fees": {
+      "summary": "The fee page is explicitly for 2025-26 admissions. These are historical published figures, not a confirmed 2026-27 quotation.",
+      "note": "Totals include the listed special/admission/deposit charges; transport, hostel and university exam fees are separate. The AI/ML management table has a mismatch between later-year tuition rows and stated totals, so those later-year totals are not reproduced. A separate CSE table was not found.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Branch / quota",
+        "First-year tuition",
+        "Published first-year total"
+      ],
+      "rows": [
+        [
+          "Civil / all listed quotas",
+          "Rs. 15,000",
+          "Rs. 69,050"
+        ],
+        [
+          "EEE / all listed quotas",
+          "Rs. 15,000",
+          "Rs. 69,050"
+        ],
+        [
+          "Mechanical / all listed quotas",
+          "Rs. 20,000",
+          "Rs. 74,050"
+        ],
+        [
+          "ECE / all listed quotas",
+          "Rs. 50,000",
+          "Rs. 1,04,050"
+        ],
+        [
+          "AI/ML / merit",
+          "Rs. 50,000",
+          "Rs. 1,04,050"
+        ],
+        [
+          "AI/ML / management and NRI",
+          "Rs. 75,000",
+          "Rs. 1,29,050"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement PDF reports offers, including branch-wise counts; it does not establish unique students placed or an eligible-cohort denominator.",
+      "note": "Multiple offers may belong to one student. No placement percentage or median salary is inferred, and changes in offer counts are not presented as a trend in student outcomes.",
+      "sources": [
+        "placements"
+      ],
+      "columns": [
+        "Graduating batch",
+        "Published total offers"
+      ],
+      "rows": [
+        [
+          "2025",
+          "78"
+        ],
+        [
+          "2024",
+          "42"
+        ],
+        [
+          "2023",
+          "53"
+        ],
+        [
+          "2022",
+          "40"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected names with non-empty offer counts in the 2025 batch table.",
+      "note": "These are historical offer records, not guarantees of future visits. The unfilled Paradigm row is excluded.",
+      "sources": [
+        "placements"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence"
+      ],
+      "rows": [
+        [
+          "Aarbee Structures",
+          "2025 offer table"
+        ],
+        [
+          "Sutherland",
+          "2025 offer table"
+        ],
+        [
+          "Infosys",
+          "2025 offer table"
+        ],
+        [
+          "TCS",
+          "2025 offer table"
+        ],
+        [
+          "Sobha",
+          "2025 offer table"
+        ],
+        [
+          "Digital Core Technologies",
+          "2025 offer table"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus image with a verified reuse licence was added in this research pass. See the official website for campus photographs."
+  },
+  {
+    "id": "cee-aap",
+    "website": "https://alameen.edu.in/",
+    "address": "Kulappully, Shoranur, Palakkad, Kerala 679122",
+    "overview": "A self-financing engineering college managed by Al-Ameen Educational Trust, with a campus at Kulappully in Shoranur.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "These are the intakes on the current admissions webpage. The undated page and 2025 mandatory disclosure differ on Civil intake; confirm the current approval before applying.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College contact and address",
+        "url": "https://alameen.edu.in/contact-us/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Admissions and programme seats",
+        "url": "https://alameen.edu.in/admissions/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2025",
+        "url": "https://alameen.edu.in/wp-content/uploads/2026/02/Mandatory-Disclosure-2025.pdf",
+        "period": "Document labelled 2025; uploaded February 2026",
+        "publisher": "College published",
+        "locator": "Pages 2, 7 and 11",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement cell",
+        "url": "https://alameen.edu.in/placement/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2025 disclosure describes institutional NAAC B-grade accreditation. A current, programme-specific NBA award was not established.",
+      "note": "NAAC institutional assessment and AICTE approval are distinct from NBA programme accreditation. The reviewed disclosure does not establish a current NBA validity period.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2025 disclosure contains conflicting fee figures, so there is no single verified payable amount.",
+      "note": "Page 2 lists Rs. 50,000 government and Rs. 75,000 management fees for six B.Tech branches. Page 7 lists different B.Tech quota amounts without a clear comparable period. Obtain a dated itemized 2026-27 quotation; no annual or four-year total is inferred.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Source location",
+        "Published figures / unresolved basis"
+      ],
+      "rows": [
+        [
+          "Programmes / page 2",
+          "Government Rs. 50,000; management Rs. 75,000"
+        ],
+        [
+          "Admissions / page 7",
+          "Government Rs. 75,000; management Rs. 2,74,000; NRI Rs. 3,25,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The official placement page describes interview preparation, aptitude work and industry interaction.",
+      "note": "The disclosure includes placed-student numbers without a clearly identified common cohort. They are not turned into a total or placement rate. A dated aggregate and median salary were not verified.",
+      "sources": [
+        "placement",
+        "disclosure"
+      ]
+    },
+    "recruiters": {
+      "summary": "A dated, named employer list with placement evidence was not verified in the reviewed sources.",
+      "note": "No names are inferred from general industry-interaction or placement-assistance claims.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus image with a verified reuse licence was added in this research pass. See the official website for campus photographs."
+  },
+  {
+    "id": "cee-aae",
+    "website": "https://www.alazharcet.ac.in/",
+    "address": "Perumpillichira P.O., Thodupuzha, Idukki, Kerala 685605",
+    "overview": "An engineering institution in Thodupuzha established in 2010. Its published disclosure combines engineering-degree and polytechnic programmes; only B.Tech programmes appear below.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "name": "Automobile Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Biomedical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "disclosure",
+    "programmeNote": "B.Tech intakes are from the 2024-25 approval table in the disclosure uploaded February 2025. They are historical, not a verified 2026-27 seat matrix. Diploma courses are excluded.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College identity and location",
+        "url": "https://alazharthodupuzha.org/engineering-college/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure",
+        "url": "https://www.alazharcet.ac.in/wp-content/uploads/2025/02/MANDATORY-DISCLOSURE-FINAL.pdf",
+        "period": "2024-25 approval; uploaded February 2025",
+        "publisher": "College published",
+        "locator": "Pages 1, 15-16, 19 and 29",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Training and placement cell",
+        "url": "https://www.alazharcet.ac.in/placements/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "sutherland",
+        "title": "Sutherland recruitment drive report",
+        "url": "https://www.alazharcet.ac.in/2025/01/14/placement-drive-2025/",
+        "period": "16 December 2024; report 14 January 2025",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "techmahindra",
+        "title": "Tech Mahindra recruitment notice",
+        "url": "https://www.alazharcet.ac.in/2026/02/19/tech-mahindra-placement-drive-2026/",
+        "period": "Drive dated 5 February 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The 2024-25 disclosure lists no NBA-accredited programmes at that time.",
+      "note": "This is a historical disclosure, not a finding about current accreditation. A newer programme award was not verified. NAAC and ISO claims do not establish NBA programme status.",
+      "sources": [
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The disclosure has inconsistent fee tables. They should not be treated as a single current fee quotation.",
+      "note": "The programme table lists Rs. 60,000, while the fee section specifies Rs. 75,000 annual tuition and a listed total of Rs. 82,000 including other charges. The quota distinction is unclear. Ask for a dated branch/seat-specific schedule; hostel is separate.",
+      "sources": [
+        "disclosure"
+      ],
+      "columns": [
+        "Source location",
+        "Published figure"
+      ],
+      "rows": [
+        [
+          "Programmes / pages 15-16",
+          "Rs. 60,000; fee basis not reconciled"
+        ],
+        [
+          "Fee section / page 19",
+          "Rs. 75,000 annual tuition"
+        ],
+        [
+          "Fee section / page 19",
+          "Rs. 82,000 listed total including other charges"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "Published recruitment reports document company visits, while the placement cell describes training and interview support.",
+      "note": "The disclosure's enrolled/placed table has rows where placed exceeds enrolled, so those columns cannot safely produce a cohort placement percentage. Its 100% placement language is a target, not a verified result.",
+      "sources": [
+        "disclosure",
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Two dated recruitment notices provide company-specific evidence.",
+      "note": "A recruitment visit or notice is not proof of a completed offer. The Sutherland event included Arts and Science students as well as engineering students.",
+      "sources": [
+        "sutherland",
+        "techmahindra"
+      ],
+      "columns": [
+        "Organization",
+        "Evidence type / date"
+      ],
+      "rows": [
+        [
+          "Sutherland",
+          "Reported recruitment drive / 16 December 2024"
+        ],
+        [
+          "Tech Mahindra",
+          "Recruitment notice / 5 February 2026"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus image with a verified reuse licence was added in this research pass. See the official website for campus photographs."
+  },
+  {
+    "id": "cee-aik",
+    "website": "https://aisat.ac.in/",
+    "address": "Archbishop Angel Mary Nagar, Cochin University P.O., Kalamassery, Kochi, Kerala 682022",
+    "overview": "Albertian Institute of Science and Technology is an autonomous institution at Kalamassery, managed by the Educational and Charitable Trust of the Archdiocese of Verapoly.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The college programme page lists these six B.Tech programmes and first-year seats. Verify the applicable admission-year approval; diploma places are not included.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Institution and contact",
+        "url": "https://aisat.ac.in/about-us/mandatory-disclosure/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech programmes",
+        "url": "https://aisat.ac.in/about-us/our-programs/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "ugc",
+        "title": "UGC public self-disclosure and NBA periods",
+        "url": "https://aisat.ac.in/about-us/ugc-public-self-disclosure/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "AISAT prospectus 2025",
+        "url": "https://aisat.ac.in/wp-content/uploads/2025/02/AISAT-Prospectus-2025.pdf",
+        "period": "2025 admissions",
+        "publisher": "College published",
+        "locator": "Page 4",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement cell reports",
+        "url": "https://aisat.ac.in/placements/",
+        "period": "Multiple reports; 2024-2026 batches",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The UGC disclosure gives programme-specific NBA periods, which differ between branches.",
+      "note": "CSE and ECE periods shown on this page ended in June 2026; no newer award was established in this review. That does not mean renewal was refused. Published dates do not automatically cover the AI/ML programme.",
+      "sources": [
+        "ugc"
+      ],
+      "columns": [
+        "Programme",
+        "Published end date"
+      ],
+      "rows": [
+        [
+          "Civil Engineering",
+          "30 June 2028"
+        ],
+        [
+          "Mechanical Engineering",
+          "30 June 2027"
+        ],
+        [
+          "Electrical and Electronics Engineering",
+          "30 June 2027"
+        ],
+        [
+          "Computer Science and Engineering",
+          "30 June 2026; period ended"
+        ],
+        [
+          "Electronics and Communication Engineering",
+          "30 June 2026; period ended"
+        ]
+      ]
+    },
+    "fees": {
+      "summary": "The 2025 prospectus states the same fee structure for government and management seats. These figures are historical.",
+      "note": "The schedule does not explicitly state the billing period beside tuition, so it is not converted into an annual or four-year total. University and examination fees are additional; current NRI and 2026-27 charges need confirmation.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Fee head",
+        "Published amount"
+      ],
+      "rows": [
+        [
+          "Tuition",
+          "Rs. 1,00,500"
+        ],
+        [
+          "Value-added special facilities",
+          "Rs. 10,000"
+        ],
+        [
+          "Admission",
+          "Rs. 500"
+        ],
+        [
+          "Refundable caution deposit",
+          "Rs. 10,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement page contains repeated progress snapshots for different batches and individual job records.",
+      "note": "Percentages change between snapshots and use eligible-student denominators that are not supplied as consistent counts. No final college-wide percentage or median is selected. Individual job records are not representative salary statistics.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected employers explicitly identified in the page's student placement achievements.",
+      "note": "These are actual college-reported placement mentions, rather than registrations for a drive. They do not establish the size or completeness of the batch results.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Reported graduating batch"
+      ],
+      "rows": [
+        [
+          "TCS",
+          "2025"
+        ],
+        [
+          "MRF",
+          "2025"
+        ],
+        [
+          "V-Guard",
+          "2025"
+        ],
+        [
+          "Ashok Leyland",
+          "2026"
+        ],
+        [
+          "Linways Technologies",
+          "2026"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus image with a verified reuse licence was added in this research pass. See the official website for campus photographs."
+  },
+  {
+    "id": "cee-ajc",
+    "website": "https://ajce.in/home/",
+    "address": "Koovappally P.O., Kanjirappally, Kottayam, Kerala 686518",
+    "overview": "An autonomous engineering college in Kanjirappally. The college states UGC autonomous status from July 2023 and KTU affiliation.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "name": "Chemical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Food Technology",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering (Automobile)",
+        "intake": 30
+      },
+      {
+        "name": "Metallurgical and Materials Engineering",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "2026-27 B.Tech admission list. Foreign-national seats appear separately in the source and are not added to these first-year seat figures.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College identity and contact",
+        "url": "https://ajce.in/home/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech admissions 2026-27",
+        "url": "https://ajce.in/home/btechadmissions.html",
+        "period": "2026-27",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "College-linked published fee schedule",
+        "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRDfxwEtq9cRmpCNYG6cWOmAbAStUAp0dj-3_k0vCXV6UDCTseq1cj_x4QogTc_8t_UT0QTlMUgKER5/pubhtml?headers=false&widget=false",
+        "period": "2026-27; regular B.Tech",
+        "publisher": "College-published linked sheet",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Placement and training",
+        "url": "https://ajce.in/home/placementcell.html",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "recruiters",
+        "title": "College recruiter directory",
+        "url": "https://ajce.in/home/company.html",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The homepage identifies Chemical, Civil, CSE, ECE, EEE and Mechanical among its NBA-accredited programmes; its seven-programme headline also includes MCA.",
+      "note": "Programme award validity dates and tiers were not established in this pass. Seven accredited programmes must not be read as seven B.Tech programmes or accreditation for every listed specialization.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The college-linked 2026-27 sheet covers regular B.Tech government, management and NRI seats together.",
+      "note": "The listed total includes one-time charges and a refundable deposit. PTA is Rs. 500 extra; uniforms and variable examination fees are separate. The sheet states a 5% annual increment; a fixed four-year total is not inferred. Reserved categories and lateral entry have separate conditions.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Regular B.Tech item",
+        "Published amount"
+      ],
+      "rows": [
+        [
+          "Tuition / year",
+          "Rs. 1,05,525"
+        ],
+        [
+          "Value-added courses / year",
+          "Rs. 10,000"
+        ],
+        [
+          "Listed admission-year total",
+          "Rs. 1,28,645"
+        ],
+        [
+          "Refundable deposit included above",
+          "Rs. 10,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The college homepage reports 519 placement and internship-cum-placement offers for the class of 2026 at the time checked.",
+      "note": "This combines offer types and may include multiple offers per student. It is not 519 uniquely placed graduates or a final placement rate. The placement page's 100% statement is a vision, not an outcome.",
+      "sources": [
+        "home",
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "The college has a recruiter-logo directory, but its extracted page exposes no reliable company names or cohort dates.",
+      "note": "Numbered logo filenames and alumni employers are not converted into a recruiter list. The original directory is linked for inspection; no current-year hiring claim is made.",
+      "sources": [
+        "recruiters"
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/first-ten/campus-2.jpg",
+        "title": "Around the campus",
+        "caption": "Amal Jyothi campus, photographed 12 December 2024.",
+        "source": "https://commons.wikimedia.org/wiki/File:Amal_Jyothi_College_of_Engineering_Kanjirappally_Campus_DSC_9457.jpg",
+        "credit": "Ranjithsiji",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "capturedOn": "2024-12-12",
+        "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence."
+      }
+    ],
+    "photoNote": "The campus photograph is an attributed Wikimedia Commons image under its stated Creative Commons licence. Its capture date is shown; older images do not establish current campus conditions."
+  },
+  {
+    "id": "cee-bmc",
+    "website": "https://www.bmce.ac.in/",
+    "address": "Lake View, Muthupilakadu, Sasthamcotta, Kollam, Kerala 690520",
+    "overview": "Baselios Mathews II College of Engineering is a self-financing college in Sasthamcotta, established in 2002 under the Malankara Orthodox Syrian Church.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Artificial Intelligence"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Electrical Engineering"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "The current college academic page names these six B.Tech programmes. Its overview shows 120 seats without a clear programme-by-programme mapping, so individual intakes are not inferred.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College introduction",
+        "url": "https://www.bmce.ac.in/about",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech academic programmes",
+        "url": "https://bmce.ac.in/academics?tab=btech",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "fees",
+        "title": "Historical mandatory disclosure",
+        "url": "https://bmce.ac.in/downloads/Mandatory%20disclosure%20for%20-%20website%20-2022.pdf",
+        "period": "Document labelled 2022",
+        "publisher": "College published",
+        "locator": "Tuition Fee Details table",
+        "access": "indexed excerpt"
+      },
+      {
+        "id": "placements",
+        "title": "Historical placement records",
+        "url": "https://bmce.ac.in/downloads/PLACEMENT%20RECORDS.pdf",
+        "period": "2016-2020 graduating batch",
+        "publisher": "College published",
+        "locator": null,
+        "access": "indexed excerpt"
+      }
+    ],
+    "accreditation": {
+      "summary": "The college introduction advertises NBA-accredited programmes, but a programme award letter and validity dates were not verified.",
+      "note": "The general website claim is not treated as proof of current accreditation for each branch. A programme-specific letter is still needed.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "Only a historical 2022 fee disclosure was established in the indexed college documents. Current fees remain unverified.",
+      "note": "The CSE row labels these as yearly tuition. Do not use the old rates as a 2026-27 quotation; additional charges, concessions and accommodation are not included. Direct document retrieval was unavailable in this review.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Historical CSE quota / 2022",
+        "Yearly tuition in indexed disclosure"
+      ],
+      "rows": [
+        [
+          "Government",
+          "Rs. 60,000"
+        ],
+        [
+          "Management",
+          "Rs. 70,000"
+        ],
+        [
+          "NRI",
+          "Rs. 1,00,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "A college-hosted placement list identifies student-employer records for the 2016-2020 batch.",
+      "note": "The list is historical, contains repeated student names, and has no supplied current cohort denominator or median salary. No current placement rate or unique-student total is inferred. Direct document retrieval was unavailable.",
+      "sources": [
+        "placements"
+      ]
+    },
+    "recruiters": {
+      "summary": "Examples explicitly named in the indexed 2016-2020 college placement list.",
+      "note": "These records establish historical employer mentions only, not recent campus visits or a recruitment guarantee.",
+      "sources": [
+        "placements"
+      ],
+      "columns": [
+        "Employer",
+        "Evidence period"
+      ],
+      "rows": [
+        [
+          "Infosys",
+          "2016-2020 batch"
+        ],
+        [
+          "TCS",
+          "2016-2020 batch"
+        ],
+        [
+          "Hexaware Technologies",
+          "2016-2020 batch"
+        ],
+        [
+          "Sodecia India",
+          "2016-2020 batch"
+        ]
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus image with a verified reuse licence was added in this research pass. See the official website for campus photographs."
+  },
+  {
+    "id": "cee-bjk",
+    "website": "https://www.bji.ac.in/",
+    "address": "Fatima College Road, Kollam, Kerala 691001",
+    "overview": "Bishop Jerome Institute is a professional-education institution in Kollam with engineering, architecture and management schools. Only its engineering programmes are listed here.",
+    "reviewedOn": "10 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)"
+      },
+      {
+        "name": "Computer Science and Engineering (Artificial Intelligence)"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "Seven engineering programmes appear on the college site. The CSE page explicitly advertises the 2026-27 year; branch-wise approved intake figures were not verified.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "College and contact information",
+        "url": "https://www.bji.ac.in/",
+        "period": "Undated page; checked 10 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "School of Engineering and Technology",
+        "url": "https://bji.ac.in/academics/school-of-engineering-and-technology/computer-science-and-engineering",
+        "period": "CSE page: 2026-27; full branch menu",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "Mandatory disclosure 2023-2024",
+        "url": "https://bji.ac.in/image-uploads/019e630e-5f69-7130-9b97-9970053be21b-Mandatory-Disclosure-2023-2024.pdf",
+        "period": "2023-2024",
+        "publisher": "College published",
+        "locator": "Pages 67-68",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Engineering placement details",
+        "url": "https://www.bji.ac.in/placement/placement-details",
+        "period": "2022 and 2023 graduating cohorts",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current programme-specific NBA award, scope and validity period were not established in the reviewed material.",
+      "note": "AICTE approval, KTU affiliation and ISO certification do not establish NBA accreditation. Architecture approval is separate from engineering programme accreditation.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "The 2023-2024 disclosure lists yearly B.Tech fees for four older branches. It is not a current admission quotation.",
+      "note": "The applicable quota and a complete fee breakup are not established by these rows. CSE and its newer specializations are not covered by the reproduced amounts. Confirm current tuition, university charges and accommodation separately.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Historical branch group / 2023-2024",
+        "Published yearly fee"
+      ],
+      "rows": [
+        [
+          "Civil and Mechanical",
+          "Rs. 35,000"
+        ],
+        [
+          "EEE and ECE",
+          "Rs. 35,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement page lists named engineering placements for the 2018-2022 and 2019-2023 cohorts. It also has a separate MBA list.",
+      "note": "Only engineering employer evidence is used below. The partial named lists do not supply a complete engineering cohort denominator or median salary, so no placement percentage is calculated.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "Selected employer names from the engineering lists, excluding the separate MBA outcomes.",
+      "note": "Historical employer mentions do not guarantee future recruitment or establish current-year hiring totals.",
+      "sources": [
+        "placement"
+      ],
+      "columns": [
+        "Organization",
+        "Engineering cohort evidence"
+      ],
+      "rows": [
+        [
+          "TCS",
+          "2022 and 2023 graduating cohorts"
+        ],
+        [
+          "UST Global",
+          "2022 graduating cohort"
+        ],
+        [
+          "Techversant Infotech",
+          "2022 graduating cohort"
+        ],
+        [
+          "Nuventure Connect",
+          "2022 graduating cohort"
+        ]
+      ]
+    },
+    "photos": [
+      {
+        "src": "/assets/first-ten/campus-3.jpg",
+        "title": "Kollam campus from above",
+        "caption": "Bishop Jerome Institute, photographed 26 October 2014; archival view.",
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bishop_Jerome_Institute,_Kollam.jpg",
+        "credit": "Arunvrparavur",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "capturedOn": "2014-10-26",
+        "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence."
+      }
+    ],
+    "photoNote": "The campus photograph is an attributed Wikimedia Commons image under its stated Creative Commons licence. Its capture date is shown; older images do not establish current campus conditions."
+  }
+]

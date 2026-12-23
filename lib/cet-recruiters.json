@@ -1,0 +1,246 @@
+{
+  "source": "https://placement.cet.ac.in/recruiters/",
+  "retrievedOn": "2026-11-04",
+  "recruiters": [
+    {
+      "name": "LTIMindtree",
+      "logo": "/assets/cet/recruiters/ltimindtree.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/d84ad72a-6144-42cc-ae74-e58b1078e51e.jpg"
+    },
+    {
+      "name": "tcs",
+      "logo": "/assets/cet/recruiters/tcs.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/d6124a88-a548-4a9f-8179-ab5de70d5c61.jpg"
+    },
+    {
+      "name": "johnson&johnson",
+      "logo": "/assets/cet/recruiters/johnson-johnson.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/426ad48d-5c79-4a05-aadb-ef5ece9b410b.jpg"
+    },
+    {
+      "name": "walkaroo",
+      "logo": "/assets/cet/recruiters/walkaroo.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/3ff5606a-2ce9-4a18-9938-b4a204a8d30e.jpg"
+    },
+    {
+      "name": "Nest Digital",
+      "logo": "/assets/cet/recruiters/nest-digital.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/ac6004eb-5051-4828-993e-c9343eb67ebf.jpg"
+    },
+    {
+      "name": "S&P Global",
+      "logo": "/assets/cet/recruiters/s-p-global.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/3a52b955-4747-4703-8b39-4a7bdf54ddff.jpg"
+    },
+    {
+      "name": "ABB",
+      "logo": "/assets/cet/recruiters/abb.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/eb52d04c-e246-42de-b8d4-7256f24ca961.jpg"
+    },
+    {
+      "name": "KANTAR",
+      "logo": "/assets/cet/recruiters/kantar.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/e45fbb56-c0a1-4a74-930b-c0b8801a139d.jpg"
+    },
+    {
+      "name": "ORACLE",
+      "logo": "/assets/cet/recruiters/oracle.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/eb4322cd-3ef0-48eb-9009-49e49297d58b.jpg"
+    },
+    {
+      "name": "accenture",
+      "logo": "/assets/cet/recruiters/accenture.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/59869b81-3217-4e56-9489-aadd1549d725.jpg"
+    },
+    {
+      "name": "Infosys",
+      "logo": "/assets/cet/recruiters/infosys.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/ff8f73ba-839c-445a-85ce-d26c1f7b056d.jpg"
+    },
+    {
+      "name": "Mahindra",
+      "logo": "/assets/cet/recruiters/mahindra.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/d6d364fa-7583-46fb-a74c-16e28c3636c6.jpg"
+    },
+    {
+      "name": "DAIMLER",
+      "logo": "/assets/cet/recruiters/daimler.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/87170ecb-ddfb-4e56-8e51-f65c24bf0d06.jpg"
+    },
+    {
+      "name": "IBM",
+      "logo": "/assets/cet/recruiters/ibm.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/08d67734-b215-41eb-b3ca-9a544f8db49c.jpg"
+    },
+    {
+      "name": "TISMO",
+      "logo": "/assets/cet/recruiters/tismo.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/0a803b0a-223b-4d26-b378-6b8f722e4e45.jpg"
+    },
+    {
+      "name": "NISSAN",
+      "logo": "/assets/cet/recruiters/nissan.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/2752b889-89a5-4289-80c5-9c031b30e0ac.jpg"
+    },
+    {
+      "name": "AMD",
+      "logo": "/assets/cet/recruiters/amd.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/fb598684-25eb-4060-bcde-863333cea915.jpg"
+    },
+    {
+      "name": "Royal Enfield",
+      "logo": "/assets/cet/recruiters/royal-enfield.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/15bdc0d4-c140-452e-9800-bedb5d9c8d1a.jpg"
+    },
+    {
+      "name": "BOSCH",
+      "logo": "/assets/cet/recruiters/bosch.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/3a48fdc2-3dc4-45cb-b92a-bf6abfea732f.jpg"
+    },
+    {
+      "name": "amadeus",
+      "logo": "/assets/cet/recruiters/amadeus.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/77890923-904f-4da8-beae-fde79942c05f.jpg"
+    },
+    {
+      "name": "Schneider",
+      "logo": "/assets/cet/recruiters/schneider.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/95bba9d4-a517-4f54-bedd-815b85bf74f9.jpg"
+    },
+    {
+      "name": "pwc",
+      "logo": "/assets/cet/recruiters/pwc.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/64cce595-c14d-4d3f-baf5-2c990e4e8ec6.jpg"
+    },
+    {
+      "name": "saint-gobain",
+      "logo": "/assets/cet/recruiters/saint-gobain.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/bfd3156c-f5e0-4950-9eb8-5a8e3e483e06.jpg"
+    },
+    {
+      "name": "MRF",
+      "logo": "/assets/cet/recruiters/mrf.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/90457b06-70e5-4b44-99db-e6e206cc9297.jpg"
+    },
+    {
+      "name": "HCL",
+      "logo": "/assets/cet/recruiters/hcl.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/3a9879f9-6074-45df-a1c2-00dcfeb9ef21.jpg"
+    },
+    {
+      "name": "ZOHO",
+      "logo": "/assets/cet/recruiters/zoho.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/3ca17ee8-f24e-4db3-b617-df7db0fc42a4.jpg"
+    },
+    {
+      "name": "ENVESTNET",
+      "logo": "/assets/cet/recruiters/envestnet.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/8f4d4d11-7511-41a1-a654-818d3a3fe7df.jpg"
+    },
+    {
+      "name": "JUSPAY",
+      "logo": "/assets/cet/recruiters/juspay.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/70a99b91-dea4-47bf-9b62-606cff62a58d.jpg"
+    },
+    {
+      "name": "Cloudwick",
+      "logo": "/assets/cet/recruiters/cloudwick.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/043a79a7-0d00-4bb3-b8f8-c7ea5ce51896.jpg"
+    },
+    {
+      "name": "HAVELLS",
+      "logo": "/assets/cet/recruiters/havells.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/f422cefa-4430-4925-9ed8-ccbd91f3f1e6.jpg"
+    },
+    {
+      "name": "Texas Instruments",
+      "logo": "/assets/cet/recruiters/texas-instruments.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/f3c0f5fa-659e-4134-bd41-7e45a8f98624.jpg"
+    },
+    {
+      "name": "amazon",
+      "logo": "/assets/cet/recruiters/amazon.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/3e879aa5-697f-418c-ad15-c192e3a41446.jpg"
+    },
+    {
+      "name": "SIEMENS",
+      "logo": "/assets/cet/recruiters/siemens.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/d9102f99-d135-403c-85cf-c5ec942bc6aa.jpg"
+    },
+    {
+      "name": "Deloitte",
+      "logo": "/assets/cet/recruiters/deloitte.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/b142cadd-9c4b-4a38-8257-6fe9ad0a28ae.jpg"
+    },
+    {
+      "name": "CAT",
+      "logo": "/assets/cet/recruiters/cat.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/e95e3c72-c258-4e12-ae23-f7dfd10420cb.jpg"
+    },
+    {
+      "name": "wipro",
+      "logo": "/assets/cet/recruiters/wipro.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/09205dcb-cb77-4496-af19-4d1d03131d19.jpg"
+    },
+    {
+      "name": "cognizant",
+      "logo": "/assets/cet/recruiters/cognizant.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/c8d0655d-888b-46b6-9068-c54f9baeb004.jpg"
+    },
+    {
+      "name": "KPMG",
+      "logo": "/assets/cet/recruiters/kpmg.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/ac923f8a-8dcf-4c25-b8f0-74a002fb2ddf.jpg"
+    },
+    {
+      "name": "Ford",
+      "logo": "/assets/cet/recruiters/ford.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/dc753d95-cad9-4a07-be26-cd390b677130.jpg"
+    },
+    {
+      "name": "EQUIFAX",
+      "logo": "/assets/cet/recruiters/equifax.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/acb37d7c-b623-4275-81e0-49d021298e98.jpg"
+    },
+    {
+      "name": "capgemini",
+      "logo": "/assets/cet/recruiters/capgemini.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/f6f7aba2-750f-4f46-a75c-6fc4c5dad956.jpg"
+    },
+    {
+      "name": "ASHOK LEYLAND",
+      "logo": "/assets/cet/recruiters/ashok-leyland.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/11f702ac-b47e-4585-99ae-9c9225a3c57f.jpg"
+    },
+    {
+      "name": "JSW",
+      "logo": "/assets/cet/recruiters/jsw.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/299bc231-a7a1-4a3f-aa28-0f052feb8380.jpg"
+    },
+    {
+      "name": "EY",
+      "logo": "/assets/cet/recruiters/ey.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/fb3e5ca6-98ec-4d3f-b40f-948dd23fefdb.jpg"
+    },
+    {
+      "name": "SOBHA",
+      "logo": "/assets/cet/recruiters/sobha.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/bcb9bcd0-2a3e-4dd2-a15f-6a3bdb026fb7.jpg"
+    },
+    {
+      "name": "Acsia",
+      "logo": "/assets/cet/recruiters/acsia.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/ff028fb0-3787-49d2-9c23-630e1c8b22b1.jpg"
+    },
+    {
+      "name": "TATA ELXSI",
+      "logo": "/assets/cet/recruiters/tata-elxsi.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/3d002fe2-04f9-4afa-bc36-4cd61a344d7b.jpg"
+    },
+    {
+      "name": "experion",
+      "logo": "/assets/cet/recruiters/experion.jpg",
+      "sourceLogo": "https://placement.cet.ac.in/storage/v1/object/public/images/recruiters/6874f17b-e5fc-4a88-8024-a90e3099de01.jpg"
+    }
+  ]
+}

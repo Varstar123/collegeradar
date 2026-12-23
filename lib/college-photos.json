@@ -1,0 +1,2925 @@
+{
+  "cee-mhp": [
+    {
+      "src": "/assets/campuses/cee-mhp/12ef944908.webp",
+      "thumbnail": "/assets/campuses/cee-mhp/12ef944908-thumb.webp",
+      "title": "Campus courtyard",
+      "caption": "ACE College of Engineering — the courtyard outside the canteen building. Published by the college; capture date not supplied.",
+      "source": "https://acetvm.com/",
+      "original": "https://bmwordpress.s3.ap-south-1.amazonaws.com/acetvm/2018/05/canteen.jpg",
+      "credit": "ACE College Of Engineering, Thiruvananthapuram",
+      "width": 644,
+      "height": 375,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mhp/ac6cda37de.webp",
+      "thumbnail": "/assets/campuses/cee-mhp/ac6cda37de-thumb.webp",
+      "title": "The auditorium",
+      "caption": "ACE College of Engineering — auditorium seating. Published by the college; capture date not supplied.",
+      "source": "https://acetvm.com/",
+      "original": "https://bmwordpress.s3.ap-south-1.amazonaws.com/acetvm/2018/05/auditorium.jpg",
+      "credit": "ACE College Of Engineering, Thiruvananthapuram",
+      "width": 644,
+      "height": 375,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mhp/962da0517d.webp",
+      "thumbnail": "/assets/campuses/cee-mhp/962da0517d-thumb.webp",
+      "title": "The library",
+      "caption": "ACE College of Engineering — college library. Published by the college; capture date not supplied.",
+      "source": "https://acetvm.com/",
+      "original": "https://bmwordpress.s3.ap-south-1.amazonaws.com/acetvm/2018/05/library.jpg",
+      "credit": "ACE College Of Engineering, Thiruvananthapuram",
+      "width": 644,
+      "height": 375,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-awh": [
+    {
+      "src": "/assets/campuses/cee-awh/098c2a5238.webp",
+      "thumbnail": "/assets/campuses/cee-awh/098c2a5238-thumb.webp",
+      "title": "The campus",
+      "caption": "AWH Engineering College, Kozhikkode — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://awhengg.org/",
+      "original": "https://awhengg.org/wp-content/uploads/2026/03/about-scaled.jpg",
+      "credit": "AWH Engineering College, Kozhikkode",
+      "width": 1440,
+      "height": 858,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-awh/02e3cbeb6f.webp",
+      "title": "The campus in 2007",
+      "caption": "AWH Engineering College, photographed 18 September 2007; archival view, not a record of current conditions.",
+      "source": "https://commons.wikimedia.org/wiki/File:AWH_Engineering_College,_Kuttikkattoor,_Kerala,_India.jpg",
+      "credit": "Hariskite",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "capturedOn": "2007-09-18",
+      "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+      "thumbnail": "/assets/campuses/cee-awh/02e3cbeb6f-thumb.webp",
+      "width": 640,
+      "height": 480,
+      "originalAsset": "/assets/first-ten/campus-0.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-asi": [
+    {
+      "src": "/assets/campuses/cee-asi/e474119c97.webp",
+      "thumbnail": "/assets/campuses/cee-asi/e474119c97-thumb.webp",
+      "title": "The campus",
+      "caption": "Adi Shankara Institute of Engineering and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.adishankara.ac.in/",
+      "original": "https://www.adishankara.ac.in/images/home/infrastructure_image.jpg",
+      "credit": "Adi Shankara Institute of Engineering and Technology, Ernakulam",
+      "width": 800,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-asi/bda76fb79d.webp",
+      "thumbnail": "/assets/campuses/cee-asi/bda76fb79d-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Adi Shankara Institute of Engineering and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.adishankara.ac.in/about-us",
+      "original": "https://www.adishankara.ac.in/images/banner-images/about.jpg",
+      "credit": "Adi Shankara Institute of Engineering and Technology, Ernakulam",
+      "width": 1440,
+      "height": 450,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-asi/1a013924f1.webp",
+      "title": "The entrance in 2012",
+      "caption": "Adi Shankara Institute gate, photographed 12 March 2012; archival view.",
+      "source": "https://commons.wikimedia.org/wiki/File:Adi_Sankara_Institute_of_science_and_Technology_Gate.JPG",
+      "credit": "Ranjithsiji",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "capturedOn": "2012-03-12",
+      "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+      "thumbnail": "/assets/campuses/cee-asi/1a013924f1-thumb.webp",
+      "width": 1280,
+      "height": 960,
+      "originalAsset": "/assets/first-ten/campus-1.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-atp": [
+    {
+      "src": "/assets/campuses/cee-atp/88f6da9e14.webp",
+      "thumbnail": "/assets/campuses/cee-atp/88f6da9e14-thumb.webp",
+      "title": "The campus",
+      "caption": "Ahalia School of Engineering and Technology, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://ahalia.ac.in/gallery/",
+      "original": "https://ahalia.ac.in/wp-content/uploads/2019/10/ASET.jpg",
+      "credit": "Ahalia School of Engineering and Technology, Palakkad",
+      "width": 1280,
+      "height": 720,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-aap": [
+    {
+      "src": "/assets/campuses/cee-aap/f4f27895b9.webp",
+      "thumbnail": "/assets/campuses/cee-aap/f4f27895b9-thumb.webp",
+      "title": "The campus",
+      "caption": "Al-Ameen Engineering College, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://alameen.edu.in/about-us/profile/",
+      "original": "https://alameen.edu.in/wp-content/uploads/2022/07/about_us-1911x500-1.jpg",
+      "credit": "Al-Ameen Engineering College, Palakkad",
+      "width": 1440,
+      "height": 377,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-aap/e77428a002.webp",
+      "thumbnail": "/assets/campuses/cee-aap/e77428a002-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Al-Ameen Engineering College, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://alameen.edu.in/",
+      "original": "https://alameen.edu.in/wp-content/uploads/2022/07/alaeen_ban1-1900x662-1.jpg",
+      "credit": "Al-Ameen Engineering College, Palakkad",
+      "width": 1440,
+      "height": 502,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-aae": [
+    {
+      "src": "/assets/campuses/cee-aae/69096af1b8.webp",
+      "thumbnail": "/assets/campuses/cee-aae/69096af1b8-thumb.webp",
+      "title": "The campus",
+      "caption": "Al-Azhar College of Engineering and Technology, Idukki — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/3641-al-azhar-college-of-engineering-and-technology-campus-tour-thodupuzha",
+      "original": "https://www.collegebatch.com/static/clg-gallery/al-azhar-college-of-engineering-technology-thodupuzha-283884.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-aae/af104edbb4.webp",
+      "thumbnail": "/assets/campuses/cee-aae/af104edbb4-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Al-Azhar College of Engineering and Technology, Idukki — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/3641-al-azhar-college-of-engineering-and-technology-campus-tour-thodupuzha",
+      "original": "https://www.collegebatch.com/static/clg-gallery/al-azhar-college-of-engineering-technology-thodupuzha-283883.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-aik": [
+    {
+      "src": "/assets/campuses/cee-aik/aba37be456.webp",
+      "thumbnail": "/assets/campuses/cee-aik/aba37be456-thumb.webp",
+      "title": "The campus",
+      "caption": "Albertian Institute of Science and Technology, Kochi — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/10515-albertian-institute-of-science-and-technology-campus-tour-kochi",
+      "original": "https://www.collegebatch.com/static/clg-gallery/albertian-institute-of-science-technology-kochi-331922.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-aik/1a3c95732c.webp",
+      "thumbnail": "/assets/campuses/cee-aik/1a3c95732c-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Albertian Institute of Science and Technology, Kochi — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/10515-albertian-institute-of-science-and-technology-campus-tour-kochi",
+      "original": "https://www.collegebatch.com/static/clg-gallery/albertian-institute-of-science-technology-kochi-331919.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ajc": [
+    {
+      "src": "/assets/campuses/cee-ajc/6cd695c177.webp",
+      "title": "Around the campus",
+      "caption": "Amal Jyothi campus, photographed 12 December 2024.",
+      "source": "https://commons.wikimedia.org/wiki/File:Amal_Jyothi_College_of_Engineering_Kanjirappally_Campus_DSC_9457.jpg",
+      "credit": "Ranjithsiji",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "capturedOn": "2024-12-12",
+      "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+      "thumbnail": "/assets/campuses/cee-ajc/6cd695c177-thumb.webp",
+      "width": 1280,
+      "height": 853,
+      "originalAsset": "/assets/first-ten/campus-2.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 4.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-bmc": [
+    {
+      "src": "/assets/campuses/cee-bmc/001ebb5e4b.webp",
+      "thumbnail": "/assets/campuses/cee-bmc/001ebb5e4b-thumb.webp",
+      "title": "The campus",
+      "caption": "Baselios Mathews II College of Engineering, Kollam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.bmce.ac.in/",
+      "original": "https://www.bmce.ac.in/bmce1.jpg",
+      "credit": "Baselios Mathews II College of Engineering, Kollam",
+      "width": 1000,
+      "height": 666,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-bmc/f1713abe83.webp",
+      "thumbnail": "/assets/campuses/cee-bmc/f1713abe83-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Baselios Mathews II College of Engineering, Kollam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.bmce.ac.in/",
+      "original": "https://www.bmce.ac.in/bmce4.jpg",
+      "credit": "Baselios Mathews II College of Engineering, Kollam",
+      "width": 1000,
+      "height": 666,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-bjk": [
+    {
+      "src": "/assets/campuses/cee-bjk/3721241752.webp",
+      "title": "Kollam campus from above",
+      "caption": "Bishop Jerome Institute, photographed 26 October 2014; archival view.",
+      "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bishop_Jerome_Institute,_Kollam.jpg",
+      "credit": "Arunvrparavur",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "capturedOn": "2014-10-26",
+      "description": "Resized Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+      "thumbnail": "/assets/campuses/cee-bjk/3721241752-thumb.webp",
+      "width": 1280,
+      "height": 960,
+      "originalAsset": "/assets/first-ten/campus-3.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-cma": [
+    {
+      "src": "/assets/campuses/cee-cma/17789c43da.webp",
+      "thumbnail": "/assets/campuses/cee-cma/17789c43da-thumb.webp",
+      "title": "The campus",
+      "caption": "Carmel College of Engineering and Technology,Alappuzha — campus photograph. Source: www.vidyavision.com. Capture date not supplied.",
+      "source": "https://www.vidyavision.com/college/carmel-college-of-engineering-and-technology-alappuzha",
+      "original": "https://www.vidyavision.com/CollegeUploads/Photos/2019-20-8-12-00-18_Carmel%20College.jpg",
+      "credit": "www.vidyavision.com",
+      "width": 720,
+      "height": 480,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cce": [
+    {
+      "src": "/assets/campuses/cee-cce/5c54c4f713.webp",
+      "thumbnail": "/assets/campuses/cee-cce/5c54c4f713-thumb.webp",
+      "title": "The campus",
+      "caption": "Christ College of Engineering, Thrissur — campus photograph. Source: www.cce.edu.in. Capture date not supplied.",
+      "source": "https://www.cce.edu.in/?trk=public_post-text",
+      "original": "https://www.cce.edu.in/static/images/home.jpg",
+      "credit": "www.cce.edu.in",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ckc": [
+    {
+      "src": "/assets/campuses/cee-ckc/592dd346b5.webp",
+      "thumbnail": "/assets/campuses/cee-ckc/592dd346b5-thumb.webp",
+      "title": "The campus",
+      "caption": "Christ Knowledge City, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://christknowledgecity.com/",
+      "original": "https://christknowledgecity.com/uploads/banner/banner_1813212781.jpg",
+      "credit": "Christ Knowledge City, Ernakulam",
+      "width": 1349,
+      "height": 800,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cdi": [
+    {
+      "src": "/assets/campuses/cee-cdi/ba4a122d80.webp",
+      "thumbnail": "/assets/campuses/cee-cdi/ba4a122d80-thumb.webp",
+      "title": "An archival campus moment",
+      "caption": "College of Dairy Science and Technology, Kolahalamedu — archival student group outside the college building. This is not a current view of campus facilities.",
+      "source": "https://collegedunia.com/college/59527-college-of-dairy-science-and-technology-kvasu-cdst-idukki",
+      "original": "https://image-static.collegedunia.com/public/college_data/images/campusimage/154124071338041816_253106145508091_3169798684648931328_n.jpg",
+      "credit": "collegedunia.com",
+      "width": 960,
+      "height": 640,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cdp": [
+    {
+      "src": "/assets/campuses/cee-cdp/a5d0af3f7a.webp",
+      "thumbnail": "/assets/campuses/cee-cdp/a5d0af3f7a-thumb.webp",
+      "title": "The college library",
+      "caption": "College of Dairy Science and Technology, Pookode — library photograph as identified in the source gallery. Capture date not supplied.",
+      "source": "https://www.careers360.com/colleges/college-of-dairy-science-and-technology-pookode?gallery=true",
+      "original": "https://cache.careers360.mobi/media/colleges/social-media/media-gallery/23034/2020/12/30/Library%20of%20College%20of%20Dairy%20Science%20and%20Technology%20Pookode_Library.png",
+      "credit": "www.careers360.com",
+      "width": 720,
+      "height": 480,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cdv": [
+    {
+      "src": "/assets/campuses/cee-cdv/266b5b44c4.webp",
+      "thumbnail": "/assets/campuses/cee-cdv/266b5b44c4-thumb.webp",
+      "title": "College signage",
+      "caption": "College of Dairy Science and Technology, Thiruvananthapuram — signboard at the BSNL RTTC premises in Kaimanam. Archival photograph stamped February 2019.",
+      "source": "https://yappe.in/kerala/thiruvananthapuram/college-of-dairy-science-and-technology/148793",
+      "original": "https://files.yappe.in/place/full/college-of-dairy-science-and-technology-2305113.webp",
+      "credit": "yappe.in",
+      "width": 1080,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cdv/9fb956c813.webp",
+      "thumbnail": "/assets/campuses/cee-cdv/9fb956c813-thumb.webp",
+      "title": "Kaimanam premises",
+      "caption": "College of Dairy Science and Technology, Thiruvananthapuram — premises shown in the source gallery. Archival photograph stamped February 2019.",
+      "source": "https://yappe.in/kerala/thiruvananthapuram/college-of-dairy-science-and-technology/148793",
+      "original": "https://files.yappe.in/place/full/college-of-dairy-science-and-technology-2305116.webp",
+      "credit": "yappe.in",
+      "width": 1080,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kgr": [
+    {
+      "src": "/assets/campuses/cee-kgr/f8392b9bdd.webp",
+      "thumbnail": "/assets/campuses/cee-kgr/f8392b9bdd-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering Kidangoor, KOTTAYAM — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.ce-kgr.org/",
+      "original": "https://www.ce-kgr.org/images/background.jpeg",
+      "credit": "College of Engineering Kidangoor, KOTTAYAM",
+      "width": 1412,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-kgr/4436ebd1e5.webp",
+      "title": "Kidangoor campus in 2012",
+      "caption": "Main block of College of Engineering Kidangoor, photographed 23 March 2012; archival view.",
+      "source": "https://commons.wikimedia.org/wiki/File:KidangoorCollege.jpg",
+      "credit": "Roshrockshere",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "capturedOn": "2012-03-23",
+      "description": "Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+      "thumbnail": "/assets/campuses/cee-kgr/4436ebd1e5-thumb.webp",
+      "width": 720,
+      "height": 540,
+      "originalAsset": "/assets/next-ten/campus-0.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-cem": [
+    {
+      "src": "/assets/campuses/cee-cem/a83e6ba6b5.webp",
+      "thumbnail": "/assets/campuses/cee-cem/a83e6ba6b5-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering Muttathara, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cemuttathara.ac.in/",
+      "original": "https://cemuttathara.ac.in/img/slider3.jpg",
+      "credit": "College of Engineering Muttathara, Thiruvananthapuram",
+      "width": 1000,
+      "height": 300,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cem/a4b7056d5e.webp",
+      "thumbnail": "/assets/campuses/cee-cem/a4b7056d5e-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering Muttathara, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cemuttathara.ac.in/",
+      "original": "https://cemuttathara.ac.in/img/slider1.jpg",
+      "credit": "College of Engineering Muttathara, Thiruvananthapuram",
+      "width": 1000,
+      "height": 300,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cem/cb87529b1b.webp",
+      "thumbnail": "/assets/campuses/cee-cem/cb87529b1b-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering Muttathara, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cemuttathara.ac.in/about.html",
+      "original": "https://cemuttathara.ac.in/img/clg.jpg",
+      "credit": "College of Engineering Muttathara, Thiruvananthapuram",
+      "width": 741,
+      "height": 414,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-pec": [
+    {
+      "src": "/assets/campuses/cee-pec/2900cee779.webp",
+      "thumbnail": "/assets/campuses/cee-pec/2900cee779-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering Pathanapuram, Kollam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cepathanapuram.ac.in/",
+      "original": "https://www.cepathanapuram.ac.in/assets/images/pechome.jpg",
+      "credit": "College of Engineering Pathanapuram, Kollam",
+      "width": 1440,
+      "height": 546,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-pec/0429c987f3.webp",
+      "title": "Pathanapuram campus in 2012",
+      "caption": "College of Engineering Pathanapuram, photographed 30 August 2012; archival view.",
+      "source": "https://commons.wikimedia.org/wiki/File:Peccolg.jpg",
+      "credit": "Pec0003",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "capturedOn": "2012-08-30",
+      "description": "Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+      "thumbnail": "/assets/campuses/cee-pec/0429c987f3-thumb.webp",
+      "width": 600,
+      "height": 480,
+      "originalAsset": "/assets/next-ten/campus-2.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-prn": [
+    {
+      "src": "/assets/campuses/cee-prn/ffcc5e03d3.webp",
+      "thumbnail": "/assets/campuses/cee-prn/ffcc5e03d3-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering Perumon, Kollam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://perumonec.ac.in/pages/about.php",
+      "original": "https://perumonec.ac.in/assets/img/slides/slide1.png",
+      "credit": "College of Engineering Perumon, Kollam",
+      "width": 1440,
+      "height": 541,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-prn/f20b079fed.webp",
+      "title": "Perumon campus in 2011",
+      "caption": "Main block of College of Engineering Perumon, photographed 9 September 2011; archival view.",
+      "source": "https://commons.wikimedia.org/wiki/File:PerumonEngineeringCollege.jpg",
+      "credit": "ceperumon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "capturedOn": "2011-09-09",
+      "description": "Wikimedia Commons preview; displayed crop may vary with screen size. Image reuse remains under its stated share-alike licence.",
+      "thumbnail": "/assets/campuses/cee-prn/f20b079fed-thumb.webp",
+      "width": 1024,
+      "height": 768,
+      "originalAsset": "/assets/next-ten/campus-1.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-pjr": [
+    {
+      "src": "/assets/campuses/cee-pjr/28c2b78b2c.webp",
+      "thumbnail": "/assets/campuses/cee-pjr/28c2b78b2c-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering Poonjar, Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cep.ac.in/about/principal",
+      "original": "https://cep.ac.in/images/collageOutDoor-2.webp",
+      "credit": "College of Engineering Poonjar, Kottayam",
+      "width": 1440,
+      "height": 371,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-pjr/d950409bd3.webp",
+      "thumbnail": "/assets/campuses/cee-pjr/d950409bd3-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering Poonjar, Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cep.ac.in/",
+      "original": "https://cep.ac.in/images/IMG_20240327_164043.jpg.jpeg",
+      "credit": "College of Engineering Poonjar, Kottayam",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-pjr/a4cd29932f.webp",
+      "thumbnail": "/assets/campuses/cee-pjr/a4cd29932f-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering Poonjar, Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cep.ac.in/",
+      "original": "https://cep.ac.in/images/ChatGPT%20Image%20Jun%2021,%202026,%2005_30_37%20PM.png",
+      "credit": "College of Engineering Poonjar, Kottayam",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-prp": [
+    {
+      "src": "/assets/campuses/cee-prp/dfd8e773f6.webp",
+      "thumbnail": "/assets/campuses/cee-prp/dfd8e773f6-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering and Management Punnnapra — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cempunnapra.org/",
+      "original": "https://www.cempunnapra.org/assets/images/slider/collegeweb.jpg",
+      "credit": "College of Engineering and Management Punnnapra",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cen": [
+    {
+      "src": "/assets/campuses/cee-cen/5f6fe60ce2.webp",
+      "thumbnail": "/assets/campuses/cee-cen/5f6fe60ce2-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering and Technology, Payyannur, Kannur. — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cetp.edu.in/",
+      "original": "https://cetp.edu.in/image/cetpp.jpg",
+      "credit": "College of Engineering and Technology, Payyannur, Kannur.",
+      "width": 739,
+      "height": 353,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cen/b46edd2d7d.webp",
+      "thumbnail": "/assets/campuses/cee-cen/b46edd2d7d-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering and Technology, Payyannur, Kannur. — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cetp.edu.in/about-overview.php",
+      "original": "https://www.cetp.edu.in/image/clg.jpg",
+      "credit": "College of Engineering and Technology, Payyannur, Kannur.",
+      "width": 1440,
+      "height": 450,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-aec": [
+    {
+      "src": "/assets/campuses/cee-aec/4501d6e07e.webp",
+      "thumbnail": "/assets/campuses/cee-aec/4501d6e07e-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering of Aranmula, Pathanamthitta — campus photograph. Source: capekerala.org. Capture date not supplied.",
+      "source": "https://capekerala.org/college_engineering_aranmula.php",
+      "original": "https://capekerala.org/images_new/college/aec_aranmula.jpg",
+      "credit": "capekerala.org",
+      "width": 1060,
+      "height": 460,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-adr": [
+    {
+      "src": "/assets/campuses/cee-adr/48d13e21e0.webp",
+      "thumbnail": "/assets/campuses/cee-adr/48d13e21e0-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Adoor — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cea.ac.in/",
+      "original": "https://cea.ac.in/wp-content/uploads/slider/cache/714772462ca8cf1d77f48d811671220d/3.jpg",
+      "credit": "College of Engineering, Adoor",
+      "width": 1152,
+      "height": 864,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cea": [
+    {
+      "src": "/assets/campuses/cee-cea/10ad1f9a44.webp",
+      "thumbnail": "/assets/campuses/cee-cea/10ad1f9a44-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Attingal — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/2859-college-of-engineering-in-thiruvananthapuram",
+      "original": "https://www.collegebatch.com/static/clg-gallery/college-of-engineering-attingal-thiruvananthapuram-274683.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cec": [
+    {
+      "src": "/assets/campuses/cee-cec/f35c197d1a.webp",
+      "thumbnail": "/assets/campuses/cee-cec/f35c197d1a-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Cherthala — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cectl.ac.in/index.php/about-us/campus",
+      "original": "https://www.cectl.ac.in/images/CEC/Campus/2neww.jpg",
+      "credit": "College of Engineering, Cherthala",
+      "width": 1440,
+      "height": 720,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cec/b318dc1545.webp",
+      "thumbnail": "/assets/campuses/cee-cec/b318dc1545-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering, Cherthala — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cectl.ac.in/index.php/about-us/campus",
+      "original": "https://www.cectl.ac.in/images/CEC/Campus/IMG_080.jpg",
+      "credit": "College of Engineering, Cherthala",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cec/3482523bef.webp",
+      "thumbnail": "/assets/campuses/cee-cec/3482523bef-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering, Cherthala — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cectl.ac.in/index.php/about-us/campus",
+      "original": "https://www.cectl.ac.in/images/CEC/Campus/camp6.jpg",
+      "credit": "College of Engineering, Cherthala",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-pta": [
+    {
+      "src": "/assets/campuses/cee-pta/c9f28bd09b.webp",
+      "thumbnail": "/assets/campuses/cee-pta/c9f28bd09b-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Kallooppara, Thiruvalla — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cek.ac.in/",
+      "original": "https://cek.ac.in/wp-content/uploads/2026/01/slder-80.jpg-768x288.jpeg",
+      "credit": "College of Engineering, Kallooppara, Thiruvalla",
+      "width": 768,
+      "height": 288,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-pta/4e18971528.webp",
+      "thumbnail": "/assets/campuses/cee-pta/4e18971528-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering, Kallooppara, Thiruvalla — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cek.ac.in/",
+      "original": "https://cek.ac.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-07-at-12.50.33-PM-768x512.webp",
+      "credit": "College of Engineering, Kallooppara, Thiruvalla",
+      "width": 768,
+      "height": 512,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-knp": [
+    {
+      "src": "/assets/campuses/cee-knp/ee615d5bb3.webp",
+      "thumbnail": "/assets/campuses/cee-knp/ee615d5bb3-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Karunagappally, Kollam — campus photograph. Source: www.ceknpy.ac.in. Capture date not supplied.",
+      "source": "https://www.ceknpy.ac.in/public/gallery",
+      "original": "https://ceknpy.ac.in/public/uploads/photos/cropped/IMG_8290edit616a73e344ce6.jpg",
+      "credit": "www.ceknpy.ac.in",
+      "width": 500,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mnr": [
+    {
+      "src": "/assets/campuses/cee-mnr/06f691d24a.webp",
+      "thumbnail": "/assets/campuses/cee-mnr/06f691d24a-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Munnar — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cemunnar.ac.in/",
+      "original": "https://cemunnar.ac.in/wp-content/uploads/2026/11/slide-1-980x360-1.jpg",
+      "credit": "College of Engineering, Munnar",
+      "width": 980,
+      "height": 360,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mnr/51b4ae28e2.webp",
+      "thumbnail": "/assets/campuses/cee-mnr/51b4ae28e2-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering, Munnar — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cemunnar.ac.in/",
+      "original": "https://cemunnar.ac.in/wp-content/uploads/2026/11/slide-8-e1494503203657-940x300-1.jpg",
+      "credit": "College of Engineering, Munnar",
+      "width": 940,
+      "height": 300,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mnr/84c8b5be46.webp",
+      "thumbnail": "/assets/campuses/cee-mnr/84c8b5be46-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering, Munnar — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cemunnar.ac.in/",
+      "original": "https://cemunnar.ac.in/wp-content/uploads/2026/11/slide-7-980x360-1.jpg",
+      "credit": "College of Engineering, Munnar",
+      "width": 980,
+      "height": 360,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mnr/63c11a110c.webp",
+      "title": "Campus archive",
+      "caption": "Archival campus photograph, 17 June 2011.",
+      "description": "A dated campus view; buildings and surroundings may have changed since this photograph.",
+      "source": "https://commons.wikimedia.org/wiki/File:Munnar_engineering_college.jpg",
+      "credit": "Sivahari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "capturedOn": "17 June 2011",
+      "thumbnail": "/assets/campuses/cee-mnr/63c11a110c-thumb.webp",
+      "width": 1440,
+      "height": 1080,
+      "originalAsset": "/assets/fourth-batch/mnr.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-tkr": [
+    {
+      "src": "/assets/campuses/cee-tkr/b159b8cf85.webp",
+      "thumbnail": "/assets/campuses/cee-tkr/b159b8cf85-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Trikaripur — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/2557-college-of-engineering-trikaripur-placements-kasaragod",
+      "original": "https://www.collegebatch.com/static/clg-gallery/college-of-engineering-trikaripur-kasaragod-271011.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vda": [
+    {
+      "src": "/assets/campuses/cee-vda/a057962abe.webp",
+      "thumbnail": "/assets/campuses/cee-vda/a057962abe-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering, Vadakara — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cev.ac.in/en/",
+      "original": "https://www.cev.ac.in/en/wp-content/uploads/2017/12/RGM_5940-1-980x400.jpg",
+      "credit": "College of Engineering, Vadakara",
+      "width": 980,
+      "height": 400,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-vda/d4c0f1ce6e.webp",
+      "thumbnail": "/assets/campuses/cee-vda/d4c0f1ce6e-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering, Vadakara — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.cev.ac.in/en/",
+      "original": "https://www.cev.ac.in/en/wp-content/uploads/2017/12/RGM_5877-980x400.jpg",
+      "credit": "College of Engineering, Vadakara",
+      "width": 980,
+      "height": 400,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-chn": [
+    {
+      "src": "/assets/campuses/cee-chn/6ab44a83da.webp",
+      "thumbnail": "/assets/campuses/cee-chn/6ab44a83da-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering,Chengannoor — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://ceconline.edu/",
+      "original": "https://ceconline.edu/wp-content/uploads/elementor/thumbs/IMG20220704082319-scaled-qowqfnm4xughysnta507qcl1oe2aga4mefdszhovgg.jpg",
+      "credit": "College of Engineering,Chengannoor",
+      "width": 1440,
+      "height": 606,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-chn/c319ce4516.webp",
+      "thumbnail": "/assets/campuses/cee-chn/c319ce4516-thumb.webp",
+      "title": "Around the campus",
+      "caption": "College of Engineering,Chengannoor — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://ceconline.edu/",
+      "original": "https://ceconline.edu/wp-content/uploads/elementor/thumbs/pic1-01-1-scaled-qowqedk1mypg5wipr33hu67gkidaz41rw3f0gxl5xc.jpeg",
+      "credit": "College of Engineering,Chengannoor",
+      "width": 1440,
+      "height": 606,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-chn/f9895fbcfb.webp",
+      "title": "Campus archive",
+      "caption": "Archival campus photograph, 4 February 2023.",
+      "description": "A dated campus view; buildings and surroundings may have changed since this photograph.",
+      "source": "https://commons.wikimedia.org/wiki/File:IHRD_college_of_engineering_chengannur.jpg",
+      "credit": "Vachan5678",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "capturedOn": "4 February 2023",
+      "thumbnail": "/assets/campuses/cee-chn/f9895fbcfb-thumb.webp",
+      "width": 1440,
+      "height": 1920,
+      "originalAsset": "/assets/fourth-batch/chn.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 4.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-cek": [
+    {
+      "src": "/assets/campuses/cee-cek/0a42199dbb.webp",
+      "thumbnail": "/assets/campuses/cee-cek/0a42199dbb-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering,Kottarakkara, Kollam — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/2856-college-of-engineering-kottarakkara-campus-tour-kollam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/college-of-engineering-kottarakkara-kollam-274655.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-tly": [
+    {
+      "src": "/assets/campuses/cee-tly/f306424181.webp",
+      "thumbnail": "/assets/campuses/cee-tly/f306424181-thumb.webp",
+      "title": "The campus",
+      "caption": "College of Engineering,Thalassery, Kannur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://cethalassery.ac.in/",
+      "original": "https://cethalassery.ac.in/images/landing%20(1).jpg",
+      "credit": "College of Engineering,Thalassery, Kannur",
+      "width": 1440,
+      "height": 768,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cet": [
+    {
+      "src": "/assets/campuses/cet/24a1ec418b.webp",
+      "title": "The campus",
+      "caption": "College of Engineering Trivandrum — main academic building. Official college photograph.",
+      "source": "https://www.cet.ac.in/the-college/",
+      "thumbnail": "/assets/campuses/cet/24a1ec418b-thumb.webp",
+      "width": 1128,
+      "height": 379,
+      "originalAsset": "/assets/cet/campus-panorama.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner; reuse permission has not been established."
+    },
+    {
+      "src": "/assets/campuses/cet/695508f439.webp",
+      "title": "Campus from above",
+      "caption": "College of Engineering Trivandrum — campus aerial view. Official college photograph.",
+      "source": "https://www.cet.ac.in/the-college/",
+      "thumbnail": "/assets/campuses/cet/695508f439-thumb.webp",
+      "width": 1440,
+      "height": 368,
+      "originalAsset": "/assets/cet/campus-aerial.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner; reuse permission has not been established."
+    }
+  ],
+  "cee-ekc": [
+    {
+      "src": "/assets/campuses/cee-ekc/fa72f628c0.webp",
+      "thumbnail": "/assets/campuses/cee-ekc/fa72f628c0-thumb.webp",
+      "title": "The campus",
+      "caption": "Eranad Knowledge City Technical Campus, Malappuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://ekctc.edu.in/",
+      "original": "https://ekctc.edu.in/wp-content/uploads/2024/08/campus.jpg",
+      "credit": "Eranad Knowledge City Technical Campus, Malappuram",
+      "width": 1440,
+      "height": 410,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established.",
+      "description": "Campus photograph cropped from the college website banner. The source retains the complete original banner."
+    }
+  ],
+  "fisat": [
+    {
+      "src": "/assets/campuses/fisat/5c4f8b5c24.webp",
+      "thumbnail": "/assets/campuses/fisat/5c4f8b5c24-thumb.webp",
+      "title": "The campus",
+      "caption": "Federal Institute of Science and Technology — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/2582-federal-institute-of-science-and-technology-campus-tour-ernakulam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/federal-institute-of-science-technology-ernakulam-271186.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-knr": [
+    {
+      "src": "/assets/campuses/cee-knr/d9f1dffa3f.webp",
+      "thumbnail": "/assets/campuses/cee-knr/d9f1dffa3f-thumb.webp",
+      "title": "The campus",
+      "caption": "Government College of Engineering, Kannur — campus photograph. Source: www.mycampusadmission.com. Capture date not supplied.",
+      "source": "https://www.mycampusadmission.com/college/government-college-of-engineering-kannur",
+      "original": "https://www.mycampusadmission.com/aaamydashboard/html/images/1769750415_171.jpg",
+      "credit": "www.mycampusadmission.com",
+      "width": 803,
+      "height": 505,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "barton": [
+    {
+      "src": "/assets/campuses/barton/e2d0fda4ac.webp",
+      "thumbnail": "/assets/campuses/barton/e2d0fda4ac-thumb.webp",
+      "title": "The campus",
+      "caption": "Government Engineering College Barton Hill — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.gecbh.ac.in/about-us.php",
+      "original": "https://www.gecbh.ac.in/images/about/college.jpg",
+      "credit": "Government Engineering College Barton Hill",
+      "width": 720,
+      "height": 480,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-idk": [
+    {
+      "src": "/assets/campuses/cee-idk/57d3c4a168.webp",
+      "title": "Idukki campus archive",
+      "caption": "Government Engineering College Idukki, photographed 16 February 2019.",
+      "description": "Archival campus building photograph; current conditions may differ.",
+      "source": "https://commons.wikimedia.org/wiki/File:Government_Engineering_college,_Idukki.jpg",
+      "credit": "Mujeebcpy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "capturedOn": "16 February 2019",
+      "thumbnail": "/assets/campuses/cee-idk/57d3c4a168-thumb.webp",
+      "width": 1440,
+      "height": 1080,
+      "originalAsset": "/assets/fifth-batch/idk.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 4.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "geck": [
+    {
+      "src": "/assets/campuses/geck/b49538d420.webp",
+      "title": "The campus",
+      "caption": "Government Engineering College Kozhikode — main academic building. Official college photograph.",
+      "source": "https://www.geckkd.ac.in/",
+      "thumbnail": "/assets/campuses/geck/b49538d420-thumb.webp",
+      "width": 1440,
+      "height": 615,
+      "originalAsset": "/assets/geck/campus-wide.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner; reuse permission has not been established."
+    },
+    {
+      "src": "/assets/campuses/geck/ec64c8efd7.webp",
+      "title": "Campus entrance",
+      "caption": "Government Engineering College Kozhikode — campus entrance. Official college photograph.",
+      "source": "https://www.geckkd.ac.in/about.php",
+      "thumbnail": "/assets/campuses/geck/ec64c8efd7-thumb.webp",
+      "width": 1024,
+      "height": 410,
+      "originalAsset": "/assets/geck/campus-about.jpeg",
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner; reuse permission has not been established."
+    },
+    {
+      "src": "/assets/campuses/geck/372a55e5c3.webp",
+      "title": "Hostel building",
+      "caption": "Government Engineering College Kozhikode — ladies hostel. Official college photograph.",
+      "source": "https://www.geckkd.ac.in/hostel.php",
+      "thumbnail": "/assets/campuses/geck/372a55e5c3-thumb.webp",
+      "width": 1080,
+      "height": 582,
+      "originalAsset": "/assets/geck/hostel.jpeg",
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner; reuse permission has not been established."
+    }
+  ],
+  "cee-pkd": [
+    {
+      "src": "/assets/campuses/cee-pkd/de5a722ffd.webp",
+      "thumbnail": "/assets/campuses/cee-pkd/de5a722ffd-thumb.webp",
+      "title": "The campus",
+      "caption": "Government Engineering College, Palakkad — campus photograph. Source: findmycollege.com. Capture date not supplied.",
+      "source": "https://findmycollege.com/colleges/government-engineering-college-gec-sreekrishnapuram-palakkad-2351",
+      "original": "https://assets.findmycollege.com/FMC_IMAGES/2351/google_review_assets/ChZDSUhNMG9nS0VJQ0FnSUNpN3R2QlRnEAE_8.jpg",
+      "credit": "findmycollege.com",
+      "width": 512,
+      "height": 384,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-wyd": [
+    {
+      "src": "/assets/campuses/cee-wyd/7f53a2bfe5.webp",
+      "thumbnail": "/assets/campuses/cee-wyd/7f53a2bfe5-thumb.webp",
+      "title": "The campus",
+      "caption": "Government Engineering College, Wayanad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.gecwyd.ac.in/",
+      "original": "https://www.gecwyd.ac.in/wp-content/uploads/2017/01/IMG_2713.jpg",
+      "credit": "Government Engineering College, Wayanad",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-wyd/ff7248eef4.webp",
+      "thumbnail": "/assets/campuses/cee-wyd/ff7248eef4-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Government Engineering College, Wayanad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.gecwyd.ac.in/",
+      "original": "https://www.gecwyd.ac.in/wp-content/uploads/2017/01/IMG_2701.jpg",
+      "credit": "Government Engineering College, Wayanad",
+      "width": 1440,
+      "height": 680,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "gect": [
+    {
+      "src": "/assets/campuses/gect/5d19b2404f.webp",
+      "title": "Campus archive",
+      "caption": "Archival campus photograph, 13 February 2019.",
+      "description": "A dated campus view; current buildings and surroundings may differ.",
+      "source": "https://commons.wikimedia.org/wiki/File:Government_Engineering_College_Thrissur_Main_Block.jpg",
+      "credit": "KannanVM",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "capturedOn": "13 February 2019",
+      "thumbnail": "/assets/campuses/gect/5d19b2404f-thumb.webp",
+      "width": 1440,
+      "height": 963,
+      "originalAsset": "/assets/sixth-batch/gect.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 4.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "rit": [
+    {
+      "src": "/assets/campuses/rit/c289abce12.webp",
+      "title": "Campus archive",
+      "caption": "Archival campus photograph, 27 March 2013.",
+      "description": "A dated campus view; current buildings and surroundings may differ.",
+      "source": "https://commons.wikimedia.org/wiki/File:RIT_Kottayam.JPG",
+      "credit": "Sivahari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "capturedOn": "27 March 2013",
+      "thumbnail": "/assets/campuses/rit/c289abce12-thumb.webp",
+      "width": 1440,
+      "height": 1080,
+      "originalAsset": "/assets/sixth-batch/rit.jpg",
+      "reviewedOn": "2026-12-17",
+      "rights": "CC BY-SA 3.0; retain attribution and applicable licence terms."
+    }
+  ],
+  "cee-gik": [
+    {
+      "src": "/assets/campuses/cee-gik/555a494348.webp",
+      "thumbnail": "/assets/campuses/cee-gik/555a494348-thumb.webp",
+      "title": "The campus",
+      "caption": "Gregorian Institute of Technology,Kanjirampara,Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://git.ac.in/about/",
+      "original": "https://git.ac.in/wp-content/uploads/elementor/thumbs/About-Image-qnug1k3gx4c5se2nduymqcikxboq6pc3ak52zes5hs.jpg",
+      "credit": "Gregorian Institute of Technology,Kanjirampara,Kottayam",
+      "width": 690,
+      "height": 520,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-hgw": [
+    {
+      "src": "/assets/campuses/cee-hgw/9805f802f1.webp",
+      "thumbnail": "/assets/campuses/cee-hgw/9805f802f1-thumb.webp",
+      "title": "The campus",
+      "caption": "Holy Grace Academy of Engineering, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://holygraceengineering.com/",
+      "original": "https://holygraceengineering.com/wp-content/uploads/2025/07/engineering-college-in-thrissur.webp",
+      "credit": "Holy Grace Academy of Engineering, Thrissur",
+      "width": 1440,
+      "height": 752,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-hgw/567e8b0ebd.webp",
+      "thumbnail": "/assets/campuses/cee-hgw/567e8b0ebd-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Holy Grace Academy of Engineering, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://holygraceengineering.com/",
+      "original": "https://holygraceengineering.com/wp-content/uploads/2025/07/aboutus-img.jpg",
+      "credit": "Holy Grace Academy of Engineering, Thrissur",
+      "width": 1257,
+      "height": 801,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ies": [
+    {
+      "src": "/assets/campuses/cee-ies/dcc93a21a1.webp",
+      "thumbnail": "/assets/campuses/cee-ies/dcc93a21a1-thumb.webp",
+      "title": "The campus",
+      "caption": "I E S College of Engineering, Thrissur — campus photograph. Source: collegedunia.com. Capture date not supplied.",
+      "source": "https://collegedunia.com/college/13746-ies-college-of-engineering-iesce-thrissur/gallery",
+      "original": "https://image-static.collegedunia.com/public/college_data/images/campusimage/1418813272IES.jpg",
+      "credit": "collegedunia.com",
+      "width": 491,
+      "height": 400,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ece": [
+    {
+      "src": "/assets/campuses/cee-ece/b6fb043f1c.webp",
+      "thumbnail": "/assets/campuses/cee-ece/b6fb043f1c-thumb.webp",
+      "title": "The campus",
+      "caption": "ICCS College of Engineering and Management, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.iccscem.ac.in/gallery.php",
+      "original": "https://www.iccscem.ac.in/assets/img/slider/college-image.jpg",
+      "credit": "ICCS College of Engineering and Management, Thrissur",
+      "width": 1440,
+      "height": 695,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ice": [
+    {
+      "src": "/assets/campuses/cee-ice/791151230a.webp",
+      "thumbnail": "/assets/campuses/cee-ice/791151230a-thumb.webp",
+      "title": "The campus",
+      "caption": "Ilahia College of Engineering and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://icet.ac.in/",
+      "original": "https://icet.ac.in/wp-content/uploads/2026/02/pharmacy.jpeg",
+      "credit": "Ilahia College of Engineering and Technology, Ernakulam",
+      "width": 1273,
+      "height": 655,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-igw": [
+    {
+      "src": "/assets/campuses/cee-igw/ee1d066c73.webp",
+      "thumbnail": "/assets/campuses/cee-igw/ee1d066c73-thumb.webp",
+      "title": "The campus",
+      "caption": "Indira Gandhi Institute of Engineering and Technology, Ernakulam — campus photograph. Source: www.careers360.com. Capture date not supplied.",
+      "source": "https://www.careers360.com/colleges/indira-gandhi-institute-of-engineering-and-technology-ernakulam",
+      "original": "https://cache.careers360.mobi/media/presets/720X480/colleges/social-media/media-gallery/4226/2020/11/4/Campus-View%20of%20Indira%20Gandhi%20Institute%20of%20Engineering%20and%20Technology%20Ernakulam_Campus-View.png",
+      "credit": "www.careers360.com",
+      "width": 720,
+      "height": 480,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ucc": [
+    {
+      "src": "/assets/campuses/cee-ucc/b513c46f2f.webp",
+      "thumbnail": "/assets/campuses/cee-ucc/b513c46f2f-thumb.webp",
+      "title": "The campus",
+      "caption": "Institute of Engineering and Technology, Malappuram — campus photograph. Source: studyriserr.com. Capture date not supplied.",
+      "source": "https://studyriserr.com/college/17459-calicut-university-institute-of-engineering-technology-cuiet-malappuram",
+      "original": "https://studyriserr.com/images/cover/171363198928483_CUIET.jpg",
+      "credit": "studyriserr.com",
+      "width": 1024,
+      "height": 768,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-jbt": [
+    {
+      "src": "/assets/campuses/cee-jbt/914555a31c.webp",
+      "thumbnail": "/assets/campuses/cee-jbt/914555a31c-thumb.webp",
+      "title": "The campus",
+      "caption": "Jai Bharath College of Management and Engineering Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.jaibharathengg.com/",
+      "original": "https://www.jaibharathengg.com/_ipx/_/assets/images/study-at-jai-bharath.jpg",
+      "credit": "Jai Bharath College of Management and Engineering Technology, Ernakulam",
+      "width": 895,
+      "height": 529,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-jce": [
+    {
+      "src": "/assets/campuses/cee-jce/ba08347c80.webp",
+      "thumbnail": "/assets/campuses/cee-jce/ba08347c80-thumb.webp",
+      "title": "The campus",
+      "caption": "Jawaharlal College of Engineering and Technology, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.jawaharlalcolleges.com/",
+      "original": "https://www.jawaharlalcolleges.com/assets/img/about_us_college.webp",
+      "credit": "Jawaharlal College of Engineering and Technology, Palakkad",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-jce/724b8e39e7.webp",
+      "thumbnail": "/assets/campuses/cee-jce/724b8e39e7-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Jawaharlal College of Engineering and Technology, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.jawaharlalcolleges.com/about.php",
+      "original": "https://www.jawaharlalcolleges.com/images/about-img.jpg",
+      "credit": "Jawaharlal College of Engineering and Technology, Palakkad",
+      "width": 1440,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-jit": [
+    {
+      "src": "/assets/campuses/cee-jit/d912a4b7d1.webp",
+      "thumbnail": "/assets/campuses/cee-jit/d912a4b7d1-thumb.webp",
+      "title": "The campus",
+      "caption": "John Cox Memorial C S I Institute of Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.jcmcsiit.ac.in/",
+      "original": "https://www.jcmcsiit.ac.in/_next/image?url=https%3A%2F%2Fwww.jcmcsiit.ac.in%2Fimg%2F01.jpg&w=1080&q=75",
+      "credit": "John Cox Memorial C S I Institute of Technology, Thiruvananthapuram",
+      "width": 1080,
+      "height": 341,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-jec": [
+    {
+      "src": "/assets/campuses/cee-jec/1fa02d3211.webp",
+      "thumbnail": "/assets/campuses/cee-jec/1fa02d3211-thumb.webp",
+      "title": "The campus",
+      "caption": "Jyothi Engineering College, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.jecc.ac.in/",
+      "original": "https://www.jecc.ac.in/video/002%20jyothi%20front3.jpg",
+      "credit": "Jyothi Engineering College, Thrissur",
+      "width": 1440,
+      "height": 783,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kme": [
+    {
+      "src": "/assets/campuses/cee-kme/f1186c4ae4.webp",
+      "thumbnail": "/assets/campuses/cee-kme/f1186c4ae4-thumb.webp",
+      "title": "The campus",
+      "caption": "K M E A Engineering College, Cochin — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.kmeacollege.ac.in/",
+      "original": "https://www.kmeacollege.ac.in/wp-content/uploads/2024/02/KMEA-Engineering-College-Img-2-1024x683.jpg",
+      "credit": "K M E A Engineering College, Cochin",
+      "width": 1024,
+      "height": 683,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kmw": [
+    {
+      "src": "/assets/campuses/cee-kmw/fbbe8e7678.webp",
+      "thumbnail": "/assets/campuses/cee-kmw/fbbe8e7678-thumb.webp",
+      "title": "The campus",
+      "caption": "KMCT College of Engineering for Women, Kozhikode — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.kmctcew.ac.in/about-us",
+      "original": "https://www.kmctcew.ac.in/img/infra-banner.webp",
+      "credit": "KMCT College of Engineering for Women, Kozhikode",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kmc": [
+    {
+      "src": "/assets/campuses/cee-kmc/c34c043833.webp",
+      "thumbnail": "/assets/campuses/cee-kmc/c34c043833-thumb.webp",
+      "title": "The campus",
+      "caption": "KMCT College of Engineering, Kozhikode — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://kmctcoe.ac.in/gallery",
+      "original": "https://kmctcoe.ac.in/img/about-us-banner.webp",
+      "credit": "KMCT College of Engineering, Kozhikode",
+      "width": 1440,
+      "height": 660,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kmt": [
+    {
+      "src": "/assets/campuses/cee-kmt/b70286e4d9.webp",
+      "thumbnail": "/assets/campuses/cee-kmt/b70286e4d9-thumb.webp",
+      "title": "The campus",
+      "caption": "KMCT Institute of Emerging Technology and Management, Mukkam, Kozhikode — campus photograph. Source: www.kmct.org. Capture date not supplied.",
+      "source": "https://www.kmct.org/",
+      "original": "https://www.kmct.org/images/institution/imageimage13bc77157d7d067c72ee992cd25ebc02195a7647.jpg",
+      "credit": "www.kmct.org",
+      "width": 1440,
+      "height": 924,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kmi": [
+    {
+      "src": "/assets/campuses/cee-kmi/84292d282b.webp",
+      "thumbnail": "/assets/campuses/cee-kmi/84292d282b-thumb.webp",
+      "title": "The campus",
+      "caption": "KMCT Institute of Technology and Management,Kuttipuram,Malappuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.kmctitm.org/infrastructure",
+      "original": "https://www.kmctitm.org/images/banner-images/image42bc6a45c63318c6a7301a5f0bc8923de14b683f.jpg",
+      "credit": "KMCT Institute of Technology and Management,Kuttipuram,Malappuram",
+      "width": 1440,
+      "height": 435,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cou": [
+    {
+      "src": "/assets/campuses/cee-cou/4836ae8e26.webp",
+      "thumbnail": "/assets/campuses/cee-cou/4836ae8e26-thumb.webp",
+      "title": "The campus",
+      "caption": "KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://kufos.ac.in/",
+      "original": "https://kufos.ac.in/wp-content/uploads/2025/09/slider-export.jpg",
+      "credit": "KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam",
+      "width": 1440,
+      "height": 768,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cou/25a1df2460.webp",
+      "thumbnail": "/assets/campuses/cee-cou/25a1df2460-thumb.webp",
+      "title": "Around the campus",
+      "caption": "KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://kufos.ac.in/",
+      "original": "https://kufos.ac.in/wp-content/uploads/2025/09/slider-02.jpg",
+      "credit": "KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cou/484c29d3e4.webp",
+      "thumbnail": "/assets/campuses/cee-cou/484c29d3e4-thumb.webp",
+      "title": "Around the campus",
+      "caption": "KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://kufos.ac.in/",
+      "original": "https://kufos.ac.in/wp-content/uploads/2025/09/slider-06.jpg",
+      "credit": "KUFOS, School of Ocean Engineering and Underwater Technology, Ernakulam",
+      "width": 1440,
+      "height": 803,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kve": [
+    {
+      "src": "/assets/campuses/cee-kve/2eb0c23485.webp",
+      "thumbnail": "/assets/campuses/cee-kve/2eb0c23485-thumb.webp",
+      "title": "The campus",
+      "caption": "KVM College of Engineering and Information Technology, Alappuzha — campus photograph. Source: collegedunia.com. Capture date not supplied.",
+      "source": "https://collegedunia.com/college/13952-kvm-college-of-engineering-and-information-technology-cherthala/placement",
+      "original": "https://image-static.collegedunia.com/public/college_data/images/campusimage/14520836571.png",
+      "credit": "collegedunia.com",
+      "width": 840,
+      "height": 495,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kct": [
+    {
+      "src": "/assets/campuses/cee-kct/e1e0565520.webp",
+      "thumbnail": "/assets/campuses/cee-kct/e1e0565520-thumb.webp",
+      "title": "The campus",
+      "caption": "Kelappaji College of Agricultural Engineering and Food Technology, Tavanur — campus photograph. Source: studyriserr.com. Capture date not supplied.",
+      "source": "https://studyriserr.com/college/17619-kelappaji-college-of-agricultural-engineering-technology-kcaet-tavanur-malappuram",
+      "original": "https://studyriserr.com/images/cover/17136322476658_KCAET_NEW.jpg",
+      "credit": "studyriserr.com",
+      "width": 1002,
+      "height": 410,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-kit": [
+    {
+      "src": "/assets/campuses/cee-kit/a688e8a025.webp",
+      "thumbnail": "/assets/campuses/cee-kit/a688e8a025-thumb.webp",
+      "title": "The campus",
+      "caption": "Kottayam Institute of Technology and Science, Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.kitsgroup.ac.in/",
+      "original": "https://www.kitsgroup.ac.in/images/bg/bg4.jpg",
+      "credit": "Kottayam Institute of Technology and Science, Kottayam",
+      "width": 1440,
+      "height": 590,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-kit/2518e9bce6.webp",
+      "thumbnail": "/assets/campuses/cee-kit/2518e9bce6-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Kottayam Institute of Technology and Science, Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.kitsgroup.ac.in/about.php",
+      "original": "https://www.kitsgroup.ac.in/images/about/5.jpg",
+      "credit": "Kottayam Institute of Technology and Science, Kottayam",
+      "width": 640,
+      "height": 460,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ksd": [
+    {
+      "src": "/assets/campuses/cee-ksd/d1eceaf8a7.webp",
+      "thumbnail": "/assets/campuses/cee-ksd/d1eceaf8a7-thumb.webp",
+      "title": "The campus",
+      "caption": "LBS College of Engineering, Kasaragod — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://lbscek.ac.in/",
+      "original": "https://lbscek.ac.in/wp-content/uploads/2024/03/IMG_2616.jpg",
+      "credit": "LBS College of Engineering, Kasaragod",
+      "width": 1440,
+      "height": 679,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-ksd/aa46d5c8c1.webp",
+      "thumbnail": "/assets/campuses/cee-ksd/aa46d5c8c1-thumb.webp",
+      "title": "Around the campus",
+      "caption": "LBS College of Engineering, Kasaragod — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://lbscek.ac.in/",
+      "original": "https://lbscek.ac.in/wp-content/uploads/2024/05/slider-new12.jpg",
+      "credit": "LBS College of Engineering, Kasaragod",
+      "width": 1380,
+      "height": 713,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-lbt": [
+    {
+      "src": "/assets/campuses/cee-lbt/754f4034e3.webp",
+      "thumbnail": "/assets/campuses/cee-lbt/754f4034e3-thumb.webp",
+      "title": "The campus",
+      "caption": "LBS Institute of Technology for Women, Thiruvananthapuram — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/2648-lbs-institute-of-technology-for-women-campus-tour-thiruvananthapuram",
+      "original": "https://www.collegebatch.com/static/clg-gallery/lbs-institute-of-technology-for-women-thiruvananthapuram-272329.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-lmc": [
+    {
+      "src": "/assets/campuses/cee-lmc/510c33ed05.webp",
+      "thumbnail": "/assets/campuses/cee-lmc/510c33ed05-thumb.webp",
+      "title": "The campus",
+      "caption": "Lourdes Matha College of Science and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://lmcst.ac.in/",
+      "original": "https://lmcst.ac.in/wp-content/uploads/2025/09/IMG_8374-scaled.jpg",
+      "credit": "Lourdes Matha College of Science and Technology, Thiruvananthapuram",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mea": [
+    {
+      "src": "/assets/campuses/cee-mea/41622b5c5f.webp",
+      "thumbnail": "/assets/campuses/cee-mea/41622b5c5f-thumb.webp",
+      "title": "The campus",
+      "caption": "M E A Engineering College, Vengoor — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.meaec.edu.in/photo-gallery.php",
+      "original": "https://www.meaec.edu.in/images/campus.jpg",
+      "credit": "M E A Engineering College, Vengoor",
+      "width": 1067,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mes": [
+    {
+      "src": "/assets/campuses/cee-mes/b4576f41be.webp",
+      "thumbnail": "/assets/campuses/cee-mes/b4576f41be-thumb.webp",
+      "title": "The campus",
+      "caption": "M E S College of Engineering, Kuttippuram — campus photograph. Source: mesce.ac.in. Capture date not supplied.",
+      "source": "https://mesce.ac.in/best-practices",
+      "original": "https://mesce.ac.in/_next/static/images/campus6-98e93da8ca18748d0520d91c607e1dd8.jpg",
+      "credit": "mesce.ac.in",
+      "width": 588,
+      "height": 629,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mgc": [
+    {
+      "src": "/assets/campuses/cee-mgc/fd435bbeff.webp",
+      "thumbnail": "/assets/campuses/cee-mgc/fd435bbeff-thumb.webp",
+      "title": "The campus",
+      "caption": "M G College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mgcet.com/",
+      "original": "https://www.mgcet.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcampus.2da24857.png&w=3840&q=75",
+      "credit": "M G College of Engineering, Thiruvananthapuram",
+      "width": 1440,
+      "height": 665,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mgc/afd0d2e1d8.webp",
+      "thumbnail": "/assets/campuses/cee-mgc/afd0d2e1d8-thumb.webp",
+      "title": "Around the campus",
+      "caption": "M G College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mgcet.com/",
+      "original": "https://www.mgcet.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FIMG_3311.26722d3a.jpg&w=3840&q=75",
+      "credit": "M G College of Engineering, Thiruvananthapuram",
+      "width": 1440,
+      "height": 1080,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-dmc": [
+    {
+      "src": "/assets/campuses/cee-dmc/0ab7dfbd82.webp",
+      "thumbnail": "/assets/campuses/cee-dmc/0ab7dfbd82-thumb.webp",
+      "title": "The campus",
+      "caption": "M. Dasan Institute of Technology, Kozhikode — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/4423-m-dasan-institute-of-technology-campus-tour-kozhikode",
+      "original": "https://www.collegebatch.com/static/clg-gallery/m-dasan-institute-of-technology-kozhikode-325069.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mee": [
+    {
+      "src": "/assets/campuses/cee-mee/9edcb8708d.webp",
+      "thumbnail": "/assets/campuses/cee-mee/9edcb8708d-thumb.webp",
+      "title": "The campus",
+      "caption": "MES College of Engineering and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mescet.ac.in/gallery",
+      "original": "https://www.mescet.ac.in/images/bg-about-us.jpg",
+      "credit": "MES College of Engineering and Technology, Ernakulam",
+      "width": 1440,
+      "height": 627,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mee/65172a160c.webp",
+      "thumbnail": "/assets/campuses/cee-mee/65172a160c-thumb.webp",
+      "title": "Around the campus",
+      "caption": "MES College of Engineering and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mescet.ac.in/",
+      "original": "https://www.mescet.ac.in/images/mescet-campus.jpg",
+      "credit": "MES College of Engineering and Technology, Ernakulam",
+      "width": 1440,
+      "height": 959,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mek": [
+    {
+      "src": "/assets/campuses/cee-mek/1cc4422b7a.webp",
+      "thumbnail": "/assets/campuses/cee-mek/1cc4422b7a-thumb.webp",
+      "title": "The campus",
+      "caption": "MES Institute of Technology and Management, Kollam — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/3915-mes-institute-of-technology-and-management-campus-tour-kollam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/mes-institute-of-technology-management-kollam-317736.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mge": [
+    {
+      "src": "/assets/campuses/cee-mge/eb16f5cf70.webp",
+      "thumbnail": "/assets/campuses/cee-mge/eb16f5cf70-thumb.webp",
+      "title": "The campus",
+      "caption": "MGM College of Engineering & Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mgmcet.ac.in/",
+      "original": "https://www.mgmcet.ac.in/images/hero/campus-front.webp",
+      "credit": "MGM College of Engineering & Technology, Ernakulam",
+      "width": 1024,
+      "height": 700,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mge/4c32e5fda1.webp",
+      "thumbnail": "/assets/campuses/cee-mge/4c32e5fda1-thumb.webp",
+      "title": "Around the campus",
+      "caption": "MGM College of Engineering & Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mgmcet.ac.in/",
+      "original": "https://www.mgmcet.ac.in/images/campus/about-campus.webp",
+      "credit": "MGM College of Engineering & Technology, Ernakulam",
+      "width": 1003,
+      "height": 669,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ccv": [
+    {
+      "src": "/assets/campuses/cee-ccv/75b3275e57.webp",
+      "thumbnail": "/assets/campuses/cee-ccv/75b3275e57-thumb.webp",
+      "title": "The campus",
+      "caption": "MGM TECHNOLOGICAL CAMPUS,Valanchery — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mgmtc.in/",
+      "original": "https://www.mgmtc.in/images/mgm-banner1.jpg",
+      "credit": "MGM TECHNOLOGICAL CAMPUS,Valanchery",
+      "width": 1440,
+      "height": 734,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-ccv/a37c731fe4.webp",
+      "thumbnail": "/assets/campuses/cee-ccv/a37c731fe4-thumb.webp",
+      "title": "Around the campus",
+      "caption": "MGM TECHNOLOGICAL CAMPUS,Valanchery — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mgmtc.in/",
+      "original": "https://www.mgmtc.in/images/mgm-banner2.jpg",
+      "credit": "MGM TECHNOLOGICAL CAMPUS,Valanchery",
+      "width": 900,
+      "height": 1000,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vpe": [
+    {
+      "src": "/assets/campuses/cee-vpe/a8129627c8.webp",
+      "thumbnail": "/assets/campuses/cee-vpe/a8129627c8-thumb.webp",
+      "title": "The campus",
+      "caption": "Mahaguru Institute of Technology, Mavelikkara, Alappuzha — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mahagurutech.ac.in/",
+      "original": "https://www.mahagurutech.ac.in/NewWebsite/images/HeroBanner/mittopview.webp",
+      "credit": "Mahaguru Institute of Technology, Mavelikkara, Alappuzha",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mec": [
+    {
+      "src": "/assets/campuses/cee-mec/e891479134.webp",
+      "thumbnail": "/assets/campuses/cee-mec/e891479134-thumb.webp",
+      "title": "The campus",
+      "caption": "Malabar College of Engineering and Technology, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.malabarcet.ac.in/",
+      "original": "https://www.malabarcet.ac.in/assets/img/banner/banner2.jpg",
+      "credit": "Malabar College of Engineering and Technology, Thrissur",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mec/c0a0ffb684.webp",
+      "thumbnail": "/assets/campuses/cee-mec/c0a0ffb684-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Malabar College of Engineering and Technology, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.malabarcet.ac.in/",
+      "original": "https://www.malabarcet.ac.in/assets/img/about/1.jpg",
+      "credit": "Malabar College of Engineering and Technology, Thrissur",
+      "width": 585,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mlt": [
+    {
+      "src": "/assets/campuses/cee-mlt/6c95029c33.webp",
+      "thumbnail": "/assets/campuses/cee-mlt/6c95029c33-thumb.webp",
+      "title": "The campus",
+      "caption": "Malabar Institute of Technology, Kannur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://mitkannur.ac.in/gallery/",
+      "original": "https://mitkannur.ac.in/wp-content/uploads/2023/12/MIT-Kannur1.jpg",
+      "credit": "Malabar Institute of Technology, Kannur",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mlt/32f02b3e04.webp",
+      "thumbnail": "/assets/campuses/cee-mlt/32f02b3e04-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Malabar Institute of Technology, Kannur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://mitkannur.ac.in/gallery/",
+      "original": "https://mitkannur.ac.in/wp-content/uploads/2023/12/College-img-5.jpg",
+      "credit": "Malabar Institute of Technology, Kannur",
+      "width": 1280,
+      "height": 853,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mlm": [
+    {
+      "src": "/assets/campuses/cee-mlm/a19e232240.webp",
+      "thumbnail": "/assets/campuses/cee-mlm/a19e232240-thumb.webp",
+      "title": "The campus",
+      "caption": "Mangalam College of Engineering, Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mangalam.ac.in/",
+      "original": "https://www.mangalam.ac.in/assets/images/engineering/slider/1.jpg",
+      "credit": "Mangalam College of Engineering, Kottayam",
+      "width": 1177,
+      "height": 430,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "mace": [
+    {
+      "src": "/assets/campuses/mace/38675c65c9.webp",
+      "thumbnail": "/assets/campuses/mace/38675c65c9-thumb.webp",
+      "title": "The campus",
+      "caption": "Mar Athanasius College of Engineering — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/997-mar-athanasius-college-of-engineering-in-kothamangalam-fs025",
+      "original": "https://www.collegebatch.com/static/clg-gallery/mar-athanasius-college-of-engineering-kothamangalam-248541.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mbc": [
+    {
+      "src": "/assets/campuses/cee-mbc/8245a71c5d.webp",
+      "thumbnail": "/assets/campuses/cee-mbc/8245a71c5d-thumb.webp",
+      "title": "The campus",
+      "caption": "Mar Baselios Christian College of Engineering and Technology,Idukki — campus photograph. Source: mbcpeermade.com. Capture date not supplied.",
+      "source": "https://mbcpeermade.com/",
+      "original": "https://mbccet.ac.in/storage/uploads/banners/desktop_177504091858.jpg",
+      "credit": "mbcpeermade.com",
+      "width": 990,
+      "height": 1200,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mbt": [
+    {
+      "src": "/assets/campuses/cee-mbt/9aa82a8206.webp",
+      "thumbnail": "/assets/campuses/cee-mbt/9aa82a8206-thumb.webp",
+      "title": "The campus",
+      "caption": "Mar Baselios College of Engineering and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://mbcet.ac.in/",
+      "original": "https://mbcet.ac.in/wp-content/uploads/2018/12/about-banner.jpg",
+      "credit": "Mar Baselios College of Engineering and Technology, Thiruvananthapuram",
+      "width": 1440,
+      "height": 362,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mbi": [
+    {
+      "src": "/assets/campuses/cee-mbi/2acfaf80e3.webp",
+      "thumbnail": "/assets/campuses/cee-mbi/2acfaf80e3-thumb.webp",
+      "title": "The campus",
+      "caption": "Mar Baselios Institute of Technology and Science, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://mbits.ac.in/about-us/management/board-of-directors/",
+      "original": "https://mbits.ac.in/wp-content/uploads/2026/01/inner-banner-scaled.jpeg",
+      "credit": "Mar Baselios Institute of Technology and Science, Ernakulam",
+      "width": 1440,
+      "height": 809,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mce": [
+    {
+      "src": "/assets/campuses/cee-mce/af149eed76.webp",
+      "thumbnail": "/assets/campuses/cee-mce/af149eed76-thumb.webp",
+      "title": "The campus",
+      "caption": "Marian Engineering College, Thiruvananthapuram — campus photograph. Source: www.siscon2025.marian.ac.in. Capture date not supplied.",
+      "source": "https://www.siscon2025.marian.ac.in/about.html",
+      "original": "https://www.siscon2025.marian.ac.in/assets/images/marian-college.jpg",
+      "credit": "www.siscon2025.marian.ac.in",
+      "width": 1143,
+      "height": 571,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cim": [
+    {
+      "src": "/assets/campuses/cee-cim/2fde684034.webp",
+      "thumbnail": "/assets/campuses/cee-cim/2fde684034-thumb.webp",
+      "title": "The campus",
+      "caption": "Mentor Academy for Design Entrepreneurship Innovation and Technology , Ettapilly, Ernakulam — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/20940-mentor-academy-for-design-entrepreneurship-and-technology-campus-tour-ernakulam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/mentor-academy-for-design-entrepreneurship-technology-ernakulam-324802.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-cim/9d8d9e77a9.webp",
+      "thumbnail": "/assets/campuses/cee-cim/9d8d9e77a9-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Mentor Academy for Design Entrepreneurship Innovation and Technology , Ettapilly, Ernakulam — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/20940-mentor-academy-for-design-entrepreneurship-and-technology-campus-tour-ernakulam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/mentor-academy-for-design-entrepreneurship-technology-ernakulam-324807.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-met": [
+    {
+      "src": "/assets/campuses/cee-met/195bed9bd1.webp",
+      "thumbnail": "/assets/campuses/cee-met/195bed9bd1-thumb.webp",
+      "title": "The campus",
+      "caption": "Mets School of Engineering, Thrissur — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/4549-mets-school-of-engineering-mala-in-thrissur",
+      "original": "https://www.collegebatch.com/static/clg-gallery/mets-school-of-engineering-mala-thrissur-286729.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "mec": [
+    {
+      "src": "/assets/campuses/mec/1f38b8bbb1.webp",
+      "thumbnail": "/assets/campuses/mec/1f38b8bbb1-thumb.webp",
+      "title": "The campus",
+      "caption": "Government Model Engineering College — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/1741-govt-model-engineering-college-campus-tour-kochi",
+      "original": "https://www.collegebatch.com/static/clg-gallery/govt-model-engineering-college-kochi-322411.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mct": [
+    {
+      "src": "/assets/campuses/cee-mct/4a89514b9e.webp",
+      "thumbnail": "/assets/campuses/cee-mct/4a89514b9e-thumb.webp",
+      "title": "The campus",
+      "caption": "Mohandas College of Engineering and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://mcet.ac.in/",
+      "original": "https://mcet.ac.in/wp-content/uploads/elementor/thumbs/home-about-qnk0vfqkqmjd05rlf3gbmdpn622vdpxn8rzqt4k2iy.jpg",
+      "credit": "Mohandas College of Engineering and Technology, Thiruvananthapuram",
+      "width": 930,
+      "height": 545,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mzc": [
+    {
+      "src": "/assets/campuses/cee-mzc/aa7a672cc4.webp",
+      "thumbnail": "/assets/campuses/cee-mzc/aa7a672cc4-thumb.webp",
+      "title": "The campus",
+      "caption": "Mount Zion College of Engineering, Pathanamthitta — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mzce.ac.in/about_us.php",
+      "original": "https://www.mzce.ac.in/images/mzcsl6.jpg",
+      "credit": "Mount Zion College of Engineering, Pathanamthitta",
+      "width": 1440,
+      "height": 540,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mcc": [
+    {
+      "src": "/assets/campuses/cee-mcc/c4b55230b1.webp",
+      "thumbnail": "/assets/campuses/cee-mcc/c4b55230b1-thumb.webp",
+      "title": "The campus",
+      "caption": "Musaliar College Of Engineering, Thiruvananthapuram — campus photograph. Source: collegedunia.com. Capture date not supplied.",
+      "source": "https://collegedunia.com/articles/c-59236-musaliar-college-of-engineering-chirayinkeezh-thiruvananthapuram-keam-expected-cutoff-rank-2025",
+      "original": "https://image-static.collegedunia.com/public/college_data/images/appImage/1508850960AppNew.jpg",
+      "credit": "collegedunia.com",
+      "width": 1200,
+      "height": 626,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mck": [
+    {
+      "src": "/assets/campuses/cee-mck/a60a66f84d.webp",
+      "thumbnail": "/assets/campuses/cee-mck/a60a66f84d-thumb.webp",
+      "title": "The campus",
+      "caption": "Musaliar College of Engineering and Technology, Pathanamthitta — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/3265-musaliar-college-of-engineering-and-technology-campus-tour-pathanamthitta",
+      "original": "https://www.collegebatch.com/static/clg-gallery/musaliar-college-of-engineering-technology-pathanamthitta-279762.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mus": [
+    {
+      "src": "/assets/campuses/cee-mus/f59e418fbe.webp",
+      "thumbnail": "/assets/campuses/cee-mus/f59e418fbe-thumb.webp",
+      "title": "The campus",
+      "caption": "Muslim Association College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mace.edu.in/engineer/campus.php",
+      "original": "https://www.mace.edu.in/engineer/img/banner.jpg",
+      "credit": "Muslim Association College of Engineering, Thiruvananthapuram",
+      "width": 1440,
+      "height": 701,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mus/4f0a3b02e1.webp",
+      "thumbnail": "/assets/campuses/cee-mus/4f0a3b02e1-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Muslim Association College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mace.edu.in/engineer/campus.php",
+      "original": "https://www.mace.edu.in/engineer/img/mace-slider.jpg",
+      "credit": "Muslim Association College of Engineering, Thiruvananthapuram",
+      "width": 1440,
+      "height": 720,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mus/d3a264aedf.webp",
+      "thumbnail": "/assets/campuses/cee-mus/d3a264aedf-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Muslim Association College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.mace.edu.in/engineer/index.php",
+      "original": "https://www.mace.edu.in/engineer/slider/1D6A5558.jpg",
+      "credit": "Muslim Association College of Engineering, Thiruvananthapuram",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mut": [
+    {
+      "src": "/assets/campuses/cee-mut/422ba1a05f.webp",
+      "thumbnail": "/assets/campuses/cee-mut/422ba1a05f-thumb.webp",
+      "title": "The campus",
+      "caption": "Muthoot Institute of Technology and Science,Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://mgmits.ac.in/",
+      "original": "https://mgmits.ac.in/storage/18261/Landing-page-banner-(2)-(2).webp",
+      "credit": "Muthoot Institute of Technology and Science,Ernakulam",
+      "width": 1024,
+      "height": 576,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-mut/5c9b5d43a1.webp",
+      "thumbnail": "/assets/campuses/cee-mut/5c9b5d43a1-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Muthoot Institute of Technology and Science,Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://mgmits.ac.in/rd-gallery",
+      "original": "https://mgmits.ac.in/storage/26571/banner-management.webp",
+      "credit": "Muthoot Institute of Technology and Science,Ernakulam",
+      "width": 1440,
+      "height": 528,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "nss": [
+    {
+      "src": "/assets/campuses/nss/3e3590670a.webp",
+      "thumbnail": "/assets/campuses/nss/3e3590670a-thumb.webp",
+      "title": "The campus",
+      "caption": "NSS College of Engineering — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/1001-nss-college-of-engineering-campus-tour-palakkad",
+      "original": "https://www.collegebatch.com/static/clg-gallery/nss-college-of-engineering-palakkad-248598.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-nce": [
+    {
+      "src": "/assets/campuses/cee-nce/6600e2cf18.webp",
+      "thumbnail": "/assets/campuses/cee-nce/6600e2cf18-thumb.webp",
+      "title": "The campus",
+      "caption": "Nehru College of Engineering and Research Centre, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://ncerc.ac.in/about-ncerc",
+      "original": "https://ncerc.ac.in/_next/static/media/explore_college.eb69ccbc.webp",
+      "credit": "Nehru College of Engineering and Research Centre, Thrissur",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-nce/fb1f75bed6.webp",
+      "thumbnail": "/assets/campuses/cee-nce/fb1f75bed6-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Nehru College of Engineering and Research Centre, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://ncerc.ac.in/about-ncerc/autonomous",
+      "original": "https://dyjws44yo4y63.cloudfront.net/images/aboutus/autonomous/college.webp",
+      "credit": "Nehru College of Engineering and Research Centre, Thrissur",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-nie": [
+    {
+      "src": "/assets/campuses/cee-nie/af8aa19347.webp",
+      "thumbnail": "/assets/campuses/cee-nie/af8aa19347-thumb.webp",
+      "title": "The campus",
+      "caption": "Nirmala College of Engineering Technology and Management, Thirissur — campus photograph. Source: www-engineering.blogspot.com. Capture date not supplied.",
+      "source": "https://www-engineering.blogspot.com/2019/01/mechatronics-engineering-colleges-kerala.html",
+      "original": "https://i0.wp.com/static.careers360.mobi/media/presets/720X480/colleges/social-media/media-gallery/3637/2019/2/18/Campus%20View%20of%20Nirmala%20College%20of%20Engineering%20Thrissur_Campus-view.jpg",
+      "credit": "www-engineering.blogspot.com",
+      "width": 720,
+      "height": 480,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-paa": [
+    {
+      "src": "/assets/campuses/cee-paa/d2db35028c.webp",
+      "thumbnail": "/assets/campuses/cee-paa/d2db35028c-thumb.webp",
+      "title": "The campus",
+      "caption": "P A Aziz College of Engineering and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://paacet.in/",
+      "original": "https://paacet.in/wp-content/uploads/slider/cache/5e3fd7b4eb6e6e8376f055714630a259/slider-02.jpg",
+      "credit": "P A Aziz College of Engineering and Technology, Thiruvananthapuram",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-paa/6da7f620d8.webp",
+      "thumbnail": "/assets/campuses/cee-paa/6da7f620d8-thumb.webp",
+      "title": "Around the campus",
+      "caption": "P A Aziz College of Engineering and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://paacet.in/",
+      "original": "https://paacet.in/wp-content/uploads/slider/cache/63a0804c6bae9fae79c80a03099b7dc1/slider-03.jpg",
+      "credit": "P A Aziz College of Engineering and Technology, Thiruvananthapuram",
+      "width": 1440,
+      "height": 935,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-paa/a6feaba14e.webp",
+      "thumbnail": "/assets/campuses/cee-paa/a6feaba14e-thumb.webp",
+      "title": "Around the campus",
+      "caption": "P A Aziz College of Engineering and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://paacet.in/",
+      "original": "https://paacet.in/wp-content/uploads/slider/cache/19bf782173e9ebba8ad42097d5a48ead/slider-04.jpg",
+      "credit": "P A Aziz College of Engineering and Technology, Thiruvananthapuram",
+      "width": 1300,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-prc": [
+    {
+      "src": "/assets/campuses/cee-prc/5208fcbee0.webp",
+      "thumbnail": "/assets/campuses/cee-prc/5208fcbee0-thumb.webp",
+      "title": "The campus",
+      "caption": "Providence College of Engineering, Chengannur — campus photograph. Source: www.educrib.com. Capture date not supplied.",
+      "source": "https://www.educrib.com/college/india/kerala/alappuzha/chengannur/providence-college-of-engineering-chengannur-105143",
+      "original": "https://storage.googleapis.com/educrib/colleges/uploads/Providence%20College%20of%20Engineering%2C%20Chengannur%20Featured%20Pic.jpg",
+      "credit": "www.educrib.com",
+      "width": 800,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-rie": [
+    {
+      "src": "/assets/campuses/cee-rie/3b88994b76.webp",
+      "thumbnail": "/assets/campuses/cee-rie/3b88994b76-thumb.webp",
+      "title": "The campus",
+      "caption": "Rajadhani Institute of Engineering and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.riet.net.in/",
+      "original": "https://www.riet.net.in/wp-content/uploads/2023/08/college.jpg",
+      "credit": "Rajadhani Institute of Engineering and Technology, Thiruvananthapuram",
+      "width": 1440,
+      "height": 932,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ame": [
+    {
+      "src": "/assets/campuses/cee-ame/9127f05d25.webp",
+      "thumbnail": "/assets/campuses/cee-ame/9127f05d25-thumb.webp",
+      "title": "The campus",
+      "caption": "Rajadhani Institute of Science and Technology, Palakkad — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/reviews/32434-rajadhani-institute-of-science-and-technology-palakkad",
+      "original": "https://www.collegebatch.com/static/clg-gallery/rajadhani-institute-of-science-technology-palakkad-318916.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "rajagiri": [
+    {
+      "src": "/assets/campuses/rajagiri/54ed05c73d.webp",
+      "thumbnail": "/assets/campuses/rajagiri/54ed05c73d-thumb.webp",
+      "title": "The campus",
+      "caption": "Rajagiri School of Engineering & Technology — campus photograph. Source: www.rajagiritech.ac.in. Capture date not supplied.",
+      "source": "https://www.rajagiritech.ac.in/home/index.asp",
+      "original": "https://www.rajagiritech.ac.in/home/images/1234.png",
+      "credit": "www.rajagiritech.ac.in",
+      "width": 1200,
+      "height": 400,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-rce": [
+    {
+      "src": "/assets/campuses/cee-rce/1f9ea80694.webp",
+      "thumbnail": "/assets/campuses/cee-rce/1f9ea80694-thumb.webp",
+      "title": "The campus",
+      "caption": "Royal College of Engineering and Technology, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://royalcet.ac.in/gallery-2/",
+      "original": "https://royalcet.ac.in/wp-content/uploads/2022/05/main-slider-2.jpg",
+      "credit": "Royal College of Engineering and Technology, Thrissur",
+      "width": 1240,
+      "height": 420,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-sct": [
+    {
+      "src": "/assets/campuses/cee-sct/aecb77f73a.webp",
+      "thumbnail": "/assets/campuses/cee-sct/aecb77f73a-thumb.webp",
+      "title": "The campus",
+      "caption": "S C T College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.sctce.ac.in/",
+      "original": "https://www.sctce.ac.in/images/resources/slider/s9.jpg",
+      "credit": "S C T College of Engineering, Thiruvananthapuram",
+      "width": 1440,
+      "height": 958,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-sct/540d20e79f.webp",
+      "thumbnail": "/assets/campuses/cee-sct/540d20e79f-thumb.webp",
+      "title": "Around the campus",
+      "caption": "S C T College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.sctce.ac.in/",
+      "original": "https://www.sctce.ac.in/images/resources/slider/5.jpg",
+      "credit": "S C T College of Engineering, Thiruvananthapuram",
+      "width": 1000,
+      "height": 700,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-scm": [
+    {
+      "src": "/assets/campuses/cee-scm/7ee02495fd.webp",
+      "thumbnail": "/assets/campuses/cee-scm/7ee02495fd-thumb.webp",
+      "title": "The campus",
+      "caption": "SCMS School of Engineering and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://scmsgroup.org/sset/",
+      "original": "https://scmsgroup.org/sset/wp-content/uploads/2023/08/image-65.webp",
+      "credit": "SCMS School of Engineering and Technology, Ernakulam",
+      "width": 1440,
+      "height": 966,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-snm": [
+    {
+      "src": "/assets/campuses/cee-snm/4f7279eaf7.webp",
+      "thumbnail": "/assets/campuses/cee-snm/4f7279eaf7-thumb.webp",
+      "title": "The campus",
+      "caption": "SNM Institute of Management and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.snmimt.edu.in/",
+      "original": "https://www.snmimt.edu.in/images/SNMIMT_b1.jpg",
+      "credit": "SNM Institute of Management and Technology, Ernakulam",
+      "width": 1440,
+      "height": 549,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-snm/2298028d35.webp",
+      "thumbnail": "/assets/campuses/cee-snm/2298028d35-thumb.webp",
+      "title": "Around the campus",
+      "caption": "SNM Institute of Management and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.snmimt.edu.in/",
+      "original": "https://www.snmimt.edu.in/images/bannernew1.jpg",
+      "credit": "SNM Institute of Management and Technology, Ernakulam",
+      "width": 1440,
+      "height": 549,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-shr": [
+    {
+      "src": "/assets/campuses/cee-shr/4725ea52eb.webp",
+      "thumbnail": "/assets/campuses/cee-shr/4725ea52eb-thumb.webp",
+      "title": "The campus",
+      "caption": "Sahrdaya College of Engineering and Technology, Thrissur — campus photograph. Source: collegedunia.com. Capture date not supplied.",
+      "source": "https://collegedunia.com/college/14893-sahrdaya-college-of-engineering-sce-kodakara-thrissur",
+      "original": "https://image-static.collegedunia.com/public/reviewPhotos/1039635/inbound6850257065776298856.jpg",
+      "credit": "collegedunia.com",
+      "width": 1053,
+      "height": 696,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-mgp": [
+    {
+      "src": "/assets/campuses/cee-mgp/eda509a539.webp",
+      "thumbnail": "/assets/campuses/cee-mgp/eda509a539-thumb.webp",
+      "title": "The campus",
+      "caption": "Saintgits College of Engineering, Kottayam — campus photograph. Source: collegedunia.com. Capture date not supplied.",
+      "source": "https://collegedunia.com/college/14902-saintgits-college-of-engineering-kottayam/gallery",
+      "original": "https://image-static.collegedunia.com/public/college_data/images/campusimage/1704347751WhatsApp%20Image%202024-01-03%20at%2014.36.14%20%281%29.jpeg",
+      "credit": "collegedunia.com",
+      "width": 1280,
+      "height": 853,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-sit": [
+    {
+      "src": "/assets/campuses/cee-sit/510756857f.webp",
+      "thumbnail": "/assets/campuses/cee-sit/510756857f-thumb.webp",
+      "title": "The campus",
+      "caption": "Sarabhai Institute of Science and Technology, Thiruvananthapuram — campus photograph. Source: collegedunia.com. Capture date not supplied.",
+      "source": "https://collegedunia.com/college/14935-sarabhai-institute-of-science-and-technology-sist-vellanad-thiruvananthapuram/gallery",
+      "original": "https://image-static.collegedunia.com/public/college_data/images/campusimage/1418985413120302133066558912%20Computer%20Lab%20uilding.JPG",
+      "credit": "collegedunia.com",
+      "width": 900,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-sbc": [
+    {
+      "src": "/assets/campuses/cee-sbc/952848900f.webp",
+      "thumbnail": "/assets/campuses/cee-sbc/952848900f-thumb.webp",
+      "title": "The campus",
+      "caption": "Sree Buddha College of Engineering, Alappuzha — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.sbce.ac.in/about-us/vision_and_mission",
+      "original": "https://www.sbce.ac.in/assets/images/sree_buddha_college_image1.png",
+      "credit": "Sree Buddha College of Engineering, Alappuzha",
+      "width": 1440,
+      "height": 775,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-snc": [
+    {
+      "src": "/assets/campuses/cee-snc/6d60950ae6.webp",
+      "thumbnail": "/assets/campuses/cee-snc/6d60950ae6-thumb.webp",
+      "title": "The campus",
+      "caption": "Sree Narayana Guru College of Engineering and Technology, Kannur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://sngcet.ac.in/about/about-us",
+      "original": "https://sngcet.ac.in/public/img/images/banner.jpg",
+      "credit": "Sree Narayana Guru College of Engineering and Technology, Kannur",
+      "width": 1440,
+      "height": 729,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-sng": [
+    {
+      "src": "/assets/campuses/cee-sng/3610e0666a.webp",
+      "thumbnail": "/assets/campuses/cee-sng/3610e0666a-thumb.webp",
+      "title": "The campus",
+      "caption": "Sree Narayana Gurukulam College of Engineering, Ernakulam — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/2760-sree-narayana-gurukulam-college-of-engineering-campus-tour-ernakulam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/sree-narayana-gurukulam-college-of-engineering-ernakulam-273539.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-snp": [
+    {
+      "src": "/assets/campuses/cee-snp/cd7b7d51f8.webp",
+      "thumbnail": "/assets/campuses/cee-snp/cd7b7d51f8-thumb.webp",
+      "title": "The campus",
+      "caption": "Sree Narayana Institute of Technology, Adoor — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.snit.edu.in/about-us/",
+      "original": "https://www.snit.edu.in/wp-content/uploads/2020/06/banner.jpg",
+      "credit": "Sree Narayana Institute of Technology, Adoor",
+      "width": 1440,
+      "height": 384,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-spt": [
+    {
+      "src": "/assets/campuses/cee-spt/169fe8169c.webp",
+      "thumbnail": "/assets/campuses/cee-spt/169fe8169c-thumb.webp",
+      "title": "The campus",
+      "caption": "Sreepathy Institute of Management and Technology, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://simat.ac.in/",
+      "original": "https://simat.ac.in/wp-content/uploads/2021/04/41.jpg",
+      "credit": "Sreepathy Institute of Management and Technology, Palakkad",
+      "width": 1440,
+      "height": 1234,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-spt/bdb467db0e.webp",
+      "thumbnail": "/assets/campuses/cee-spt/bdb467db0e-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Sreepathy Institute of Management and Technology, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://simat.ac.in/",
+      "original": "https://simat.ac.in/wp-content/uploads/2020/02/College_view_blur.jpg",
+      "credit": "Sreepathy Institute of Management and Technology, Palakkad",
+      "width": 1440,
+      "height": 961,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-spt/fa2e411aac.webp",
+      "thumbnail": "/assets/campuses/cee-spt/fa2e411aac-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Sreepathy Institute of Management and Technology, Palakkad — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://simat.ac.in/",
+      "original": "https://simat.ac.in/wp-content/uploads/2021/04/21.jpg",
+      "credit": "Sreepathy Institute of Management and Technology, Palakkad",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-sjc": [
+    {
+      "src": "/assets/campuses/cee-sjc/e714c18e8f.webp",
+      "thumbnail": "/assets/campuses/cee-sjc/e714c18e8f-thumb.webp",
+      "title": "The campus",
+      "caption": "St Josephs College of Engineering and Technology, Palai — campus photograph. Source: www.palaidiocese.com. Capture date not supplied.",
+      "source": "https://www.palaidiocese.com/institutions/education",
+      "original": "https://dms.palaidiocese.com/storage/seminaries/fjBB5HLZ1r9MKR8hEVjxCAE6Sld4nY4tyv4vD4Pl.jpg",
+      "credit": "www.palaidiocese.com",
+      "width": 1280,
+      "height": 712,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-stc": [
+    {
+      "src": "/assets/campuses/cee-stc/9a074255cd.webp",
+      "thumbnail": "/assets/campuses/cee-stc/9a074255cd-thumb.webp",
+      "title": "The campus",
+      "caption": "St Thomas Colllege of Engineering and Technology, Alappuzha — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.stthomascollege.ac.in/infrastructure/academic-gallery/",
+      "original": "https://www.stthomascollege.ac.in/wp-content/uploads/2024/05/academic-gallery1.jpg",
+      "credit": "St Thomas Colllege of Engineering and Technology, Alappuzha",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-stc/dfcf04554b.webp",
+      "thumbnail": "/assets/campuses/cee-stc/dfcf04554b-thumb.webp",
+      "title": "Around the campus",
+      "caption": "St Thomas Colllege of Engineering and Technology, Alappuzha — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.stthomascollege.ac.in/infrastructure/hostel/",
+      "original": "https://www.stthomascollege.ac.in/wp-content/uploads/2026/06/Boys-1024x576.png",
+      "credit": "St Thomas Colllege of Engineering and Technology, Alappuzha",
+      "width": 1024,
+      "height": 576,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-stc/7cb34e7f2d.webp",
+      "thumbnail": "/assets/campuses/cee-stc/7cb34e7f2d-thumb.webp",
+      "title": "Around the campus",
+      "caption": "St Thomas Colllege of Engineering and Technology, Alappuzha — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.stthomascollege.ac.in/infrastructure/central-library/",
+      "original": "https://www.stthomascollege.ac.in/wp-content/uploads/2024/12/libraryg15.jpg",
+      "credit": "St Thomas Colllege of Engineering and Technology, Alappuzha",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-sti": [
+    {
+      "src": "/assets/campuses/cee-sti/ef37884e23.webp",
+      "thumbnail": "/assets/campuses/cee-sti/ef37884e23-thumb.webp",
+      "title": "The campus",
+      "caption": "St. Thomas Institute For Science and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.stisttvm.edu.in/",
+      "original": "https://www.stisttvm.edu.in/public/images/upload_files/banners/1720159912.jpg",
+      "credit": "St. Thomas Institute For Science and Technology, Thiruvananthapuram",
+      "width": 1440,
+      "height": 823,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-sti/1b8324cf4c.webp",
+      "thumbnail": "/assets/campuses/cee-sti/1b8324cf4c-thumb.webp",
+      "title": "Around the campus",
+      "caption": "St. Thomas Institute For Science and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.stisttvm.edu.in/",
+      "original": "https://www.stisttvm.edu.in/public/images/frontend_images/4.jpg",
+      "credit": "St. Thomas Institute For Science and Technology, Thiruvananthapuram",
+      "width": 1440,
+      "height": 557,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-stm": [
+    {
+      "src": "/assets/campuses/cee-stm/70e89480e2.webp",
+      "thumbnail": "/assets/campuses/cee-stm/70e89480e2-thumb.webp",
+      "title": "The campus",
+      "caption": "St.Thomas College of Engineering and Technology,Kannur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://stthomaskannur.ac.in/stm2/home",
+      "original": "https://stthomaskannur.ac.in/stm2/img/slider/12366.jpeg",
+      "credit": "St.Thomas College of Engineering and Technology,Kannur",
+      "width": 900,
+      "height": 400,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "tkm": [
+    {
+      "src": "/assets/campuses/tkm/463d3cfba2.webp",
+      "thumbnail": "/assets/campuses/tkm/463d3cfba2-thumb.webp",
+      "title": "The campus",
+      "caption": "TKM College of Engineering — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/reviews/29608-thangal-kunju-musaliar-college-of-engineering-kollam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/tkm-college-of-engineering-kollam-346293.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-tki": [
+    {
+      "src": "/assets/campuses/cee-tki/0e15002bc8.webp",
+      "thumbnail": "/assets/campuses/cee-tki/0e15002bc8-thumb.webp",
+      "title": "The campus",
+      "caption": "T K M Institute of Technology, Kollam — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/reviews/30119-thangal-kunju-musaliar-institute-of-technology-kollam",
+      "original": "https://www.collegebatch.com/static/clg-gallery/thangal-kunju-musaliar-institute-of-technology-kollam-344766.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-tce": [
+    {
+      "src": "/assets/campuses/cee-tce/d004f88e78.webp",
+      "thumbnail": "/assets/campuses/cee-tce/d004f88e78-thumb.webp",
+      "title": "The campus",
+      "caption": "TOMS College of Engineering,Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://toms.ac.in/photo-gallery/",
+      "original": "https://toms.ac.in/wp-content/uploads/2020/06/TOMS_Engineering-College-College-Mattakara-MAIN-Build-1024x939.jpg",
+      "credit": "TOMS College of Engineering,Kottayam",
+      "width": 1024,
+      "height": 939,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-tce/c781ac3a50.webp",
+      "thumbnail": "/assets/campuses/cee-tce/c781ac3a50-thumb.webp",
+      "title": "Around the campus",
+      "caption": "TOMS College of Engineering,Kottayam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://toms.ac.in/photo-gallery/",
+      "original": "https://toms.ac.in/wp-content/uploads/2020/06/TOMS_Engineering-College-College-Mattakara.jpg",
+      "credit": "TOMS College of Engineering,Kottayam",
+      "width": 900,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-tje": [
+    {
+      "src": "/assets/campuses/cee-tje/49093721f3.webp",
+      "thumbnail": "/assets/campuses/cee-tje/49093721f3-thumb.webp",
+      "title": "The campus",
+      "caption": "Thejus Engineering College, Thrissur — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/4211-thejus-engineering-college-hostel-fees-facilities-thrissur",
+      "original": "https://www.collegebatch.com/static/clg-gallery/thejus-engineering-college-thrissur-322642.jpg",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-toc": [
+    {
+      "src": "/assets/campuses/cee-toc/66187df411.webp",
+      "thumbnail": "/assets/campuses/cee-toc/66187df411-thumb.webp",
+      "title": "The campus",
+      "caption": "Toc H Institute of Science and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://tistcochin.edu.in/",
+      "original": "https://tistcochin.edu.in/wp-content/uploads/2026/10/campus-13.webp",
+      "credit": "Toc H Institute of Science and Technology, Ernakulam",
+      "width": 1100,
+      "height": 407,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-tec": [
+    {
+      "src": "/assets/campuses/cee-tec/fe4dda2ba4.webp",
+      "thumbnail": "/assets/campuses/cee-tec/fe4dda2ba4-thumb.webp",
+      "title": "The campus",
+      "caption": "Travancore Engineering College, Kollam — campus photograph. Source: www.careers360.com. Capture date not supplied.",
+      "source": "https://www.careers360.com/colleges/travancore-engineering-college-kollam",
+      "original": "https://cache.careers360.mobi/media/colleges/social-media/media-gallery/2776/2022/10/14/Campus%20View%20of%20Travancore%20Engineering%20College%20Kollam_Campus-View.jpg",
+      "credit": "www.careers360.com",
+      "width": 720,
+      "height": 480,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-tct": [
+    {
+      "src": "/assets/campuses/cee-tct/a388403f8d.webp",
+      "thumbnail": "/assets/campuses/cee-tct/a388403f8d-thumb.webp",
+      "title": "The campus",
+      "caption": "Trinity College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://thetrinitycollege.in/about-the-institution/",
+      "original": "https://thetrinitycollege.in/wp-content/uploads/2025/12/trinity.jpg",
+      "credit": "Trinity College of Engineering, Thiruvananthapuram",
+      "width": 768,
+      "height": 432,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-tct/fc3005e465.webp",
+      "thumbnail": "/assets/campuses/cee-tct/fc3005e465-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Trinity College of Engineering, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://thetrinitycollege.in/",
+      "original": "https://thetrinitycollege.in/wp-content/uploads/2025/12/IMG_3058-scaled.jpg",
+      "credit": "Trinity College of Engineering, Thiruvananthapuram",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-ukp": [
+    {
+      "src": "/assets/campuses/cee-ukp/8de0c04d84.webp",
+      "thumbnail": "/assets/campuses/cee-ukp/8de0c04d84-thumb.webp",
+      "title": "The campus",
+      "caption": "UKF College of Engineering and Technology, Kollam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.ukfcet.ac.in/home.php",
+      "original": "https://www.ukfcet.ac.in/images/home/cover-2.jpg",
+      "credit": "UKF College of Engineering and Technology, Kollam",
+      "width": 940,
+      "height": 504,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established.",
+      "description": "Campus photograph cropped from the college website banner. The source retains the complete original banner."
+    }
+  ],
+  "cee-unt": [
+    {
+      "src": "/assets/campuses/cee-unt/98fcbe4ca2.webp",
+      "thumbnail": "/assets/campuses/cee-unt/98fcbe4ca2-thumb.webp",
+      "title": "The campus",
+      "caption": "Universal Engineering College, Thrissur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://uec.ac.in/archive/campus-recruitment-training-2023/",
+      "original": "https://uec.ac.in/wp-content/uploads/2022/03/UECCAMPUS-1-1.jpg",
+      "credit": "Universal Engineering College, Thrissur",
+      "width": 720,
+      "height": 480,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-uck": [
+    {
+      "src": "/assets/campuses/cee-uck/214c9de35b.webp",
+      "thumbnail": "/assets/campuses/cee-uck/214c9de35b-thumb.webp",
+      "title": "The campus",
+      "caption": "University College of Engineering, Kariavattom, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://uck.ac.in/",
+      "original": "https://uck.ac.in/_next/static/media/ucek.796b97ee.jpeg",
+      "credit": "University College of Engineering, Kariavattom, Thiruvananthapuram",
+      "width": 1440,
+      "height": 1080,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-uce": [
+    {
+      "src": "/assets/campuses/cee-uce/b69604a6dc.webp",
+      "thumbnail": "/assets/campuses/cee-uce/b69604a6dc-thumb.webp",
+      "title": "The campus",
+      "caption": "University College of Engineering,Thodupuzha — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.ucet.ac.in/details?cmsid=104&tag=About+College",
+      "original": "https://www.ucet.ac.in/images/banner/slide2.jpg",
+      "credit": "University College of Engineering,Thodupuzha",
+      "width": 850,
+      "height": 325,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vit": [
+    {
+      "src": "/assets/campuses/cee-vit/22627954e2.webp",
+      "thumbnail": "/assets/campuses/cee-vit/22627954e2-thumb.webp",
+      "title": "The campus",
+      "caption": "VISAT Engineering College, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://visat.in/about",
+      "original": "https://visat.in/gallery/entrance.jpg",
+      "credit": "VISAT Engineering College, Ernakulam",
+      "width": 1024,
+      "height": 683,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vke": [
+    {
+      "src": "/assets/campuses/cee-vke/2bad31a06c.webp",
+      "thumbnail": "/assets/campuses/cee-vke/2bad31a06c-thumb.webp",
+      "title": "The campus",
+      "caption": "Valia Koonambaikulathamma College of Engineering and Technology, Parippally — campus photograph. Source: collegedunia.com. Capture date not supplied.",
+      "source": "https://collegedunia.com/college/24579-valia-koonambaikulathamma-college-of-engineering-and-technology-vkcet-parippally-thiruvananthapuram/gallery",
+      "original": "https://image-static.collegedunia.com/public/college_data/images/campusimage/14521494545519_ValiaKoonambaikulathammaCollegeOfEngineeringAndTechnologyVKCE_1425378944_original.jpg",
+      "credit": "collegedunia.com",
+      "width": 800,
+      "height": 400,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vvt": [
+    {
+      "src": "/assets/campuses/cee-vvt/794228d055.webp",
+      "thumbnail": "/assets/campuses/cee-vvt/794228d055-thumb.webp",
+      "title": "The campus",
+      "caption": "Veda Vyasa Institute of Technology, Malappuram. — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://vedavyasa.org/vvit/",
+      "original": "https://pub-a2239ef2bccd48dc8a6d51df57ecf662.r2.dev/vvit/uploads/home/82357d275d62ab7bfc297faa1e592869.png",
+      "credit": "Veda Vyasa Institute of Technology, Malappuram.",
+      "width": 950,
+      "height": 291,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-vvt/c68ca97be7.webp",
+      "thumbnail": "/assets/campuses/cee-vvt/c68ca97be7-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Veda Vyasa Institute of Technology, Malappuram. — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://vedavyasa.org/vvit/",
+      "original": "https://pub-a2239ef2bccd48dc8a6d51df57ecf662.r2.dev/vvit/uploads/department-image/6f40a17ec0ff0c7ed279f5cba9011f47.jpg",
+      "credit": "Veda Vyasa Institute of Technology, Malappuram.",
+      "width": 1440,
+      "height": 960,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-cdt": [
+    {
+      "src": "/assets/campuses/cee-cdt/a82d34d4ae.webp",
+      "thumbnail": "/assets/campuses/cee-cdt/a82d34d4ae-thumb.webp",
+      "title": "The campus",
+      "caption": "Verghese Kurien Institue of Dairy & Food Technology, Mannuthy, Thrissur — campus photograph. Source: www.collegebatch.com. Capture date not supplied.",
+      "source": "https://www.collegebatch.com/20941-verghese-kurien-institute-of-dairy-and-food-technology-placements-thrissur",
+      "original": "https://www.collegebatch.com/static/clg-gallery/verghese-kurien-institute-of-dairy-food-technology-thrissur-316094.webp",
+      "credit": "www.collegebatch.com",
+      "width": 750,
+      "height": 500,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vak": [
+    {
+      "src": "/assets/campuses/cee-vak/739c717740.webp",
+      "thumbnail": "/assets/campuses/cee-vak/739c717740-thumb.webp",
+      "title": "The campus",
+      "caption": "Vidya Academy of Science and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://vidyatcklmr.ac.in/",
+      "original": "https://vidyatcklmr.ac.in/admin/upload/banner/wcbJ1l3yEL.jpg",
+      "credit": "Vidya Academy of Science and Technology, Thiruvananthapuram",
+      "width": 1246,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    },
+    {
+      "src": "/assets/campuses/cee-vak/2c86c16ac2.webp",
+      "thumbnail": "/assets/campuses/cee-vak/2c86c16ac2-thumb.webp",
+      "title": "Around the campus",
+      "caption": "Vidya Academy of Science and Technology, Thiruvananthapuram — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://vidyatcklmr.ac.in/",
+      "original": "https://vidyatcklmr.ac.in/admin/upload/banner/lJPf1HgKoj.jpg",
+      "credit": "Vidya Academy of Science and Technology, Thiruvananthapuram",
+      "width": 1246,
+      "height": 600,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vas": [
+    {
+      "src": "/assets/campuses/cee-vas/4fd082a76c.webp",
+      "thumbnail": "/assets/campuses/cee-vas/4fd082a76c-thumb.webp",
+      "title": "The campus",
+      "caption": "Vidya Academy of Science and Technology, Thrissur — campus photograph. Source: vyvidh.vidyaacademy.ac.in. Capture date not supplied.",
+      "source": "https://vyvidh.vidyaacademy.ac.in/",
+      "original": "https://vyvidh.vidyaacademy.ac.in/_next/image?q=75&url=%2Fvidya.jpg&w=3840",
+      "credit": "vyvidh.vidyaacademy.ac.in",
+      "width": 978,
+      "height": 580,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vml": [
+    {
+      "src": "/assets/campuses/cee-vml/62467288a9.webp",
+      "thumbnail": "/assets/campuses/cee-vml/62467288a9-thumb.webp",
+      "title": "The campus",
+      "caption": "Vimal Jyothi Engineering College, Kannur — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://www.vjec.ac.in/",
+      "original": "https://www.vjec.ac.in/public/img/slider/slide2.jpg",
+      "credit": "Vimal Jyothi Engineering College, Kannur",
+      "width": 1440,
+      "height": 810,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-vjc": [
+    {
+      "src": "/assets/campuses/cee-vjc/57686f7054.webp",
+      "thumbnail": "/assets/campuses/cee-vjc/57686f7054-thumb.webp",
+      "title": "The campus",
+      "caption": "Viswajyothi College of Engineering and Technology, Ernakulam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://vjcet.org/",
+      "original": "https://vjcet.org/storage/advancesections/media/25/about3.jpg",
+      "credit": "Viswajyothi College of Engineering and Technology, Ernakulam",
+      "width": 622,
+      "height": 488,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ],
+  "cee-yce": [
+    {
+      "src": "/assets/campuses/cee-yce/ca027807a0.webp",
+      "thumbnail": "/assets/campuses/cee-yce/ca027807a0-thumb.webp",
+      "title": "The campus",
+      "caption": "Younus College of Engineering and Technology, Kollam — campus photograph. Source: college website. Capture date not supplied.",
+      "source": "https://ycet.ac.in/",
+      "original": "https://ycet.ac.in/_next/image?url=%2Fimages%2Fmain-bg.webp&w=750&q=75",
+      "credit": "Younus College of Engineering and Technology, Kollam",
+      "width": 750,
+      "height": 422,
+      "reviewedOn": "2026-12-17",
+      "rights": "Copyright retained by the original owner. Source attribution is recorded; no independent reuse licence or permission has been established."
+    }
+  ]
+}

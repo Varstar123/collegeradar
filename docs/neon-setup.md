@@ -69,8 +69,8 @@ updates. Upstream optional UI/plugin peer warnings still occur at install time.
 ## Schema management
 
 The migration runner applies the application-owned identity bridge, preserved
-`supabase/migrations/*.sql` in order, then Neon-specific changes. It tracks SHA-256
-checksums and refuses changes to an already applied migration. It uses a direct
+`neon/migrations/application/*.sql` in order, then Neon-specific changes. It tracks SHA-256
+checksums, preserves historical migration ledger keys for existing databases, and refuses changes to an already applied migration. It uses a direct
 connection, an advisory lock, and a transaction per migration; SQL BOMs are
 removed before execution. Directory seeding is transactional and uses
 `ON CONFLICT DO NOTHING`, preserving existing editorial changes.

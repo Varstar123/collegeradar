@@ -1,0 +1,747 @@
+[
+  {
+    "id": "cee-jbt",
+    "website": "https://www.jaibharathengg.com/",
+    "address": "JB Campus, Arackappady, Vengola P.O., Perumbavoor, Ernakulam, Kerala 683556",
+    "overview": "The official website now uses Jai Bharath College of Engineering and Technology. The directory retains the longer Management and Engineering Technology name used in its institutional history.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)"
+      },
+      {
+        "name": "Computer Science and Engineering (Internet of Things)"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "Eight B.Tech programmes are advertised; current sanctioned intakes were not verified. Other Jai Bharath group institutions and non-engineering courses remain separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.jaibharathengg.com/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Published courses",
+        "url": "https://www.jaibharathengg.com/courses",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Placement and training support",
+        "url": "https://www.jaibharathengg.com/placements",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "A current NBA or NAAC award and validity was not verified from the reviewed official material.",
+      "note": "Ask the college for dated, programme-specific evidence. No estimate, partner logo or support promise is substituted for a confirmed result.",
+      "sources": [
+        "home"
+      ]
+    },
+    "fees": {
+      "summary": "A current admission-year and quota-specific B.Tech fee schedule was not verified from the reviewed official material.",
+      "note": "Ask the college for dated, programme-specific evidence. No estimate, partner logo or support promise is substituted for a confirmed result.",
+      "sources": [
+        "home"
+      ]
+    },
+    "placements": {
+      "summary": "The placement page describes assessment, training and career support across the Jai Bharath group.",
+      "note": "Job-fitment analysis and job-role mappings are training tools, not student hiring totals. A dated college-specific graduating cohort and median salary were not verified.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current named and dated college-specific employer roster was not verified from the reviewed official material.",
+      "note": "Ask the college for dated, programme-specific evidence. No estimate, partner logo or support promise is substituted for a confirmed result.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-jce",
+    "website": "https://www.jawaharlalcolleges.com/",
+    "address": "Jawahar Gardens, Lakkidi, Mangalam P.O., Palakkad, Kerala 679301",
+    "overview": "Jawaharlal College of Engineering and Technology is a private engineering institution established in 2008. Its website publishes autonomous status and its 2026-27 AICTE approval lists KTU as affiliating body.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Aeronautical Engineering",
+        "intake": 120
+      },
+      {
+        "name": "Agriculture Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Civil Engineering with Computer Application",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "name": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering (Industry Integrated)",
+        "intake": 30
+      }
+    ],
+    "programmeSource": "approval",
+    "programmeNote": "The 2026-27 AICTE approval supplies the eight UG names and sanctioned intakes. MBA and postgraduate engineering are separate; approved seats are not vacancies.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.jawaharlalcolleges.com/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "approval",
+        "title": "AICTE extension of approval 2026-27",
+        "url": "https://www.jawaharlalcolleges.com/downloads/aicte/EOA%20Report%202026-2027%20JCET.pdf",
+        "period": "9 April 2026; 2026-27",
+        "publisher": "College published",
+        "locator": "Pages 1-2; UG approval matrix",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF overall submission 2026",
+        "url": "https://www.jawaharlalcolleges.com/downloads/nirf/2026/NIRF-2026-Overall.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "UG four-year placement table",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Training and placement",
+        "url": "https://www.jawaharlalcolleges.com/training-and-placement.php",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "aero",
+        "title": "Aeronautical department",
+        "url": "https://www.jawaharlalcolleges.com/aeronautical-engineering.php",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The homepage reports NAAC A+ with CGPA 3.38, and the Aeronautical department states NBA accreditation.",
+      "note": "Exact award validity was not verified. The department claim is not extended to all eight programmes; autonomous status and AICTE approval are separate from accreditation.",
+      "sources": [
+        "home",
+        "aero"
+      ]
+    },
+    "fees": {
+      "summary": "A current current quota-specific B.Tech fee quotation was not verified from the reviewed official material.",
+      "note": "Ask the college for dated, programme-specific evidence. No estimate, partner logo or support promise is substituted for a confirmed result.",
+      "sources": [
+        "home"
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 submission reports UG four-year graduating-cohort outcomes.",
+      "note": "Institution-submitted figures are not an independent audit or a NIRF rank. Median annual salary covers placed graduates; higher studies are separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "143",
+          "82",
+          "Rs. 4,00,000",
+          "5"
+        ],
+        [
+          "2023-24",
+          "146",
+          "98",
+          "Rs. 4,50,000",
+          "0"
+        ],
+        [
+          "2024-25",
+          "116",
+          "114",
+          "Rs. 4,50,000",
+          "0"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "The placement page gives a 2024-25 department table, including MBA.",
+      "note": "Its total 184 includes 50 MBA entries; the UG rows sum to 134, differing from the NIRF UG count of 114. These scopes are not reconciled by assumption and 184 is not presented as B.Tech students hired. A dated named-employer roster was not verified.",
+      "sources": [
+        "placement",
+        "nirf"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-jit",
+    "website": "https://jcmcsiit.ac.in/",
+    "address": "Kannammoola, Thiruvananthapuram, Kerala",
+    "overview": "John Cox Memorial C S I Institute of Technology is managed by the Society for Technical Training under the South Kerala Diocese of the Church of South India.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Artificial Intelligence and Machine Learning"
+      },
+      {
+        "name": "Biomedical and Robotic Engineering"
+      },
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      }
+    ],
+    "programmeSource": "courses",
+    "programmeNote": "Seven B.Tech programme names are advertised. Latest approval nomenclature and sanctioned intakes were not verified; diploma courses remain separate.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official institution website",
+        "url": "https://jcmcsiit.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "Published departments",
+        "url": "https://jcmcsiit.ac.in/academics/departments",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "fees",
+        "title": "Fees and scholarships 2026-27",
+        "url": "https://jcmcsiit.ac.in/admissions/fees-scholarships",
+        "period": "2026-27; regular B.Tech per-semester tuition",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "award",
+        "title": "College accreditation information",
+        "url": "https://jcmcsiit.ac.in/about/accreditation",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "news",
+        "title": "ECE accreditation announcement",
+        "url": "https://jcmcsiit.ac.in/news-events/news",
+        "period": "College announcement dated 20 February 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "placement",
+        "title": "Placement statistics",
+        "url": "https://jcmcsiit.ac.in/placements/statistics",
+        "period": "Page under construction when reviewed",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "recruiters",
+        "title": "Recruiter page",
+        "url": "https://jcmcsiit.ac.in/placements/recruiters",
+        "period": "Page under construction when reviewed",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The college news announces NBA accreditation for ECE in February 2026.",
+      "note": "The accreditation page is under construction and an award letter with validity was not verified. This announcement is not treated as accreditation of every programme.",
+      "sources": [
+        "news",
+        "award"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026-27 page quotes regular B.Tech tuition per semester, by quota.",
+      "note": "Additional admission charges total Rs. 20,700, mixing one-time, annual and semester items, including a refundable Rs. 10,000 deposit. University fees are extra. Separate lower lateral-entry rates are not regular first-year fees.",
+      "sources": [
+        "fees"
+      ],
+      "columns": [
+        "Branch group",
+        "Government / semester",
+        "Management / semester",
+        "NRI / semester"
+      ],
+      "rows": [
+        [
+          "Biomedical and Robotic; AI and ML",
+          "Rs. 42,000",
+          "Rs. 48,000",
+          "Rs. 60,000"
+        ],
+        [
+          "CSE",
+          "Rs. 40,000",
+          "Rs. 45,000",
+          "Rs. 55,000"
+        ],
+        [
+          "ECE",
+          "Rs. 37,500",
+          "Rs. 40,000",
+          "Rs. 55,000"
+        ],
+        [
+          "Civil; Mechanical; EEE",
+          "Rs. 33,000",
+          "Rs. 35,000",
+          "Rs. 43,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The placement statistics page is under construction.",
+      "note": "No current graduating-cohort count, employment rate or median salary was verified. Job fairs and congratulations posts are not used to invent a whole-cohort result.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "The recruiter page is under construction.",
+      "note": "No current named and dated employer roster was verified; partnerships and campus facilities do not establish completed hires.",
+      "sources": [
+        "recruiters"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-jec",
+    "website": "https://www.jecc.ac.in/",
+    "address": "Jyothi Hills, Vettikattiri P.O., Cheruthuruthy, Thrissur, Kerala 679531",
+    "overview": "Jyothi Engineering College publishes eight B.Tech programmes and 2026 admission guidance from its Cheruthuruthy campus.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "name": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "name": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Mechatronics Engineering",
+        "intake": 60
+      },
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "intake": 120
+      },
+      {
+        "name": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "Base seats follow the government plus management columns. Additional +1/+3/+6/+9 seats marked separately in the table are not added to regular base intake; confirm current vacancies with admissions.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.jecc.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admissions and fee tables",
+        "url": "https://www.jecc.ac.in/Admission/Home/btech",
+        "period": "B.Tech 2026; fees per semester",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "naac",
+        "title": "NAAC accreditation certificate",
+        "url": "https://www.jecc.ac.in/IQAC/iqac_admin/assets/home_img/Institutional_Grade_Sheet.pdf",
+        "period": "26 April 2022; valid through 25 April 2027",
+        "publisher": "College published",
+        "locator": "Certificate page 1",
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "Mechatronics NBA award letter",
+        "url": "https://www.jecc.ac.in/IQAC/iqac_admin/assets/home_img/Jyothi_Engineering_College,_Kerala5_1_2024_17_29_47.pdf",
+        "period": "2 January 2024; validity ended 30 June 2026",
+        "publisher": "College published",
+        "locator": "Page 1; programme and period",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement cell",
+        "url": "https://www.jecc.ac.in/Placement",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The NAAC certificate awards A grade with CGPA 3.12, valid through 25 April 2027.",
+      "note": "The reviewed Mechatronics NBA award ended 30 June 2026. Renewal and current validity for the other engineering branches were not established; NAAC is institutional and NBA is programme-specific.",
+      "sources": [
+        "naac",
+        "nba"
+      ]
+    },
+    "fees": {
+      "summary": "The B.Tech 2026 admission page labels fees per semester and separately lists amounts payable at admission.",
+      "note": "CSE, AD, CY, ME, EEE and EC show tuition Rs. 55,250 plus facilities Rs. 5,000; Civil and Mechatronics show tuition Rs. 50,250 plus facilities Rs. 5,000. Entry totals include Rs. 2,750 one-time charges and Rs. 10,000 refundable deposit. Hostel, university costs and NRI additions need separate confirmation. Lateral-entry tables are separate.",
+      "sources": [
+        "admission"
+      ],
+      "columns": [
+        "Regular branch group",
+        "At-admission total"
+      ],
+      "rows": [
+        [
+          "CSE; AI and Data Science; Cyber Security; ME; EEE; ECE",
+          "Rs. 73,000"
+        ],
+        [
+          "Civil; Mechatronics",
+          "Rs. 68,000"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "A current readable current graduating-cohort outcome table and median salary was not verified from the reviewed official material.",
+      "note": "Ask the college for dated, programme-specific evidence. No estimate, partner logo or support promise is substituted for a confirmed result.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated verified employer roster was not verified from the reviewed official material.",
+      "note": "Ask the college for dated, programme-specific evidence. No estimate, partner logo or support promise is substituted for a confirmed result.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  },
+  {
+    "id": "cee-kme",
+    "website": "https://www.kmeacollege.ac.in/",
+    "address": "Kuzhivelipady, Edathala P.O., Aluva, Ernakulam, Kerala 683561",
+    "overview": "K M E A Engineering College publishes autonomous status in its 2026 mandatory disclosure and offers undergraduate engineering at Edathala.",
+    "reviewedOn": "11 November 2026",
+    "identitySource": "home",
+    "programmes": [
+      {
+        "name": "Civil Engineering"
+      },
+      {
+        "name": "Computer Science and Engineering"
+      },
+      {
+        "name": "Electrical and Electronics Engineering"
+      },
+      {
+        "name": "Electronics and Communication Engineering"
+      },
+      {
+        "name": "Mechanical Engineering"
+      },
+      {
+        "name": "Artificial Intelligence and Data Science"
+      },
+      {
+        "name": "Robotics and Automation"
+      },
+      {
+        "name": "Safety and Fire Engineering"
+      }
+    ],
+    "programmeSource": "admission",
+    "programmeNote": "The 2026 admission page gives Civil 60, CSE 120, EEE 30, ECE 30, Mechanical 60, AI and Data Science 30, Safety and Fire 30. Robotics intake conflicts: admission page 30 versus course page 60; sanctioned intake should be confirmed.",
+    "sources": [
+      {
+        "id": "home",
+        "title": "Official college website",
+        "url": "https://www.kmeacollege.ac.in/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "admission",
+        "title": "B.Tech admission and fee tables",
+        "url": "https://www.kmeacollege.ac.in/btech-admission/",
+        "period": "2026 admission; first-year and subsequent-year columns",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "courses",
+        "title": "B.Tech courses",
+        "url": "https://www.kmeacollege.ac.in/btech-courses/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      },
+      {
+        "id": "disclosure",
+        "title": "Mandatory disclosure 2026",
+        "url": "https://www.kmeacollege.ac.in/kmea/Academics/Mandatory%20Disclosure/Mandatory%20Disclosure%202026.pdf",
+        "period": "2026; includes older fee fields",
+        "publisher": "College published",
+        "locator": "Pages 5-6; accreditation and fees",
+        "access": "document"
+      },
+      {
+        "id": "nba",
+        "title": "NBA award letter",
+        "url": "https://www.kmeacollege.ac.in/kmea/NBA/NBA%20Accreditation.pdf",
+        "period": "10 October 2023; validity ended 30 June 2026",
+        "publisher": "College published",
+        "locator": "Page 1; five programmes",
+        "access": "document"
+      },
+      {
+        "id": "nirf",
+        "title": "NIRF submission 2026",
+        "url": "https://www.kmeacollege.ac.in/kmea/NIRF/NIRF%202026.pdf",
+        "period": "NIRF 2026; outcomes through 2024-25",
+        "publisher": "College published",
+        "locator": "UG four-year placement table",
+        "access": "document"
+      },
+      {
+        "id": "placement",
+        "title": "Placement cell",
+        "url": "https://www.kmeacollege.ac.in/placement/",
+        "period": "Undated page; checked 11 November 2026",
+        "publisher": "College published",
+        "locator": null,
+        "access": "page"
+      }
+    ],
+    "accreditation": {
+      "summary": "The published NBA letter covers CSE, Mechanical, EEE, Civil and ECE through 30 June 2026; that period has ended.",
+      "note": "A renewed award was not verified. The 2026 disclosure lists NAAC B+ without a verified expiry; Robotics, Safety and Fire, and AI and Data Science are not covered by this NBA letter.",
+      "sources": [
+        "nba",
+        "disclosure"
+      ]
+    },
+    "fees": {
+      "summary": "The 2026 admission page publishes annual branch-dependent charges, but the disclosure contains conflicting older fee entries.",
+      "note": "The table below preserves the admission-page first-year and subsequent-year totals, including tuition, special and other fees. Quota eligibility and included deposits need written confirmation. The disclosure instead lists Rs. 50,000 and Rs. 50,000 plus Rs. 25,000; these are not silently reconciled. Separate CSE/AI NRI or non-KEAM rates are Rs. 1,27,100 first year and Rs. 1,14,800 later.",
+      "sources": [
+        "admission",
+        "disclosure"
+      ],
+      "columns": [
+        "Branch group",
+        "First year",
+        "Second year onward"
+      ],
+      "rows": [
+        [
+          "CSE; AI and Data Science",
+          "Rs. 1,02,100",
+          "Rs. 89,800"
+        ],
+        [
+          "Mechanical; EEE",
+          "Rs. 71,600",
+          "Rs. 59,300"
+        ],
+        [
+          "Robotics and Automation",
+          "Rs. 86,600",
+          "Rs. 74,300"
+        ],
+        [
+          "Safety and Fire",
+          "Rs. 76,600",
+          "Rs. 74,300"
+        ],
+        [
+          "ECE",
+          "Rs. 76,600",
+          "Rs. 64,300"
+        ],
+        [
+          "Civil",
+          "Rs. 66,600",
+          "Rs. 54,300"
+        ]
+      ]
+    },
+    "placements": {
+      "summary": "The NIRF 2026 submission reports UG four-year graduating-cohort outcomes.",
+      "note": "Institution-submitted figures are not an independent audit or a NIRF rank. Median annual salary covers placed graduates; higher studies are separate.",
+      "sources": [
+        "nirf"
+      ],
+      "columns": [
+        "Graduating year",
+        "Graduated in minimum time",
+        "Placed",
+        "Median annual salary",
+        "Higher studies"
+      ],
+      "rows": [
+        [
+          "2022-23",
+          "89",
+          "76",
+          "Rs. 3,00,000",
+          "13"
+        ],
+        [
+          "2023-24",
+          "129",
+          "121",
+          "Rs. 3,00,000",
+          "8"
+        ],
+        [
+          "2024-25",
+          "193",
+          "184",
+          "Rs. 3,00,000",
+          "8"
+        ]
+      ]
+    },
+    "recruiters": {
+      "summary": "A current dated named-employer roster with confirmed hiring scope was not verified from the reviewed official material.",
+      "note": "Ask the college for dated, programme-specific evidence. No estimate, partner logo or support promise is substituted for a confirmed result.",
+      "sources": [
+        "placement"
+      ]
+    },
+    "photos": [],
+    "photoNote": "No campus photograph with verified identity and reuse permission was added in this pass. The official institution website remains the reference for campus views."
+  }
+]

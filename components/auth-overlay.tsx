@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 import AuthForm, { type SignupPreset } from './auth-form';
 
 type Mode = 'login' | 'signup';
-type OpenAuth = (mode: Mode, initialKind?: SignupPreset, intent?: 'assessment-results') => void;
+type OpenAuth = (mode: Mode, initialKind?: SignupPreset, intent?: 'assessment-results' | 'engineering-results') => void;
 const AuthContext = createContext<OpenAuth>(() => {});
 
 export function useAuthOverlay() {
@@ -35,7 +35,7 @@ export function AuthTrigger({ className, children }: { className?: string; child
 export default function AuthOverlay({ children, configured, testMode = false }: { children: React.ReactNode; configured: boolean; testMode?: boolean }) {
   const [mode, setMode] = useState<Mode | null>(null);
   const [initialKind, setInitialKind] = useState<SignupPreset>();
-  const [intent, setIntent] = useState<'assessment-results'>();
+  const [intent, setIntent] = useState<'assessment-results'|'engineering-results'>();
   const open = useCallback<OpenAuth>((nextMode, kind, nextIntent) => {
     setIntent(nextIntent);
     setInitialKind(nextMode === 'signup' ? kind : undefined);
@@ -72,5 +72,5 @@ export default function AuthOverlay({ children, configured, testMode = false }: 
       document.body.style.overflow = previousOverflow;
     };
   }, [isOpen]);
-  return <AuthContext.Provider value={open}><Suspense fallback={null}><AuthUrlRequest open={open} /></Suspense>{children}<dialog ref={dialog} className="auth-overlay" aria-label={mode === 'signup' ? 'Create your account' : 'Log in to CollegeRadar'} onCancel={() => setMode(null)}><div className="auth-overlay-top"><span className="brand">◉ CollegeRadar</span><button type="button" className="auth-overlay-close" aria-label="Close login" onClick={() => setMode(null)}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button></div>{mode && intent === 'assessment-results' && <p className="auth-results-note">Sign in to see your branch suggestions. Your answers are ready and waiting.</p>}{mode && <AuthForm key={`${mode}-${initialKind ?? 'default'}`} mode={mode} configured={configured} testMode={testMode} initialKind={initialKind} intent={intent} overlay onModeChange={setMode} onSuccess={() => { setMode(null); router.refresh(); }} />}</dialog></AuthContext.Provider>;
+  return <AuthContext.Provider value={open}><Suspense fallback={null}><AuthUrlRequest open={open} /></Suspense>{children}<dialog ref={dialog} className="auth-overlay" aria-label={mode === 'signup' ? 'Create your account' : 'Log in to CollegeRadar'} onCancel={() => setMode(null)}><div className="auth-overlay-top"><span className="brand">◉ CollegeRadar</span><button type="button" className="auth-overlay-close" aria-label="Close login" onClick={() => setMode(null)}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button></div>{mode && (intent === 'assessment-results' || intent === 'engineering-results') && <p className="auth-results-note">Sign in to see your branch suggestions. Your answers are ready and waiting.</p>}{mode && <AuthForm key={`${mode}-${initialKind ?? 'default'}`} mode={mode} configured={configured} testMode={testMode} initialKind={initialKind} intent={intent} overlay onModeChange={setMode} onSuccess={() => { setMode(null); router.refresh(); }} />}</dialog></AuthContext.Provider>;
 }

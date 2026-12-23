@@ -12,3 +12,8 @@ node_modules/
 # only their aggregate cutoff data belongs in the repository.
 .openai/geck-research/allotments-2025-p*.pdf
 .neon
+.local/
+/testcredentials.txt
+playwright-report/
+.pytest_cache/
+__pycache__/

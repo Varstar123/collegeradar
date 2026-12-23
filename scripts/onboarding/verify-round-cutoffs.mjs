@@ -16,7 +16,8 @@ function evaluate(path, imports) {
   vm.runInNewContext(compile(path), { module, exports: module.exports, require: id => Object.hasOwn(imports, id) ? imports[id] : require(id), console });
   return module.exports;
 }
-const helpers = evaluate('lib/directory-cutoffs.ts', { './directory-round-cutoffs.json': data, './onboarding-cutoffs.json': phase2, './onboarding-catalogue.json': catalogue });
+const historyModel=evaluate('lib/college-cutoff-history.ts',{'./college-cutoff-history.json':read('lib/college-cutoff-history.json')});
+const helpers = evaluate('lib/directory-cutoffs.ts', { './college-cutoff-history':historyModel, './directory-round-cutoffs.json': data, './onboarding-cutoffs.json': phase2, './onboarding-catalogue.json': catalogue });
 assert.equal(data.year, 2025);
 assert.equal(data.phase1.length, 800);
 assert.equal(data.phase3.length, 775);
@@ -50,7 +51,7 @@ assert.equal(helpers.collegeRoundCutoffs(0, 'SM', 1).get('KKE').rounds[2].rank, 
 const journey = evaluate('lib/admission-journey.ts', {});
 function renderCards(rank, course = '5', category = 'SM') {
   const react = { useState: initial => [typeof initial === 'function' ? initial() : initial, () => {}], useRef: value => ({ current: value }), useEffect() {}, useMemo: fn => fn() };
-  const component = evaluate('components/college-directory.tsx', { react, 'next/link': function Link() {}, '@/lib/onboarding-catalogue.json': catalogue, '@/lib/keam-categories.json': categories, '@/lib/admission-journey': journey, '@/lib/directory-cutoffs': helpers }).default;
+  const component = evaluate('components/college-directory.tsx', { react, 'next/link': function Link() {}, '@/lib/college-cutoff-history':historyModel, '@/lib/onboarding-catalogue.json': catalogue, '@/lib/keam-categories.json': categories, '@/lib/admission-journey': journey, '@/lib/directory-cutoffs': helpers }).default;
   const college = read('lib/cee-directory.json').find(item => item.id === 'geck');
   return component({ colleges: [college], saved: [], toggle() {}, onView() {}, admissionFilters: { course, rank, category } });
 }

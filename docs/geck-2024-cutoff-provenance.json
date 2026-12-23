@@ -1,0 +1,290 @@
+{
+  "college": "KKE - Government Engineering College Kozhikode",
+  "year": 2024,
+  "publisher": "Commissioner for Entrance Examinations, Kerala",
+  "retrieval": "CEE document mirrors hosted by Brilliant Pala; public page sources remain official CEE links.",
+  "columns": [
+    "SM",
+    "EZ",
+    "MU",
+    "LA",
+    "BH",
+    "DV",
+    "VK",
+    "BX",
+    "KN",
+    "KU",
+    "SC",
+    "ST",
+    "EW",
+    "FW",
+    "SD",
+    "PD"
+  ],
+  "phases": {
+    "1": {
+      "mirror": "https://brilliantpala.org/wp-content/uploads/2024/12/KEAM-2024-Engg-phase-1.pdf",
+      "sha256": "87171f0e2dccdd1f741e61a1d790ea752078adc543608a38d98fb926ccc23b3c",
+      "rows": {
+        "AE": {
+          "page": 3,
+          "ranks": [
+            10662,
+            16547,
+            13670,
+            51257,
+            16000,
+            28588,
+            15247,
+            43347,
+            50197,
+            null,
+            48917,
+            null,
+            31395,
+            10041,
+            35925,
+            null
+          ]
+        },
+        "CE": {
+          "page": 9,
+          "ranks": [
+            12316,
+            17011,
+            15664,
+            27785,
+            20053,
+            33855,
+            14363,
+            null,
+            null,
+            null,
+            41716,
+            47656,
+            21434,
+            10134,
+            null,
+            null
+          ]
+        },
+        "CSD": {
+          "page": 16,
+          "ranks": [
+            8027,
+            9138,
+            8415,
+            10177,
+            9190,
+            19436,
+            11599,
+            null,
+            null,
+            null,
+            34820,
+            50479,
+            12820,
+            5824,
+            null,
+            null
+          ]
+        },
+        "CH": {
+          "page": 17,
+          "ranks": [
+            7778,
+            11669,
+            10233,
+            22031,
+            11825,
+            14798,
+            13567,
+            null,
+            null,
+            null,
+            35028,
+            51756,
+            19054,
+            7715,
+            null,
+            null
+          ]
+        },
+        "EC": {
+          "page": 35,
+          "ranks": [
+            4270,
+            7326,
+            7554,
+            12949,
+            7266,
+            19622,
+            8867,
+            null,
+            null,
+            null,
+            34941,
+            52168,
+            10013,
+            4532,
+            null,
+            null
+          ]
+        },
+        "ME": {
+          "page": 57,
+          "ranks": [
+            10977,
+            17212,
+            16972,
+            32647,
+            16346,
+            40250,
+            14296,
+            27339,
+            null,
+            45992,
+            43213,
+            40242,
+            20651,
+            10209,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    "2": {
+      "mirror": "https://brilliantpala.org/wp-content/uploads/2024/12/KEAM-2024-Engg-Phase-2.pdf",
+      "sha256": "f25f6b9609dfac43888cef37aea0dcec9776e15e70fd61d2a73dfd8c00e962fd",
+      "rows": {
+        "AE": {
+          "page": 5,
+          "ranks": [
+            11712,
+            17646,
+            15742,
+            49088,
+            21728,
+            33855,
+            15247,
+            null,
+            50197,
+            null,
+            52039,
+            null,
+            34194,
+            11500,
+            35925,
+            null
+          ]
+        },
+        "CE": {
+          "page": 10,
+          "ranks": [
+            13207,
+            16790,
+            17673,
+            45132,
+            20053,
+            40250,
+            14363,
+            41776,
+            null,
+            null,
+            45962,
+            47656,
+            33867,
+            10134,
+            null,
+            null
+          ]
+        },
+        "CSD": {
+          "page": 17,
+          "ranks": [
+            8853,
+            10929,
+            9667,
+            18860,
+            10420,
+            28588,
+            11599,
+            null,
+            null,
+            null,
+            34820,
+            50479,
+            13697,
+            7004,
+            null,
+            null
+          ]
+        },
+        "CH": {
+          "page": 17,
+          "ranks": [
+            7778,
+            13827,
+            11555,
+            22031,
+            13545,
+            18230,
+            15458,
+            null,
+            null,
+            null,
+            43880,
+            null,
+            24509,
+            9164,
+            null,
+            null
+          ]
+        },
+        "EC": {
+          "page": 36,
+          "ranks": [
+            5044,
+            8553,
+            8253,
+            14253,
+            8116,
+            23974,
+            8867,
+            null,
+            null,
+            null,
+            38027,
+            52168,
+            11151,
+            4659,
+            null,
+            null
+          ]
+        },
+        "ME": {
+          "page": 56,
+          "ranks": [
+            10842,
+            19693,
+            18253,
+            32647,
+            14831,
+            45534,
+            19371,
+            27339,
+            null,
+            null,
+            47659,
+            40242,
+            21042,
+            10209,
+            null,
+            null
+          ]
+        }
+      }
+    }
+  }
+}

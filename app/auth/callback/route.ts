@@ -19,7 +19,7 @@ export async function GET(request: NextRequest) {
     } catch { return NextResponse.redirect(new URL('/login?profile=failed',request.url)); }
    }
    await client.rpc('verify_student_membership');
-   return NextResponse.redirect(new URL(returnIntent === 'assessment-results' ? '/#tools' : await postLoginDestination(),request.url));
+   return NextResponse.redirect(new URL(returnIntent === 'engineering-results' ? '/engineering-test?results=1' : returnIntent === 'assessment-results' ? '/#tools' : await postLoginDestination(),request.url));
   }
  }
  return NextResponse.redirect(new URL('/login?google=failed',request.url));

@@ -1,3 +1,4 @@
+import {publishedCutoffRounds} from './college-cutoff-history';
 import roundData from './directory-round-cutoffs.json';
 import phaseTwo from './onboarding-cutoffs.json';
 import catalogue from './onboarding-catalogue.json';
@@ -18,11 +19,12 @@ const rounds: { id: CutoffRound; label: string; rows: RoundRow[]; source: string
   { id: 'spot', label: 'College spot', rows: roundData.spot, source: null, derived: false },
 ];
 
-export function collegeRoundCutoffs(course: number, category: string, studentRank: number | null): Map<string, CollegeRoundCutoffs> {
-  const byRound = rounds.map(round => new Map(round.rows.filter(row => row.course === course).map(row => [row.college, row])));
+export function collegeRoundCutoffs(course: number, category: string, studentRank: number | null,year=2025): Map<string, CollegeRoundCutoffs> {
+  const selectedRounds=year===2025?rounds:[...publishedCutoffRounds(year),{id:'phase3' as const,label:'Phase 3',rows:[] as RoundRow[],source:null,derived:false},{id:'spot' as const,label:'College spot',rows:[] as RoundRow[],source:null,derived:false}];
+  const byRound = selectedRounds.map(round => new Map(round.rows.filter(row => row.course === course).map(row => [row.college, row])));
   const collegeCodes = new Set(byRound.flatMap(map => [...map.keys()]));
   return new Map([...collegeCodes].map(college => {
-    const values = rounds.map((round, index): RoundCutoff => {
+    const values = selectedRounds.map((round, index): RoundCutoff => {
       const row = byRound[index].get(college);
       const value = row?.ranks[category];
       const rank = typeof value === 'number' && Number.isFinite(value) && value > 0 ? value : null;
@@ -33,6 +35,7 @@ export function collegeRoundCutoffs(course: number, category: string, studentRan
   }));
 }
 
-export function emptyRoundCutoffs(): RoundCutoff[] {
-  return rounds.map(round => ({ id: round.id, label: round.label, rank: null, withinCutoff: false, source: round.source, page: null, derived: round.derived }));
+export function emptyRoundCutoffs(year=2025): RoundCutoff[] {
+  const sources=new Map(publishedCutoffRounds(year).map(round=>[round.id,round.source]));
+  return rounds.map(round => ({ id: round.id, label: round.label, rank: null, withinCutoff: false, source: year===2025?round.source:(round.id==='phase1'||round.id==='phase2'?sources.get(round.id)??null:null), page: null, derived: year===2025&&round.derived }));
 }

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cet",
+    "checkedOn": "10 November 2026",
+    "scope": "Rechecked official UG programme page and engineering NIRF submission; existing detailed reference page retained.",
+    "sources": [
+      "https://www.cet.ac.in/ug-programmes/",
+      "https://www.cet.ac.in/wp-content/uploads/2026/04/Overall_engineering_uploaded_data.pdf"
+    ],
+    "finding": "Existing 2024-25 UG outcome tuple agrees with the source: 657 graduated, 564 placed, Rs. 7,00,000 median annual salary, 55 higher-study selections."
+  },
+  {
+    "id": "geck",
+    "checkedOn": "10 November 2026",
+    "scope": "Rechecked official homepage and 2025 placement brochure; existing detailed reference page retained.",
+    "sources": [
+      "https://www.geckkd.ac.in/",
+      "https://www.geckkd.ac.in/upload/Placement_bro_2025.pdf"
+    ],
+    "finding": "Official identity and brochure remain available. Historical brochure evidence retains its original reporting period; no new current-year placement claim is inferred."
+  }
+]

@@ -1,0 +1,82 @@
+:root{color-scheme:light;--surface:#fff;--surface-raised:#f0f6ef;--theme-accent:#176b52;--theme-warning:#a35a27}
+html[data-theme=dark]{color-scheme:dark;--paper:#101b19;--surface:#182823;--surface-raised:#21372e;--ink:#e5f0e9;--muted:#a8bbb0;--border:#385045;--green:#8cdbb2;--mint:#213a2e;--theme-accent:#8cdbb2;--theme-warning:#f4b77b;background:var(--paper)}
+.theme-toggle{display:grid;place-items:center;position:relative;flex:0 0 44px;width:44px;height:44px;min-height:44px;padding:0;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer}
+.theme-toggle:hover{background:var(--mint)}.theme-toggle svg{overflow:visible}.theme-toggle__sun,.theme-toggle__moon{transform-origin:12px 12px;transition:transform 240ms ease,opacity 180ms ease}.theme-toggle__sun{opacity:0;transform:rotate(-75deg) scale(.4)}.theme-toggle__moon{opacity:1;transform:scale(1)}html[data-theme=dark] .theme-toggle__sun{opacity:1;transform:rotate(0) scale(1)}html[data-theme=dark] .theme-toggle__moon{opacity:0;transform:rotate(55deg) scale(.4)}
+.page-header-actions{display:flex;align-items:center;gap:12px}
+.community-admin-entry{display:inline-flex;align-items:center;gap:8px;flex-shrink:0;background:var(--mint);color:var(--ink)}
+.admin-announcements{display:grid;gap:12px;margin:20px 0!important}.admin-announcements article{padding:20px 24px;border:1px solid var(--border);border-left:4px solid #c3813e;border-radius:12px;background:var(--surface)}.admin-announcements article>span{font-size:11px;color:var(--muted)}.admin-announcements h3{font-size:23px;margin:7px 0}.admin-announcements p{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0}.admin-announcements small{color:var(--muted);font-size:11px}
+.community-rail-account{display:flex;align-items:center;justify-content:flex-start;margin-top:auto;padding:16px 8px 4px;border-top:1px solid var(--border)}
+@media(max-width:640px){.community-shell .community-rail,.community-shell.is-expanded .community-rail{display:flex;flex-direction:row;align-items:center;gap:6px}.community-rail .community-spaces{flex:1;min-width:0;width:auto}.community-rail-account{order:-1;flex:0 0 44px;margin:0;padding:0;border-top:0}.community-rail-account button{width:44px;min-width:44px;height:44px}}
+/* Native controls, content surfaces and borders share the same night palette. */
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+html[data-theme=dark] :is(input,textarea,select,option){color:var(--ink);background-color:var(--surface);border-color:var(--border);accent-color:#83d6aa}
+html[data-theme=dark] :is(input,textarea)::placeholder{color:#91a89a}
+html[data-theme=dark] :is(header,footer,section,article,fieldset,th,td,details,blockquote){border-color:var(--border)}
+html[data-theme=dark] :is(dialog,.shortlist-popover){background:var(--surface);color:var(--ink);border-color:var(--border);box-shadow:0 24px 80px #0006}
+html[data-theme=dark] dialog::backdrop{background:#050c0bb3}
+html[data-theme=dark] :is(.button,.community-primary,.directory-view,.chat-rocket,.community-rocket-send,.auth-form .auth-submit){background:#287b58;color:#fff}
+html[data-theme=dark] :is(.button,.community-primary,.directory-view,.auth-form .auth-submit):hover{background:#328c65;color:#fff}
+html[data-theme=dark] :is(.outline,.save,.text-button,.directory-save,.directory-map){color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] .home-navbar{background:#12271f;color:var(--ink)}
+html[data-theme=dark] .home-navbar__capsule{background:#1b3027;border-color:#3a5345;box-shadow:0 6px 25px #0003}
+html[data-theme=dark] .home-navbar__brand svg{color:#8bd6ad}
+html[data-theme=dark] .home-navbar nav{border-color:var(--border)}
+html[data-theme=dark] .home-navbar nav a:is(:hover,[aria-current=location]){background:#2e4c39;color:#e5f5e6}
+html[data-theme=dark] .home-navbar nav .home-navbar__compass{color:#f4b77b}
+html[data-theme=dark] .home-navbar .header-account-actions .header-saved{color:var(--ink)}
+html[data-theme=dark] .home-navbar .header-account-actions .header-saved:hover{background:var(--mint)}
+html[data-theme=dark] .community-unread-dot{border-color:#1b3027}
+html[data-theme=dark] .community-search:focus-within{border-color:#7cae8e;box-shadow:0 0 0 3px #8cdbb21a}
+html[data-theme=dark] :is(.home-navbar .header-account-actions .header-sign-in){background:#b9521c;color:#fff}
+/* College explorer and saved colleges. */
+html[data-theme=dark] :is(.directory-sidebar,.directory-card,.directory-empty,.directory-search,.search,.card,.tool,.assessment-plan,.profile-course-grid article,.profile-living-cards article,.profile-sports-grid article,.profile-photo-card,.profile-fee-summary>div,.profile-placement-stats>div){background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.directory-sidebar select,.directory-sidebar input[type=text],.directory-search input){background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.directory-sidebar,.directory-card,.directory-intro,.directory-location,.directory-courses,.directory-toolbar,.directory-round-note,.directory-filter-heading,.directory-round-label,.directory-match-summary,.directory-rank-margin){color:var(--ink)}
+html[data-theme=dark] :is(.directory-sidebar small,.directory-photo-placeholder small,.directory-location,.directory-courses,.directory-round-note,.directory-toolbar label){color:var(--muted)}
+html[data-theme=dark] .directory-card.directory-card-eligible{background:#224a34;border-color:#79bc8c;color:#edf7ed}
+html[data-theme=dark] :is(.directory-round,.directory-badges span,.directory-chips button,.directory-filter-toggle,.directory-interest){background:var(--surface-raised);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] .directory-round[data-match=true]{background:#2e5b3c;border-color:#79bc8c;color:#e5f8df}
+html[data-theme=dark] .directory-round[data-match=true] .directory-round-status{color:#b7e9a9}
+html[data-theme=dark] .directory-photo-placeholder{background:#283d31;color:var(--ink)}
+html[data-theme=dark] :is(.shortlist-popover__heading,.shortlist-popover__note){background:var(--surface-raised);border-color:var(--border)}
+html[data-theme=dark] :is(.shortlist-popover__college p,.shortlist-popover__eyebrow,.shortlist-popover__note,.shortlist-popover__empty p){color:var(--muted)}
+html[data-theme=dark] :is(.shortlist-popover__close,.shortlist-popover__actions>a,.shortlist-popover__actions>button,.shortlist-popover__empty>a){color:var(--green)}
+html[data-theme=dark] .shortlist-popover__list>li{border-color:var(--border)}
+html[data-theme=dark] :is(.shortlist-popover h2>span,.shortlist-popover__initial){background:#354931;color:#e6e8b5}
+/* Sign-in, verification and form states. */
+html[data-theme=dark] :is(.auth-page,.auth-layout,.auth-form-panel){background:var(--paper);color:var(--ink)}
+html[data-theme=dark] :is(.auth-overlay-close,.auth-provider,.auth-refined .auth-google,.auth-form.auth-refined .auth-identity-option,.auth-refined .auth-college-suggestions){background:var(--surface-raised);border-color:var(--border);color:var(--ink)}
+html[data-theme=dark] .auth-form.auth-refined .auth-input-wrap input{background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.auth-form label,.auth-form.auth-refined .auth-identity-option,.auth-heading,.auth-mode-switch,.auth-switch a){color:var(--ink)}
+html[data-theme=dark] :is(.auth-refined .auth-switch,.auth-refined .auth-guest-link,.auth-form.auth-refined small,.auth-refined .auth-divider,.auth-refined .auth-verification-hint,.auth-form small){color:var(--muted)}
+html[data-theme=dark] :is(.auth-refined .auth-identity-option[data-role].is-selected,.auth-refined .auth-college-suggestions li.is-active){background:#2e503a;border-color:#8ac69e;color:#edf7eb}
+html[data-theme=dark] :is(.auth-refined .auth-identity-option:hover,.auth-refined .auth-google:enabled:hover,.auth-overlay-close:hover){background:#2d4839;color:var(--ink)}
+html[data-theme=dark] :is(.auth-results-note,.auth-test-label,.auth-notice){background:#293e30;color:#d3e7c8;border-color:#52704c}
+html[data-theme=dark] :is(.auth-error,[role=alert],.chat-error){color:#ffb4a9}
+/* Community: preserve message hierarchy, reactions, polls and menus. */
+html[data-theme=dark] :is(.community-shell,.community-workspace,.chat-panel,.community-composer,.chat-composer,.community-poll-form,.community-event-form,.community-module-picker){background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.community-shell .community-rail,.community-header,.chat-compose-pill,.chat-action-menu,.chat-emoji-picker,.community-emoji-picker,.community-options-dropdown){background:var(--surface-raised);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.community-spaces button,.community-rail button,.chat-message-more,.chat-action-menu>button,.chat-compose-action,.chat-action-menu>button svg,.chat-dialog label,.chat-message-heading strong,.chat-message-text){color:var(--ink)}
+html[data-theme=dark] :is(.community-spaces button.is-active,.community-spaces button:hover:not(.is-active),.chat-action-menu>button:hover,.chat-message-more:hover,.chat-compose-action:hover,.chat-emoji-picker button:hover){background:#34513e;color:#e1f3df}
+html[data-theme=dark] :is(.chat-bubble,.community-message blockquote,.chat-dialog blockquote,.chat-poll>button,.chat-quote,.chat-reply-context,.chat-reaction,.community-reactions button,.community-poll>button){background:#22372e;color:var(--ink);border-color:#45604e}
+html[data-theme=dark] .is-own .chat-bubble{background:#2b4936;border-color:#557952}
+html[data-theme=dark] :is(.chat-reaction[aria-pressed=true],.chat-poll>button[aria-pressed=true],.community-reactions button[aria-pressed=true]){background:#3b6043;border-color:#92bc82;color:#edf6df}
+html[data-theme=dark] .chat-poll-bar{background:#416247}
+html[data-theme=dark] :is(.chat-composer textarea,.chat-compose-pill textarea,.community-workspace .community-composer textarea){background:transparent;color:var(--ink)}
+html[data-theme=dark] :is(.community-intro p,.community-header p,.chat-message-footer time,.chat-message-heading>div>span,.chat-message-heading>div>.chat-college-name,.chat-poll-total,.chat-dialog p,.community-access-state p,.community-readonly,.chat-empty){color:var(--muted)}
+html[data-theme=dark] :is(.chat-day span,.chat-notice,.chat-latest,.community-preview-note,.community-event-filters button,.community-module-buttons button){background:var(--surface-raised);color:var(--ink);border-color:var(--border)}
+/* College detail pages, tables, survey scales and secondary information. */
+html[data-theme=dark] :is(.profile-sidebar,.profile-overview-facts,.profile-campus-feature,.profile-fee-disclosure,.profile-food-review,.placement-source-panel,.profile-source-disclosure,.review-profile-dialog,.assessment-plan-advanced,.keam-source-footer,.keam-edition){background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.profile-section>p,.profile-course-grid p,.profile-club-grid p,.profile-living-cards p,.profile-food-review p,.profile-photo-card small,.profile-overview-facts small,.profile-fee-summary small,.profile-placement-stats small,.placement-record-note,.survey-note,.assessment-plan li,.assessment-plan>p,.assessment-faq details p){color:var(--muted)}
+html[data-theme=dark] :is(thead th,.profile-recruiters span,.survey-scale span,.survey-attestation,.tools,.community-teaser){background:var(--surface-raised);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] .survey-scale input:checked+span{background:#34724e;color:#fff;border-color:#9fce8d}
+html[data-theme=dark] :is(.survey-question legend,.survey-withdraw,.survey-question h2,.profile-course-grid a,.profile-inline-link,.profile-overview-facts a){color:var(--ink)}
+html[data-theme=dark] .survey-question>p{color:var(--muted)}
+html[data-theme=dark] .college-page{background:var(--paper)}
+html[data-theme=dark] :is(.section-nav,.art-label,.floating,.photo-next,.editor-note,.aside-card,.college-enquiry-form,.college-review-form,.college-review-grid article,.review-actions>div,.profile-club-grid button,.profile-fee-disclosure .table-wrap,.aptitude-feature-preview,.aptitude-sample,.aptitude-plans-expanded,.keam-steps>li,.keam-extra){background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(section.aptitude-feature,.aptitude-preview-note,.aptitude-compare-link,.aptitude-sample-button,.college-page th,.keam-stage-buttons button,.keam-edition,.college-review-controls button,.college-review-form>.review-account-context,.campus-photo>span){background:var(--surface-raised);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.aptitude-feature p,.aptitude-feature-preview p,.college-enquiry-form p,.college-review-form p,.college-review-grid p,.editor-note p,.photo-next p,.keam-guide p,.keam-guide li){color:var(--muted)}
+html[data-theme=dark] :is(.college-enquiry-form input,.college-enquiry-form select,.college-enquiry-form textarea,.college-review-form input,.college-review-form select,.college-review-form textarea){background:var(--surface);color:var(--ink);border-color:var(--border)}
+html[data-theme=dark] :is(.keam-stage-buttons button[aria-pressed=true],.college-review-controls button[aria-pressed=true]){background:#31533c;color:#e3f3dc}
+@media(max-width:480px){.home-navbar .home-navbar__brand{font-size:18px;gap:5px}.home-navbar__brand svg{width:25px;height:25px}.home-navbar .header-account-actions{gap:2px}.home-navbar .header-account-actions .header-sign-in{padding-inline:10px}.home-navbar .header-account-actions .header-saved{position:relative;width:44px;padding:8px}.home-navbar .header-saved>span{position:absolute;top:0;right:0;font-size:9px}.page-header-actions{gap:6px}}
+@media(prefers-reduced-motion:reduce){.theme-toggle__sun,.theme-toggle__moon{transition:none}}

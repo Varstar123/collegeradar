@@ -1,0 +1,26 @@
+[
+  {
+    "collegeId": "cee-mnr",
+    "src": "/assets/fourth-batch/mnr.jpg",
+    "title": "Campus archive",
+    "caption": "Archival campus photograph, 17 June 2011.",
+    "description": "A dated campus view; buildings and surroundings may have changed since this photograph.",
+    "source": "https://commons.wikimedia.org/wiki/File:Munnar_engineering_college.jpg",
+    "credit": "Sivahari",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "capturedOn": "17 June 2011"
+  },
+  {
+    "collegeId": "cee-chn",
+    "src": "/assets/fourth-batch/chn.jpg",
+    "title": "Campus archive",
+    "caption": "Archival campus photograph, 4 February 2023.",
+    "description": "A dated campus view; buildings and surroundings may have changed since this photograph.",
+    "source": "https://commons.wikimedia.org/wiki/File:IHRD_college_of_engineering_chengannur.jpg",
+    "credit": "Vachan5678",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "capturedOn": "4 February 2023"
+  }
+]

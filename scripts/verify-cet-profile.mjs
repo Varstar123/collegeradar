@@ -1,0 +1,56 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {createRequire} from 'node:module';
+import React from 'react';
+import {renderToStaticMarkup} from 'react-dom/server';
+import {webcrypto} from 'node:crypto';
+const require=createRequire(import.meta.url),swc=require('next/dist/build/swc');await swc.loadBindings();
+function load(file,imports={}){const module={exports:{}};vm.runInNewContext(swc.transformSync(fs.readFileSync(file,'utf8'),{filename:file,jsc:{parser:{syntax:'typescript',tsx:file.endsWith('.tsx')},target:'es2022',transform:{react:{runtime:'automatic'}}},module:{type:'commonjs'}}).code,{module,exports:module.exports,URL,FormData,Date,crypto:webcrypto,process:{env:{}},require:name=>name in imports?imports[name]:require(name)});return module.exports;}
+const rounds=JSON.parse(fs.readFileSync('lib/cet-cutoffs.json','utf8'));
+assert.equal(rounds.length,6);
+for(const round of rounds){assert.equal(Object.keys(round.rows).length,8);assert.equal(new Set(round.columns).size,round.columns.length);for(const row of Object.values(round.rows)){assert.equal(row.length,round.columns.length);for(const rank of row)assert(rank===null||Number.isInteger(rank)&&rank>0);}assert(new URL(round.source).hostname.endsWith('kerala.gov.in'));}
+const rank=(year,phase,branch,category)=>{const r=rounds.find(r=>r.year===year&&r.phase===phase);return r.rows[branch][r.columns.indexOf(category)];};
+assert.equal(rank(2024,1,'CS','SM'),342);assert.equal(rank(2026,1,'EE','SM'),1013);assert.equal(rank(2026,2,'CS','SM'),584);
+const cet=load('lib/cet-profile.ts',{'./cet-cutoffs.json':rounds}),css=new Proxy({},{get:(_,key)=>String(key)});
+const recruiterData=JSON.parse(fs.readFileSync('lib/cet-recruiters.json','utf8'));
+const imports={'@/lib/cet-profile':cet,'@/lib/cet-recruiters.json':recruiterData,'@/lib/geck-admissions':load('lib/geck-admissions.ts'),'./college-profile.module.css':css};
+imports['./college-section-heading']={...load('components/college-section-heading.tsx',imports),__esModule:true};
+const historyModel=load('lib/college-cutoff-history.ts',{'./college-cutoff-history.json':JSON.parse(fs.readFileSync('lib/college-cutoff-history.json','utf8'))});
+imports['@/lib/college-cutoff-history']=historyModel;
+imports['./college-cutoffs']={default:load('components/college-cutoffs.tsx',imports).default,__esModule:true};
+const research=load('components/cet-research.tsx',imports);
+const html=renderToStaticMarkup(React.createElement(React.Fragment,null,...Object.values(research).map(Component=>React.createElement(Component))));
+for(const value of ['CEE code TVE','584','8,650','7,00,000','31 December 2028','Data not found'])assert(html.includes(value),value);
+assert(!/Kozhikode|GECK|shiksha|JEE/.test(html));
+assert(!html.includes('Verified recruiter list: Data not found'));
+assert.equal(recruiterData.recruiters.length,48);
+assert.equal(new Set(recruiterData.recruiters.map(item=>item.name)).size,48);
+for(const item of recruiterData.recruiters){assert(html.includes(item.name.replaceAll('&','&amp;')));assert(fs.existsSync('public'+item.logo));assert.equal(new URL(item.sourceLogo).hostname,'placement.cet.ac.in');}
+assert(html.includes('does not specify a hiring year'));
+for(const photo of cet.cetIdentity.photos)assert(fs.existsSync('public'+photo.src));
+for(const url of Object.values(cet.cetSources))assert(/(^|\.)(cet\.ac\.in|kerala\.gov\.in)$/.test(new URL(url).hostname));
+const reviewModel=load('lib/college-reviews.ts');let account=null;
+const state={college_reviews:[{id:'g',college_id:'geck',author_id:'g-user',author_kind:'student',updated_at:'2026-01-01'},{id:'c',college_id:'cet',author_id:'c-user',author_kind:'alumni',updated_at:'2026-01-01'}],removed_reviews:[],users:[]};
+const paths=[];
+const actions=load('app/colleges/review-actions.ts',{'next/cache':{revalidatePath:p=>paths.push(p)},'@/lib/auth/server':{getAccount:async()=>account},'@/lib/auth/testing':{localTestingAllowed:async()=>true},'@/lib/local-admin-store':{readLocalAdminState:async()=>state,mutateLocalAdminState:async fn=>fn(state)},'@/lib/neon/database':{accountQuery:()=>{throw Error('Unexpected database access');}},'@/lib/college-reviews':reviewModel,'@/lib/directory-profile':{findDirectoryCollege:async id=>JSON.parse(fs.readFileSync('lib/cee-directory.json','utf8')).find(c=>c.id===id)}});
+assert.equal((await actions.loadCollegeReviews(0,'cet')).reviews[0].id,'c');assert.equal((await actions.loadCollegeReviews()).reviews[0].id,'g');
+const form=new FormData();for(const [key,value]of Object.entries({college_id:'cet',title:'Campus experience',body:'This is my own detailed campus experience for other prospective students.',attestation:'yes'}))form.set(key,value);
+assert((await actions.saveCollegeReview({},form)).error);
+account={id:'new-user',display_name:'Student',email_verified:true,role:'student',account_kind:'student',college_id:'geck',test_mode:true};assert((await actions.saveCollegeReview({},form)).error);
+account.college_id='cet';assert((await actions.saveCollegeReview({},form)).success);assert.equal((await actions.loadCollegeReviews(0,'cet')).counts.total,2);assert.equal((await actions.loadOwnCollegeReview('cet')).mine,true);assert.equal(await actions.loadOwnCollegeReview('geck'),null);
+assert((await actions.deleteCollegeReview('cet')).success);assert.equal(state.college_reviews.length,2);assert(paths.every(p=>p==='/colleges/cet'));
+// Directory profiles use the same review authorization, including non-pilot colleges.
+const directoryCollege=JSON.parse(fs.readFileSync('lib/cee-directory.json','utf8')).find(c=>!['geck','cet'].includes(c.id));
+form.set('college_id',directoryCollege.id);
+assert((await actions.saveCollegeReview({},form)).error,'A CET student cannot review another college');
+account.college_id=directoryCollege.id;
+assert((await actions.saveCollegeReview({},form)).success);
+assert.equal((await actions.loadCollegeReviews(0,directoryCollege.id)).counts.total,1);
+assert.equal((await actions.loadOwnCollegeReview(directoryCollege.id)).college_id,directoryCollege.id);
+assert.equal((await actions.loadCollegeReviews(0,'cet')).counts.total,1,'Directory reviews stay separate from CET');
+account.email_verified=false;assert((await actions.saveCollegeReview({},form)).error);
+account.email_verified=true;account.role='faculty';assert((await actions.saveCollegeReview({},form)).error);
+account.role='student';assert((await actions.deleteCollegeReview(directoryCollege.id)).success);
+form.set('college_id','not-a-real-college');assert((await actions.saveCollegeReview({},form)).error);
+console.log('PASS CET data/rendering and review isolation, including directory-college writes, verification, role restrictions, deletion and invalid IDs.');

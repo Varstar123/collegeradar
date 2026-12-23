@@ -1,0 +1,10 @@
+import rawCutoffs from './cet-cutoffs.json';
+import type {CollegeCutoffData,CollegeProfileIdentity} from './college-profile-types';
+export const cetSources={home:'https://www.cet.ac.in/',courses:'https://www.cet.ac.in/ug-programmes/',nba:'https://www.cet.ac.in/wp-content/uploads/2026/05/UG1.pdf',nbaPage:'https://www.cet.ac.in/accreditation-nba/',admission:'https://www.cet.ac.in/wp-content/uploads/2026/08/1-instructions-to-candidates-2026.pdf',admissionPage:'https://www.cet.ac.in/admissions-2/',placement:'https://placement.cet.ac.in/',nirf:'https://www.cet.ac.in/wp-content/uploads/2026/04/Overall_engineering_uploaded_data.pdf',disclosure:'https://www.cet.ac.in/disclosures/',fees:'https://www.cee.kerala.gov.in/keam2026/noti_view/87/Upload1'};
+export const cetIdentity:CollegeProfileIdentity={id:'cet',name:'College of Engineering Trivandrum',address:'Engineering College P.O., Sreekariyam, Thiruvananthapuram, Kerala 695016',website:cetSources.home,reviewedOn:'2 November 2026',photos:[
+ {src:'/assets/cet/campus-aerial.jpg',title:'The campus',caption:'CET main building from above / Official college photograph',source:'https://www.cet.ac.in/the-college/'},
+ {src:'/assets/cet/campus-panorama.jpg',title:'Around CET',caption:'CET main academic building / Official college photograph',source:'https://www.cet.ac.in/the-college/'},
+]};
+export const cetBranches={AE:'Applied Electronics and Instrumentation Engineering',CE:'Civil Engineering',CS:'Computer Science and Engineering',EC:'Electronics and Communication Engineering',EE:'Electrical and Electronics Engineering',EL:'Electrical and Computer Engineering',IE:'Industrial Engineering',ME:'Mechanical Engineering'};
+export const cetCutoffs:CollegeCutoffData={collegeName:'College of Engineering Trivandrum',collegeCode:'TVE',branches:cetBranches,rounds:rawCutoffs as CollegeCutoffData['rounds']};
+export const cetOutcomes=[{year:'2024–25',graduated:657,placed:564,median:700000,higherStudies:55},{year:'2023–24',graduated:623,placed:553,median:695000,higherStudies:57},{year:'2022–23',graduated:610,placed:473,median:675000,higherStudies:38}];
