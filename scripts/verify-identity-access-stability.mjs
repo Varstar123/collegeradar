@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+import {execFileSync} from 'node:child_process';
+import {randomUUID} from 'node:crypto';
+import vm from 'node:vm';
+import {Pool} from 'pg';
+const branch=process.argv[2];
+assert(branch?.startsWith('verify-community-'),'Use an isolated verify-community-* branch.');
+const output=execFileSync(process.execPath,[`${process.env.APPDATA}/npm/node_modules/neon/dist/index.js`,'connection-string',branch,'--no-analytics'],{encoding:'utf8',stdio:['ignore','pipe','pipe']});
+const pool=new Pool({connectionString:output.match(/postgres(?:ql)?:\/\/[^\s]+/)[0].replace('sslmode=require','sslmode=verify-full'),max:1});
+const db=await pool.connect(),require=createRequire(import.meta.url),swc=require('next/dist/build/swc');
+await swc.loadBindings();
+const module={exports:{}};
+vm.runInNewContext(swc.transformSync(readFileSync('lib/neon/identity.ts','utf8'),{filename:'identity.ts',jsc:{parser:{syntax:'typescript'},target:'es2022'},module:{type:'commonjs'}}).code,{module,exports:module.exports,require:name=>name==='server-only'?{}:name==='./database'?{pool:{query:(...args)=>db.query(...args)}}:require(name)});
+const {synchronizeIdentity}=module.exports;
+try{
+ await db.query('BEGIN');
+ const fixture={id:`identity-stability-${randomUUID()}`,email:`${randomUUID()}@example.com`,name:'Temporary identity test',emailVerified:true};
+ const {id}=await synchronizeIdentity(fixture);
+ const snapshot=async()=> (await db.query('SELECT u.ctid::text AS tuple,u.email_confirmed_at,p.community_access_version AS version FROM auth.users u JOIN public.profiles p ON p.id=u.id WHERE u.id=$1',[id])).rows[0];
+ const initial=await snapshot();
+ for(let i=0;i<10;i++)await synchronizeIdentity(fixture);
+ assert.deepEqual(await snapshot(),initial,'Session reads must neither rewrite identity nor invalidate caches');
+ const change=async(input)=>{const before=await snapshot();await synchronizeIdentity(input);assert.equal(Number((await snapshot()).version),Number(before.version)+1,'Real identity changes must invalidate access');};
+ fixture.email=`${randomUUID()}@example.com`;await change(fixture);
+ fixture.emailVerified=false;await change(fixture);
+ fixture.emailVerified=true;await change(fixture);
+ const verified=await snapshot();await synchronizeIdentity(fixture);assert.deepEqual(await snapshot(),verified);
+ await db.query("UPDATE auth.users SET email_confirmed_at=now()+interval '1 second' WHERE id=$1",[id]);
+ assert.equal((await snapshot()).version,verified.version,'Timestamp-only writes must not cause live invalidation');
+ console.log('PASS identity stability: repeated session reads do not write or bump access; changed email and verified/unverified transitions invalidate access; timestamp-only updates do not. Fixtures rolled back.');
+}finally{await db.query('ROLLBACK');db.release();await pool.end();}
