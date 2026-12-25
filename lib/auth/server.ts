@@ -50,6 +50,8 @@ export const getAccount = cache(async (): Promise<Account | null> => {
   const { data: { user } } = await client.auth.getUser();
   if (!user) return null;
   if(user.email_confirmed_at){const result=await client.rpc('verify_student_membership');if(result.error)throw new Error('College membership could not be checked. Please try again.');}
+  const expired=await client.rpc('community_clear_expired_restrictions');
+  if(expired.error)throw new Error('Community access could not be refreshed. Please try again.');
   const { data, error } = await client.from('profiles').select('id, display_name, role, college_id, account_kind, requested_college, student_verified_until, community_muted_until, community_suspended_until, community_access_version').eq('id', user.id).single();
   if (error) throw new Error('Your account profile could not be loaded. Please try again or contact support.');
   const identity=classifyEmail(user.email);

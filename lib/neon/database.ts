@@ -15,7 +15,7 @@ if(!pool.listenerCount('error'))pool.on('error', () => console.error('A Neon dat
 attachDatabasePool(pool);
 
 const tables = new Set(['colleges', 'profiles', 'college_surveys', 'community_messages', 'community_suggestions']);
-const procedures = new Set(['verify_student_membership', 'assign_user_role', 'complete_community_profile', 'verify_current_enrollment', 'submit_college_survey', 'college_survey_summary', 'message_reaction_summary', 'message_poll_summary', 'set_message_reaction', 'set_poll_vote', 'ranked_suggestions', 'set_suggestion_vote']);
+const procedures = new Set(['community_clear_expired_restrictions', 'verify_student_membership', 'assign_user_role', 'complete_community_profile', 'verify_current_enrollment', 'submit_college_survey', 'college_survey_summary', 'message_reaction_summary', 'message_poll_summary', 'set_message_reaction', 'set_poll_vote', 'ranked_suggestions', 'set_suggestion_vote']);
 const identifier = (value: string) => {
   if (!/^[a-z_][a-z0-9_]*$/.test(value)) throw new Error('Invalid database identifier');
   return `"${value}"`;

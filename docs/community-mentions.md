@@ -27,7 +27,7 @@ The separate Next.js security upgrade has been integrated into the active checko
 
 Neon CLI authentication is restored. All pending community migrations were rehearsed on expiring branch `verify-community-pending-20261225`. Live SQL tests passed for college mentions, four-role permissions, hosted administration, moderation, question/reply threads, and event expiry. Synthetic fixtures were rolled back. The mention migration also grants the authenticated role insert permission on the new column, validated by actual mention insertion.
 
-Production confirmation: mention schema and authenticated insert privilege are present; the strict student-only-domain procedure is installed. Realtime subscriptions use a server-bound capability issuance timestamp rather than `now()` (which the live engine rejects). Membership and suspension changes remain inside SQL; expiry is re-evaluated when a capability is renewed.
+Production confirmation: mention schema and authenticated insert privilege are present; the strict student-only-domain procedure is installed. Realtime subscriptions use stable SQL and parameters rather than `now()` or a changing timestamp. Membership and suspension changes remain inside SQL; the authenticated reader clears only its own expired restrictions before issuing capabilities. See `community-live-verification.md` for the follow-up renewal and loading fixes.
 
 Dependency follow-up: Next.js is 16.5.3 and the Better Auth override is 1.7.32. Eight high-severity npm audit findings remain in the SDK's transitive email-rendering/parser chain; compatible `npm audit fix` did not resolve them. A forced dependency replacement was not applied.
 

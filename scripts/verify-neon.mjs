@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {randomBytes} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 import {Pool} from 'pg';
-import {createRealtimeClient} from '@neon/realtime/client';
+import {createRealtimeClient,QueryRefreshController} from '@neon/realtime/client';
 import {createRequire} from 'node:module';
 const {encodeReply}=createRequire(import.meta.url)('next/dist/compiled/react-server-dom-turbopack/client.node');
 nextEnv.loadEnvConfig(process.cwd());
@@ -12,7 +12,7 @@ const pool=new Pool({connectionString:process.env.DATABASE_URL_UNPOOLED.replace(
 const email=`collegeradar-e2e-${Date.now()}@example.com`;
 const password=randomBytes(24).toString('base64url');
 const jar=new Map();
-let userId,accountId,realtime;
+let userId,accountId,realtime,renewal,renewalError;
 const manifest=JSON.parse(await readFile('.next/server/server-reference-manifest.json','utf8'));
 async function request(path,options={}){
  const response=await fetch(origin+path,{...options,redirect:'manual',headers:{origin,cookie:[...jar].map(([k,v])=>`${k}=${v}`).join('; '),...options.headers}});
@@ -92,6 +92,10 @@ try{
  const bad=await auth('sign-in/email',{email,password:'deliberately-incorrect'});assert.ok(bad.r.status>=400);console.log('PASS Auth: incorrect password rejected.');
  const live=await request('/api/community/live');assert.equal(live.status,200);const config=await live.json();
  realtime=createRealtimeClient({url:config.url});const subscription=realtime.subscribe(config.messages);
+ renewal=new QueryRefreshController({query:config.messages,subscription,
+  refreshQuery:async()=>{const response=await request('/api/community/live');assert.equal(response.status,200);return (await response.json()).messages;},
+  renewSubscription:query=>subscription.renew(query),onRefreshExhausted:error=>{renewalError=error;}});
+ renewal.start();
  await waitFor(subscription,()=>true);
  const marker=`Temporary service verification ${Date.now()}`;
  await action('sendMessage',['global',marker,null,['Engineering','Design']]);
@@ -133,6 +137,7 @@ try{
  await pool.query("UPDATE public.profiles SET role='member',college_id=null WHERE id=$1",[accountId]);
  await waitFor(subscription,rows=>!rows.some(row=>row.id===privateMessage));
  assert.equal((await asAccount('SELECT id FROM public.community_messages WHERE id=$1',[privateMessage])).rowCount,0);
+ assert.ifError(renewalError);
  console.log('PASS Row security + live authorization: other profiles hidden; revoking college membership removes private change markers and denies private content.');
  await action('deleteCommunityMessage',[messageId]);
  assert.equal((await pool.query('SELECT id FROM public.community_messages WHERE id=$1',[messageId])).rowCount,0);
@@ -144,6 +149,7 @@ try{
  console.log('PASS Auth: actual logout action clears the session, denies live queries, and protects the account page.');
  console.log('ALL NEON SERVICE CHECKS PASSED');
 } finally {
+ renewal?.stop();
  realtime?.close();
  userId??=(await pool.query('SELECT id FROM neon_auth."user" WHERE email=$1',[email])).rows[0]?.id;
  if(userId){
