@@ -46,7 +46,7 @@ export async function readMessages(space:string,topicId?:string):Promise<{messag
  if(!validSpace(space))return {messages:[],error:'Choose a community space.'};
  const viewer=await getAccount();if(!communityCan(viewer,'read',space as CommunitySpace))return {messages:[],error:'This conversation is restricted.'};
  if(topicId&&(!uuid(topicId)||space!=='global'))return {messages:[],error:'Question unavailable.'};
- if(await localTestingAllowed()){
+ if(viewer?.test_mode||(!viewer&&await localTestingAllowed())){
   const state=await readLocalAdminState();if(topicId&&!state.topics.some(row=>row.id===topicId&&!state.removed_messages.includes(row.root_id)))return {messages:[],error:'Question unavailable.'};
   const messages=(await testMessages()).filter(m=>m.space===space&&(!topicId||m.topic_id===topicId));
   return {messages:messages.map(m=>({...m,reply:m.reply_to?messages.find(original=>original.id===m.reply_to)||null:null}))};

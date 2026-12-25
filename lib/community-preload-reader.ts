@@ -21,6 +21,7 @@ export async function readPreloadedMessages(accountId:string|null,spaces:readonl
    'author_college_name',m.author_college_name,'body',m.body,'space',m.space,
    'created_at',to_char(m.created_at AT TIME ZONE 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"'),
    'reply_to',m.reply_to,'is_reply',m.is_reply,'poll',m.poll,
+   'mentioned_colleges',m.mentioned_colleges,'topic_id',m.topic_id,'thread_root_id',m.thread_root_id,
    'reply',(SELECT jsonb_build_object('id',r.id,'author_name',r.author_name,'body',r.body)
     FROM public.community_messages r WHERE r.id=m.reply_to),
    'reactions',coalesce((SELECT jsonb_agg(jsonb_build_object('reaction',r.reaction,'count',r.count,'mine',coalesce(r.mine,false))) FROM reactions r WHERE r.space=room.space AND r.message_id=m.id),'[]'::jsonb),

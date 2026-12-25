@@ -1,5 +1,6 @@
 -- Mentions are shared events, not a writable list of recipient accounts.
 ALTER TABLE public.community_messages ADD COLUMN mentioned_colleges text[] NOT NULL DEFAULT '{}';
+GRANT INSERT (mentioned_colleges) ON public.community_messages TO authenticated;
 CREATE TABLE public.community_mention_reads (
  user_id uuid NOT NULL REFERENCES public.profiles(id) ON DELETE CASCADE,
  message_id uuid NOT NULL REFERENCES public.community_messages(id) ON DELETE CASCADE,

@@ -10,15 +10,27 @@ The database validates published college IDs and a maximum of three selections a
 
 - `node scripts/verify-community-policy.mjs`: offline contribution permission matrix.
 - `npm.cmd run typecheck` and `npm.cmd run build`.
-- Sign into Neon with `neon login --profile DEFAULT`; the stored session rejected branch creation during implementation.
+- Neon CLI authentication was restored on 25 December; sign in again only if a later session expires.
 - Create an isolated schema-only `verify-community-*` branch; apply existing migrations there first if needed.
 - `node scripts/verify-college-mentions.mjs <branch>` validates the new schema and authorization inside a rolled-back transaction. It refuses ordinary branch names.
 - Run the existing community permission, chat action, cache, preload and moderation integration checks on that isolated branch.
-- Apply `202612230001_college_mentions.sql` through the migration runner before deploying the application. It was not applied to production during implementation.
+- Apply `202612230001_college_mentions.sql` through the migration runner before deploying the application. It was applied to production after isolated branch verification on 25 December.
 - In real browsers test two same-college accounts and a different-college account: send a mention, inspect unread status, open the original, mark read, reload, revoke membership, hide/delete the message, and verify isolation. Test global and Intercollege replies and polls on mobile and keyboard.
 
-## Identity limitation requiring a production decision
+## Reviewed college identity policy
 
-The existing `202610280001_college_signup_roles.sql` assigns the self-selected student/faculty role after ownership of an allowlisted college mailbox is confirmed. That establishes college mailbox ownership, not occupation or current enrollment. Existing records do not identify whether each role came from manual review or this automatic assignment. Do not describe all such identities as independently verified. A stricter occupation policy requires a reviewed membership workflow and reconciliation of existing grants before rollout; survey enrollment verification is separate.
+The follow-up `202612250001_reviewed_college_identity.sql` removes self-selected role escalation on shared institutional email domains. Only independently approved student-only domains may auto-grant student membership after mailbox verification. Faculty and other student claims require the existing administrator role-assignment workflow. Production was audited before rollout: all three accounts were ordinary members, so no pre-existing privileged grants required reconciliation. Survey enrollment verification remains separate.
 
-The current checkout also remains on Next.js 16.4.2; the separate security upgrade branch must be integrated and verified before public deployment. Passing UI policy checks is not proof of live SQL enforcement or complete application security.
+The separate Next.js security upgrade has been integrated into the active checkout (16.5.3). Passing UI policy checks is not proof of live SQL enforcement or complete application security.
+
+## 25 December follow-up
+
+Neon CLI authentication is restored. All pending community migrations were rehearsed on expiring branch `verify-community-pending-20261225`. Live SQL tests passed for college mentions, four-role permissions, hosted administration, moderation, question/reply threads, and event expiry. Synthetic fixtures were rolled back. The mention migration also grants the authenticated role insert permission on the new column, validated by actual mention insertion.
+
+Production confirmation: mention schema and authenticated insert privilege are present; the strict student-only-domain procedure is installed. Realtime subscriptions use a server-bound capability issuance timestamp rather than `now()` (which the live engine rejects). Membership and suspension changes remain inside SQL; expiry is re-evaluated when a capability is renewed.
+
+Dependency follow-up: Next.js is 16.5.3 and the Better Auth override is 1.7.32. Eight high-severity npm audit findings remain in the SDK's transitive email-rendering/parser chain; compatible `npm audit fix` did not resolve them. A forced dependency replacement was not applied.
+
+Real accounts now read hosted chat even when localhost preview mode is enabled; only preview actors (or anonymous preview browsing) use local message storage. Hosted preload responses include mention and question-thread metadata.
+
+Final application verification: `npm.cmd run verify:neon -- --verified-fixture` passed all service checks after the Realtime and storage-routing fixes, including signup/OTP rejection and resend endpoints, login/session/profile, live messages, reactions/polls, preload, survey role boundaries, private marker revocation, and logout. Temporary accounts and content were cleaned up. Synthetic verification does not prove inbox receipt or Google OAuth. Production has no initial administrator; selecting a verified site account for that role remains a user decision.

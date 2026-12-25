@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
 import {randomUUID} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-import {readFile} from 'node:fs/promises';
 import {Pool} from 'pg';
 
 const branch=process.argv[process.argv.indexOf('--branch')+1];
@@ -13,9 +12,10 @@ const pool=new Pool({connectionString:url.replace('sslmode=require','sslmode=ver
 const db=await pool.connect();
 try{
  await db.query('BEGIN');
- await db.query(await readFile('neon/migrations/application/202610280001_college_signup_roles.sql','utf8'));
+ await db.query("INSERT INTO public.student_email_domains(domain,college_id) VALUES('students.verified-fixture.test','geck') ON CONFLICT(domain) DO NOTHING");
  for(const [kind,domain,verified,expected] of [
-  ['student','geckkd.ac.in',true,'student'],['faculty','geckkd.ac.in',true,'faculty'],
+  ['student','students.verified-fixture.test',true,'student'],['faculty','students.verified-fixture.test',true,'member'],
+  ['student','geckkd.ac.in',true,'member'],['faculty','geckkd.ac.in',true,'member'],
   ['student','geckkd.ac.in',false,'member'],['faculty','example.com',true,'member'],
   ['student','geckkd.ac.in.example.com',true,'member'],['parent','geckkd.ac.in',true,'member'],
  ]){
